@@ -587,7 +587,13 @@ def prepare(ctx,page,root,entry,args,edition_keys):
     else: rows=read_csv(inventory_path)
     print(f'{GROUP} / {entry.get("edition","")}: {sum(r["include"]=="yes" for r in rows)} selected stories, {sum(r["include"]!="yes" for r in rows)} review links',flush=True)
     if args.inventory_only: return
-    if not NEWS and any(r.get('confidence','').startswith('Legacy fallback') for r in rows) and not args.selector:
+    # These edition IDs were checked against the saved local landing pages.
+    # Allow their confirmed content root, but keep other fallback layouts gated.
+    reviewed_legacy_layout = (MODE == 'legacy' and selector == '#ContentMiddle' and pid in {
+        '5259', '5594', '5083', '5973', '6750', '4815',
+        '7047', '4540', '6242', '4277', '6506',
+    })
+    if not NEWS and any(r.get('confidence','').startswith('Legacy fallback') for r in rows) and not (args.selector or reviewed_legacy_layout):
         raise ValueError('Legacy fallback inventory requires review; rerun with --selector for the confirmed content root')
     old_index,cache=old_story_index(olds)
     records={r['key']:r for r in read_csv(story_root/'migration-tracker.csv')}
