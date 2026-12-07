@@ -1,0 +1,436 @@
+[
+  {
+    "group": "Legacy Newsletter",
+    "groupSlug": "legacy",
+    "folder": "June-2026 - 7745",
+    "id": "7745",
+    "label": "June 2026",
+    "dest": "legacy/june-2026",
+    "stats": {
+      "count": 10,
+      "review": 0,
+      "missingBody": 0,
+      "missingThumb": 0
+    }
+  },
+  {
+    "group": "Chancellor Circle Newsletter",
+    "groupSlug": "chancellor-circle",
+    "folder": "May-2026 - 7730",
+    "id": "7730",
+    "label": "May 2026",
+    "dest": "chancellor-circle/may-2026",
+    "stats": {
+      "count": 11,
+      "review": 8,
+      "missingBody": 8,
+      "missingThumb": 1
+    }
+  },
+  {
+    "group": "Chancellor Circle Newsletter",
+    "groupSlug": "chancellor-circle",
+    "folder": "September-2025 - 7470",
+    "id": "7470",
+    "label": "September 2025",
+    "dest": "chancellor-circle/september-2025",
+    "stats": {
+      "count": 10,
+      "review": 1,
+      "missingBody": 0,
+      "missingThumb": 1
+    }
+  },
+  {
+    "group": "Chancellor Circle Newsletter",
+    "groupSlug": "chancellor-circle",
+    "folder": "June-2025 - 7403",
+    "id": "7403",
+    "label": "June 2025",
+    "dest": "chancellor-circle/june-2025",
+    "stats": {
+      "count": 11,
+      "review": 0,
+      "missingBody": 0,
+      "missingThumb": 0
+    }
+  },
+  {
+    "group": "Legacy Newsletter",
+    "groupSlug": "legacy",
+    "folder": "June-2025 - 7431",
+    "id": "7431",
+    "label": "June 2025",
+    "dest": "legacy/june-2025",
+    "stats": {
+      "count": 9,
+      "review": 0,
+      "missingBody": 0,
+      "missingThumb": 0
+    }
+  },
+  {
+    "group": "Legacy Newsletter",
+    "groupSlug": "legacy",
+    "folder": "February-2025 - 7304",
+    "id": "7304",
+    "label": "February 2025",
+    "dest": "legacy/february-2025",
+    "stats": {
+      "count": 10,
+      "review": 0,
+      "missingBody": 0,
+      "missingThumb": 0
+    }
+  },
+  {
+    "group": "Chancellor Circle Newsletter",
+    "groupSlug": "chancellor-circle",
+    "folder": "December-2024 - 7265",
+    "id": "7265",
+    "label": "December 2024",
+    "dest": "chancellor-circle/december-2024",
+    "stats": {
+      "count": 11,
+      "review": 0,
+      "missingBody": 0,
+      "missingThumb": 0
+    }
+  },
+  {
+    "group": "Legacy Newsletter",
+    "groupSlug": "legacy",
+    "folder": "October-2024 - 7223",
+    "id": "7223",
+    "label": "October 2024",
+    "dest": "legacy/october-2024",
+    "stats": {
+      "count": 10,
+      "review": 0,
+      "missingBody": 0,
+      "missingThumb": 0
+    }
+  },
+  {
+    "group": "Chancellor Circle Newsletter",
+    "groupSlug": "chancellor-circle",
+    "folder": "August-2024 - 7101",
+    "id": "7101",
+    "label": "August 2024",
+    "dest": "chancellor-circle/august-2024",
+    "stats": {
+      "count": 11,
+      "review": 0,
+      "missingBody": 0,
+      "missingThumb": 0
+    }
+  },
+  {
+    "group": "Legacy Newsletter",
+    "groupSlug": "legacy",
+    "folder": "June-2024 - 7047",
+    "id": "7047",
+    "label": "June 2024",
+    "dest": "legacy/june-2024",
+    "stats": {
+      "count": 7,
+      "review": 2,
+      "missingBody": 0,
+      "missingThumb": 2
+    }
+  },
+  {
+    "group": "Chancellor Circle Newsletter",
+    "groupSlug": "chancellor-circle",
+    "folder": "May-2024 - 6979",
+    "id": "6979",
+    "label": "May 2024",
+    "dest": "chancellor-circle/may-2024",
+    "stats": {
+      "count": 11,
+      "review": 0,
+      "missingBody": 0,
+      "missingThumb": 0
+    }
+  },
+  {
+    "group": "Chancellor Circle Newsletter",
+    "groupSlug": "chancellor-circle",
+    "folder": "February-2024 - 6784",
+    "id": "6784",
+    "label": "February 2024",
+    "dest": "chancellor-circle/february-2024",
+    "stats": {
+      "count": 11,
+      "review": 0,
+      "missingBody": 0,
+      "missingThumb": 0
+    }
+  },
+  {
+    "group": "Legacy Newsletter",
+    "groupSlug": "legacy",
+    "folder": "January-2024 - 6750",
+    "id": "6750",
+    "label": "January 2024",
+    "dest": "legacy/january-2024",
+    "stats": {
+      "count": 7,
+      "review": 2,
+      "missingBody": 0,
+      "missingThumb": 2
+    }
+  },
+  {
+    "group": "Chancellor Circle Newsletter",
+    "groupSlug": "chancellor-circle",
+    "folder": "October-2023 - 6631",
+    "id": "6631",
+    "label": "October 2023",
+    "dest": "chancellor-circle/october-2023",
+    "stats": {
+      "count": 11,
+      "review": 0,
+      "missingBody": 0,
+      "missingThumb": 0
+    }
+  },
+  {
+    "group": "Legacy Newsletter",
+    "groupSlug": "legacy",
+    "folder": "September-2023 - 6506",
+    "id": "6506",
+    "label": "September 2023",
+    "dest": "legacy/september-2023",
+    "stats": {
+      "count": 7,
+      "review": 2,
+      "missingBody": 0,
+      "missingThumb": 2
+    }
+  },
+  {
+    "group": "Chancellor Circle Newsletter",
+    "groupSlug": "chancellor-circle",
+    "folder": "July-2023 - 6349",
+    "id": "6349",
+    "label": "July 2023",
+    "dest": "chancellor-circle/july-2023",
+    "stats": {
+      "count": 12,
+      "review": 0,
+      "missingBody": 0,
+      "missingThumb": 0
+    }
+  },
+  {
+    "group": "Legacy Newsletter",
+    "groupSlug": "legacy",
+    "folder": "May-2023 - 6242",
+    "id": "6242",
+    "label": "May 2023",
+    "dest": "legacy/may-2023",
+    "stats": {
+      "count": 8,
+      "review": 3,
+      "missingBody": 0,
+      "missingThumb": 3
+    }
+  },
+  {
+    "group": "Chancellor Circle Newsletter",
+    "groupSlug": "chancellor-circle",
+    "folder": "April-2023 - 6170",
+    "id": "6170",
+    "label": "April 2023",
+    "dest": "chancellor-circle/april-2023",
+    "stats": {
+      "count": 11,
+      "review": 0,
+      "missingBody": 0,
+      "missingThumb": 0
+    }
+  },
+  {
+    "group": "Chancellor Circle Newsletter",
+    "groupSlug": "chancellor-circle",
+    "folder": "January-2023 - 5925",
+    "id": "5925",
+    "label": "January 2023",
+    "dest": "chancellor-circle/january-2023",
+    "stats": {
+      "count": 11,
+      "review": 0,
+      "missingBody": 0,
+      "missingThumb": 0
+    }
+  },
+  {
+    "group": "Legacy Newsletter",
+    "groupSlug": "legacy",
+    "folder": "January-2023 - 5973",
+    "id": "5973",
+    "label": "January 2023",
+    "dest": "legacy/january-2023",
+    "stats": {
+      "count": 8,
+      "review": 3,
+      "missingBody": 0,
+      "missingThumb": 3
+    }
+  },
+  {
+    "group": "Chancellor Circle Newsletter",
+    "groupSlug": "chancellor-circle",
+    "folder": "September-2022 - 5685",
+    "id": "5685",
+    "label": "September 2022",
+    "dest": "chancellor-circle/september-2022",
+    "stats": {
+      "count": 11,
+      "review": 0,
+      "missingBody": 0,
+      "missingThumb": 0
+    }
+  },
+  {
+    "group": "Legacy Newsletter",
+    "groupSlug": "legacy",
+    "folder": "August-2022 - 5594",
+    "id": "5594",
+    "label": "August 2022",
+    "dest": "legacy/august-2022",
+    "stats": {
+      "count": 7,
+      "review": 2,
+      "missingBody": 0,
+      "missingThumb": 2
+    }
+  },
+  {
+    "group": "Chancellor Circle Newsletter",
+    "groupSlug": "chancellor-circle",
+    "folder": "June-2022 - 5481",
+    "id": "5481",
+    "label": "June 2022",
+    "dest": "chancellor-circle/june-2022",
+    "stats": {
+      "count": 11,
+      "review": 0,
+      "missingBody": 0,
+      "missingThumb": 0
+    }
+  },
+  {
+    "group": "Legacy Newsletter",
+    "groupSlug": "legacy",
+    "folder": "April-2022 - 5259",
+    "id": "5259",
+    "label": "April 2022",
+    "dest": "legacy/april-2022",
+    "stats": {
+      "count": 7,
+      "review": 2,
+      "missingBody": 0,
+      "missingThumb": 2
+    }
+  },
+  {
+    "group": "Chancellor Circle Newsletter",
+    "groupSlug": "chancellor-circle",
+    "folder": "February-2022 - 5168",
+    "id": "5168",
+    "label": "February 2022",
+    "dest": "chancellor-circle/february-2022",
+    "stats": {
+      "count": 12,
+      "review": 0,
+      "missingBody": 0,
+      "missingThumb": 0
+    }
+  },
+  {
+    "group": "Legacy Newsletter",
+    "groupSlug": "legacy",
+    "folder": "December-2021 - 5083",
+    "id": "5083",
+    "label": "December 2021",
+    "dest": "legacy/december-2021",
+    "stats": {
+      "count": 7,
+      "review": 2,
+      "missingBody": 0,
+      "missingThumb": 2
+    }
+  },
+  {
+    "group": "Chancellor Circle Newsletter",
+    "groupSlug": "chancellor-circle",
+    "folder": "November-2021 - 5016",
+    "id": "5016",
+    "label": "November 2021",
+    "dest": "chancellor-circle/november-2021",
+    "stats": {
+      "count": 9,
+      "review": 0,
+      "missingBody": 0,
+      "missingThumb": 0
+    }
+  },
+  {
+    "group": "Chancellor Circle Newsletter",
+    "groupSlug": "chancellor-circle",
+    "folder": "August-2021 - 4849",
+    "id": "4849",
+    "label": "August 2021",
+    "dest": "chancellor-circle/august-2021",
+    "stats": {
+      "count": 12,
+      "review": 0,
+      "missingBody": 0,
+      "missingThumb": 0
+    }
+  },
+  {
+    "group": "Legacy Newsletter",
+    "groupSlug": "legacy",
+    "folder": "July-2021 - 4815",
+    "id": "4815",
+    "label": "July 2021",
+    "dest": "legacy/july-2021",
+    "stats": {
+      "count": 7,
+      "review": 2,
+      "missingBody": 0,
+      "missingThumb": 2
+    }
+  },
+  {
+    "group": "Legacy Newsletter",
+    "groupSlug": "legacy",
+    "folder": "March-2021 - 4540",
+    "id": "4540",
+    "label": "March 2021",
+    "dest": "legacy/march-2021",
+    "stats": {
+      "count": 8,
+      "review": 3,
+      "missingBody": 0,
+      "missingThumb": 3
+    }
+  },
+  {
+    "group": "Legacy Newsletter",
+    "groupSlug": "legacy",
+    "folder": "November-2020 - 4277",
+    "id": "4277",
+    "label": "November 2020",
+    "dest": "legacy/november-2020",
+    "stats": {
+      "count": 10,
+      "review": 3,
+      "missingBody": 1,
+      "missingThumb": 2
+    }
+  }
+]
