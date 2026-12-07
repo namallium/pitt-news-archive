@@ -1,0 +1,10 @@
+key: pitt-6993
+headline: Budding Entrepreneurs at Pitt Are Eager for Your Time and Talent
+summary: As a volunteer, you can help advance ideas and nurture entrepreneurs, just as others did for you.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=6993&cid=20024&ecid=20024&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 067 - Budding-Entrepreneurs-at-Pitt-Are-Eager-for-Your-Time-and-Talent
+status: review
+date: 
+byline: 
+issues: Publication date not provided

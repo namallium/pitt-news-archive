@@ -1,0 +1,36 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/two_brothers_637883081761118320.jpg",
+    "alt": "Two Brothers, One Scholarship, and a Connection Across Time"
+  },
+  {
+    "role": "banner",
+    "file": "giving-151-banner.jpg",
+    "drupal_filename": "giving-151-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/april2022/hero_wasimbros.jpg",
+    "alt": "Rohaan (SCI ’25) and Zohaib (SCI ’22) Wasim"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "drupal_filename": "giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-ebf21353fb70-wasimbros_study.jpg",
+    "drupal_filename": "giving-ebf21353fb70-wasimbros_study.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/april2022/wasimbros_study.jpg",
+    "alt": "Rohaan and Zohaib Wasim study in the commuter lounge of the William Pitt Union"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "drupal_filename": "giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Archive_Thumbnail_638839390996310264.jpeg",
+    "alt": "Pitt Archives & Special Collections Draws Hundreds of Researchers from Near and Far "
+  },
+  {
+    "role": "banner",
+    "file": "giving-025-banner.png",
+    "drupal_filename": "giving-025-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/march2025/archive_web_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-978ffa9ce1ae-archives_inset_1.jpg",
+    "drupal_filename": "giving-978ffa9ce1ae-archives_inset_1.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/march2025/archives_inset_1.jpeg",
+    "alt": "A draft of a scene from “Fences” in August Wilson’s hand."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-659c39ea061f-archives_inset_2.jpg",
+    "drupal_filename": "giving-659c39ea061f-archives_inset_2.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/march2025/archives_inset_2.jpeg",
+    "alt": "A&SC holds a collection of 130 masterpieces by 25 Japanese woodblock print artists donated by Barry and Elizabeth Rosensteel."
+  }
+]

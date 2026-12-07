@@ -1,0 +1,10 @@
+key: pitt-5095
+headline: This Pitt Student Wants to Conquer the Big Business of Fashion from All Sides
+summary: Aaryanna Dawson-Sarabia knows had it not been for scholarship support she wouldn’t be pursuing her dream.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=5095&cid=13855&ecid=13855&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 177 - This-Pitt-Student-Wants-to-Conquer-the-Big-Business-of-Fashion-from-All-Sides
+status: review
+date: 
+byline: 
+issues: Publication date not provided

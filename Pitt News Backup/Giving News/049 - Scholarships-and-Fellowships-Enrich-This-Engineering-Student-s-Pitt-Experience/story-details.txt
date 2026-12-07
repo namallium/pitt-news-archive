@@ -1,0 +1,10 @@
+key: pitt-7279
+headline: Scholarships and Fellowships Enrich This Engineering Student’s Pitt Experience
+summary: Kylie Wishneski (ENGR ’26) spent her summer in the lab and is helping to present their findings at a national conference.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=7279&cid=20812&ecid=20812&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 049 - Scholarships-and-Fellowships-Enrich-This-Engineering-Student-s-Pitt-Experience
+status: review
+date: 
+byline: 
+issues: Publication date not provided

@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Max_Laun_Thumbnail_638614734996963177.png",
+    "alt": "This 1988 Law Grad Thinks and Acts Both Globally and Locally"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-052-banner.png",
+    "drupal_filename": "alumni-052-banner.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/august2024/max_laun_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-bd2bc184ac83-max_laun.jpg",
+    "drupal_filename": "alumni-bd2bc184ac83-max_laun.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/august2024/max_laun.jpeg",
+    "alt": ""
+  }
+]

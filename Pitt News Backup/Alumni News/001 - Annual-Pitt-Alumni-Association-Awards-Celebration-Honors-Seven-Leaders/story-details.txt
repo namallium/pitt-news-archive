@@ -1,0 +1,10 @@
+key: pitt-7798
+headline: Annual Pitt Alumni Association Awards Celebration Honors Seven Leaders
+summary: From a U.S. senator to a chess-playing entrepreneur, this year's Alumni Awards celebrated honorees whose achievements span politics, law, education, and community service.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=7798&cid=22266&ecid=22266&crid=0&calpgid=3183&calcid=5978
+kind: internal
+folder: 001 - Annual-Pitt-Alumni-Association-Awards-Celebration-Honors-Seven-Leaders
+status: review
+date: 
+byline: 
+issues: Publication date not provided

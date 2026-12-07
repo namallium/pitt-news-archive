@@ -1,0 +1,10 @@
+key: pitt-4310
+headline: Rather Than Helping One Person, He Wants To Help Many
+summary: A&S student’s desire to improve the environment through science is bolstered by support from alumnus.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=4310&cid=10218&ecid=10218&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 188 - Rather-Than-Helping-One-Person-He-Wants-To-Help-Many
+status: review
+date: 
+byline: 
+issues: Publication date not provided

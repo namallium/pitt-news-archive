@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Gandy_thumb_637568638064750125.jpg",
+    "alt": "Passion Drives Her Medical Career, Art Collecting, Traveling, and Roller Skating"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-174-banner.jpg",
+    "drupal_filename": "alumni-174-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/april2021/hero_gandy.jpg",
+    "alt": "Vivian Gandy (A&S ’76)."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-c0bb01802203-gandy_1972vivian.jpg",
+    "drupal_filename": "alumni-c0bb01802203-gandy_1972vivian.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/april2021/gandy_1972vivian.jpg",
+    "alt": "Vivian Gandy on the Cathedral lawn with her friends in the early 1970s."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-e1fd8817ed77-gandy_greece.jpg",
+    "drupal_filename": "alumni-e1fd8817ed77-gandy_greece.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/april2021/gandy_greece.jpg",
+    "alt": ": Vivian Gandy with her husband while on a cruise to Greece"
+  }
+]

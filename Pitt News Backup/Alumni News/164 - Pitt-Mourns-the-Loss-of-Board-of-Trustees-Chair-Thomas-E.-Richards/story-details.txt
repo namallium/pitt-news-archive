@@ -1,0 +1,10 @@
+key: https://www.pitt.edu/pittwire/features-articles/board-chair-richards-dies
+headline: Pitt Mourns the Loss of Board of Trustees Chair Thomas E. Richards
+summary: Richards (A&S ’76) is remembered for his humility, leadership and service.
+url: https://www.pitt.edu/pittwire/features-articles/board-chair-richards-dies
+kind: external
+folder: 164 - Pitt-Mourns-the-Loss-of-Board-of-Trustees-Chair-Thomas-E.-Richards
+status: complete
+date: 
+byline: 
+issues: 

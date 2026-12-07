@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/My_project1_1_637980556137015315.jpg",
+    "alt": "With Two Master’s Degrees and Some Help From Donors, This Pitt Grad’s Future Is Bright"
+  },
+  {
+    "role": "banner",
+    "file": "giving-141-banner.jpg",
+    "drupal_filename": "giving-141-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/august2022/hero_preston.jpg",
+    "alt": "Shayla Preston (A&S ’20, SOC WK ’23G, SPH ’23G)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-b7bb7d744653-inset_preston.jpg",
+    "drupal_filename": "giving-b7bb7d744653-inset_preston.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/august2022/inset_preston.jpg",
+    "alt": "photo of the building and lawn of UPMC Children's hospital"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "drupal_filename": "giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  }
+]

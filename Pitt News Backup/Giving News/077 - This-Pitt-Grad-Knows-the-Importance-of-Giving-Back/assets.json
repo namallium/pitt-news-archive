@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/King_Thumbnail_480x327_638433307196914163.jpeg",
+    "alt": "This Pitt Grad Knows the Importance of Giving Back"
+  },
+  {
+    "role": "banner",
+    "file": "giving-077-banner.jpg",
+    "drupal_filename": "giving-077-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2024/hero_king.jpg",
+    "alt": "Debra King (SOC WK ’83, SCI ’85G) during a recent trip to the Himalayas."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-fb769906e523-inset_king.jpg",
+    "drupal_filename": "giving-fb769906e523-inset_king.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2024/inset_king.jpg",
+    "alt": "Debra King"
+  }
+]

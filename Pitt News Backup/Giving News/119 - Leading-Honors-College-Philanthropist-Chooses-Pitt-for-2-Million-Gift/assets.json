@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/thumb_martinson_638167968657968323.jpg",
+    "alt": "Leading Honors College Philanthropist Chooses Pitt for $2 Million Gift"
+  },
+  {
+    "role": "banner",
+    "file": "giving-119-banner.jpg",
+    "drupal_filename": "giving-119-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/hero_martinson.jpg",
+    "alt": "John Martinson"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-738f2a451e96-johnmartison.jpg",
+    "drupal_filename": "giving-738f2a451e96-johnmartison.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/johnmartison.jpg",
+    "alt": "John H. Martinson"
+  }
+]

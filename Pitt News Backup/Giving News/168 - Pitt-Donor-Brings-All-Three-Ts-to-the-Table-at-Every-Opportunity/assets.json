@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Browning_thumb_637792310094127319.jpg",
+    "alt": "Pitt Donor Brings All Three “Ts” to the Table at Every Opportunity"
+  },
+  {
+    "role": "banner",
+    "file": "giving-168-banner.jpg",
+    "drupal_filename": "giving-168-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/december2021/browning_hero.jpg",
+    "alt": "Doug Browning (A&S ’72) receiving the Bill Baierl Distinguished Alumni Service Award."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "drupal_filename": "giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-0961192367b9-browning_portrait.jpg",
+    "drupal_filename": "giving-0961192367b9-browning_portrait.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/december2021/browning_portrait.jpg",
+    "alt": "Doug Browning (A&S ’72)"
+  }
+]

@@ -1,0 +1,10 @@
+key: pitt-7565
+headline: Pitt Alumni Association Confers Highest Alumni Award
+summary: The Distinguished Alumni Fellows exemplify all that is possible with a Pitt degree.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=7565&cid=21664&ecid=21664&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 021 - Pitt-Alumni-Association-Confers-Highest-Alumni-Award
+status: review
+date: 
+byline: By Mark Nootbaar
+issues: Publication date not provided

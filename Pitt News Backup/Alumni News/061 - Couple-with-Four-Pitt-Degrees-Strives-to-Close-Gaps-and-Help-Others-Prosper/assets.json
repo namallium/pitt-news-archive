@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/pettigrew_thumbnail_638530067002998426.png",
+    "alt": "Couple with Four Pitt Degrees Strives to Close Gaps and Help Others Prosper"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-061-banner.jpg",
+    "drupal_filename": "alumni-061-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/may2024/hero_pettigrew.jpg",
+    "alt": "Dr. Margaret Larkins-Pettigrew (NURS ’76, MED ’94, GSPIA ’10) and Dr. Chenits Pettigrew (EDUC ’76G) at the Dr. Harvey White Legacy Reunion in 2024."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-b32ca8537c9b-inset_pettigrew2.jpg",
+    "drupal_filename": "alumni-b32ca8537c9b-inset_pettigrew2.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/may2024/inset_pettigrew2.jpg",
+    "alt": "Chenits Pettigrew"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-74fc4db502cf-inset_pettigrew.jpg",
+    "drupal_filename": "alumni-74fc4db502cf-inset_pettigrew.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/may2024/inset_pettigrew.jpg",
+    "alt": "Margaret Larkins-Pettigrew (center) with Toni Weston and Agnus Curry at the Urban League Roland H. Brown Awards Gala."
+  }
+]

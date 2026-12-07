@@ -1,0 +1,11 @@
+key: https://www.pittmed.pitt.edu/news/nitro-fatty-acids-triple-negative-breast-cancer-dna-repair-pathway-bruce-freeman-carola-neumann
+headline: Pitt Researchers Find Positive Signs for Triple-Negative Breast Cancer Treatment
+summary: The team found nitro fatty acids could help treat a drug-resistant cancer.
+url: https://www.pittmed.pitt.edu/news/nitro-fatty-acids-triple-negative-breast-cancer-dna-repair-pathway-bruce-freeman-carola-neumann
+kind: external
+section: Chancellor’s Circle Update
+folder: 007 - Pitt-Researchers-Find-Positive-Signs-for-Triple-Negative-Breast-Cancer-Treatment
+status: complete
+date: 
+byline: 
+issues: 

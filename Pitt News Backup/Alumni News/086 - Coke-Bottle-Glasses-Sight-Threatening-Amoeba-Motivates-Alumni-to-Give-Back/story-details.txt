@@ -1,0 +1,10 @@
+key: pitt-6532
+headline: “Coke Bottle” Glasses & Sight-Threatening Amoeba Motivates Alumni to Give Back
+summary: Barbara (EDUC ’72G) and Bruce (LAW ’73) Wiegand’s ongoing support could lead to blindness cures.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=6532&cid=18584&ecid=18584&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 086 - Coke-Bottle-Glasses-Sight-Threatening-Amoeba-Motivates-Alumni-to-Give-Back
+status: review
+date: 
+byline: 
+issues: Publication date not provided

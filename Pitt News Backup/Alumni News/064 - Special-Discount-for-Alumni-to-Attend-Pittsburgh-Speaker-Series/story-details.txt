@@ -1,0 +1,10 @@
+key: pitt-7013
+headline: Special Discount for Alumni to Attend Pittsburgh Speaker Series
+summary: Now in its 22nd year, the series brings captivating speakers to Heinz Hall for one of the city’s most engaging cultural events. Don’t miss this opportunity to enjoy these events at a special price.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=7013&cid=20090&ecid=20090&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 064 - Special-Discount-for-Alumni-to-Attend-Pittsburgh-Speaker-Series
+status: review
+date: 
+byline: 
+issues: Publication date not provided; No confirmed banner; review original

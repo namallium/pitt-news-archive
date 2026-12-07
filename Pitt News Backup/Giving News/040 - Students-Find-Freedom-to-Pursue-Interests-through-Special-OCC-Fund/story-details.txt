@@ -1,0 +1,10 @@
+key: pitt-7326
+headline: Students Find Freedom to Pursue Interests through Special OCC Fund
+summary: The Sedory Family Inspiration Fund offers support for students in unpaid internships.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=7326&cid=20987&ecid=20987&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 040 - Students-Find-Freedom-to-Pursue-Interests-through-Special-OCC-Fund
+status: review
+date: 
+byline: 
+issues: Publication date not provided

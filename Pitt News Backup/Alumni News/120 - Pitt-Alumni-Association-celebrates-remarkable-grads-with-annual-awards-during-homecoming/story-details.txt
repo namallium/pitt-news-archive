@@ -1,0 +1,10 @@
+key: https://www.pitt.edu/pittwire/features-articles/alumni-association-awards-2022-homecoming
+headline: Pitt Alumni Association celebrates remarkable grads with annual awards during homecoming
+summary: Six notable alumni were feted for their professional achievements, volunteer commitments, and dedication to Pitt.
+url: https://www.pitt.edu/pittwire/features-articles/alumni-association-awards-2022-homecoming
+kind: external
+folder: 120 - Pitt-Alumni-Association-celebrates-remarkable-grads-with-annual-awards-during-homecoming
+status: complete
+date: 
+byline: 
+issues: 

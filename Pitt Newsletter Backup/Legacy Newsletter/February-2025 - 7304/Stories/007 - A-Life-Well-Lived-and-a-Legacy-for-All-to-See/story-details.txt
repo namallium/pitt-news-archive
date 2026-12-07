@@ -1,0 +1,11 @@
+key: pitt-7325
+headline: A Life Well-Lived and a Legacy for All to See
+summary: A look at some of our recently realized gifts and the donors who created them.
+url: https://www.giveto.pitt.edu/?sid=1729&gid=2&pgid=7325
+kind: internal
+section: Tips, Trends, and Timely Updates
+folder: 007 - A-Life-Well-Lived-and-a-Legacy-for-All-to-See
+status: review
+date: 
+byline: 
+issues: Publication date not provided

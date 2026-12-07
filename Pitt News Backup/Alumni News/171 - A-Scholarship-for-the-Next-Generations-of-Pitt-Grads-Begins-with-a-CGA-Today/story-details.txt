@@ -1,0 +1,10 @@
+key: pitt-4872
+headline: A Scholarship for the Next Generations of Pitt Grads Begins with a CGA Today
+summary: Sarita Gopal (A&S ’83) looks for diversity in her retirement income portfolio and on the Pitt campus.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=4872&cid=12888&ecid=12888&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 171 - A-Scholarship-for-the-Next-Generations-of-Pitt-Grads-Begins-with-a-CGA-Today
+status: review
+date: 
+byline: 
+issues: Publication date not provided

@@ -1,0 +1,11 @@
+key: pitt-7477
+headline: A Dream Delayed Becomes a Dream Achieved
+summary: An undergrad degree was not a possibility, but a master’s degree was.
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=7477
+kind: internal
+section: Chancellor’s Circle Update
+folder: 006 - A-Dream-Delayed-Becomes-a-Dream-Achieved
+status: review
+date: 
+byline: 
+issues: Publication date not provided

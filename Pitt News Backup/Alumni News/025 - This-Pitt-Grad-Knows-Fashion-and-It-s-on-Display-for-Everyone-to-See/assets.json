@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Maya_Thumbnail_638930211261260933.png",
+    "alt": "This Pitt Grad Knows Fashion and It’s on Display for Everyone to See"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-025-banner.png",
+    "drupal_filename": "alumni-025-banner.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2025/maya_jones_hero.png",
+    "alt": "Maya Jones (A&S ’25)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-6612de699909-maya_jones_inset_large.jpg",
+    "drupal_filename": "alumni-6612de699909-maya_jones_inset_large.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2025/maya_jones_inset_large.jpeg",
+    "alt": ""
+  }
+]

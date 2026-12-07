@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Murrell_Thumbnail_638778068666167149.png",
+    "alt": "Where Psychology and Business Intersect, There Stands Audrey Murrell"
+  },
+  {
+    "role": "banner",
+    "file": "giving-037-banner.png",
+    "drupal_filename": "giving-037-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/murrell_web_hero.png",
+    "alt": "Murell"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-62c22438e99a-murrell_inset.jpg",
+    "drupal_filename": "giving-62c22438e99a-murrell_inset.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/murrell_inset.jpg",
+    "alt": "Food21"
+  }
+]

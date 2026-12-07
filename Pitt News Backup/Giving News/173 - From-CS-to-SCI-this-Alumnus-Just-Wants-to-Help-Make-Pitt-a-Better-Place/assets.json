@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Mark_Shozda_637769089614996190.jpg",
+    "alt": "From CS to SCI, this Alumnus Just Wants to Help Make Pitt a Better Place"
+  },
+  {
+    "role": "banner",
+    "file": "giving-173-banner.jpg",
+    "drupal_filename": "giving-173-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/nov2021/shozda_hero.jpg",
+    "alt": "Mark Shozda (A&S ’80, KATZ ’92) (center standing) hosts a Dinner with 12 Panthers event in 2020."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-614424aa4314-shozda_1978.jpg",
+    "drupal_filename": "giving-614424aa4314-shozda_1978.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/nov2021/shozda_1978.jpg",
+    "alt": "Students work in the Pitt computer science lab in 1978."
+  }
+]

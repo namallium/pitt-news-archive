@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/greg_Thumbnail_638669105623813026.jpeg",
+    "alt": "A Famous Uncle Helped Him Pay to Attend Pitt, Now He Is Helping Others"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-046-banner.png",
+    "drupal_filename": "alumni-046-banner.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/oct2024/greg_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-8d6da1896252-morris_inset.jpg",
+    "drupal_filename": "alumni-8d6da1896252-morris_inset.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/oct2024/morris_inset.jpg",
+    "alt": ""
+  }
+]

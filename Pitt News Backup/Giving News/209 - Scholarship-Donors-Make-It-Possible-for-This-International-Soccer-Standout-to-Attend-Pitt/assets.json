@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Dexter_thumb_637477924839483266.png",
+    "alt": "Scholarship Donors Make It Possible for This International Soccer Standout to Attend Pitt"
+  },
+  {
+    "role": "banner",
+    "file": "giving-209-banner.jpg",
+    "drupal_filename": "giving-209-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/jan2021/cchero_dexter.jpg",
+    "alt": "Number 13, Alexander Dexter (CGS ’21), outmaneuvers a Notre Dame defender in November 2020"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-7dd15cc772b4-dexter_profile.jpg",
+    "drupal_filename": "giving-7dd15cc772b4-dexter_profile.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/jan2021/dexter_profile.jpg",
+    "alt": "Alexander Dexter (CGS ’21)"
+  }
+]

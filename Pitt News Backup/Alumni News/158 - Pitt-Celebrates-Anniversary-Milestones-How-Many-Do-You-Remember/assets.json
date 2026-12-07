@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/anniversary_thumb_637787047953989921.jpg",
+    "alt": "Pitt Celebrates Anniversary Milestones; How Many Do You Remember?"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-158-banner.jpg",
+    "drupal_filename": "alumni-158-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/december2021/anniversary_hero.jpg",
+    "alt": "University of Pittsburgh O’Hara Dental Clinic circa 1930"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-92ae64dbb0f3-anniversary_businesslogo.jpg",
+    "drupal_filename": "alumni-92ae64dbb0f3-anniversary_businesslogo.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/december2021/anniversary_businesslogo.jpg",
+    "alt": "Pitt Business 25th Anniversary Logo"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-838ebadd320e-anniversary_greek.jpg",
+    "drupal_filename": "alumni-838ebadd320e-anniversary_greek.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/december2021/anniversary_greek.jpg",
+    "alt": "The Greek Nationality Room from 1941a"
+  }
+]

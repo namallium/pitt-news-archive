@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Cynde_Thumbnail_638582023726719121.jpeg",
+    "alt": "Passing the Light of Learning"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-055-banner.png",
+    "drupal_filename": "alumni-055-banner.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/pitt_connection/paa_cyndefrederick_fb.png",
+    "alt": "Cynde Frederick"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-c63b491a1370-cynde_frederick_2.jpg",
+    "drupal_filename": "alumni-c63b491a1370-cynde_frederick_2.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/pitt_connection/cynde_frederick_2.jpg",
+    "alt": "Cynde Frederick"
+  }
+]

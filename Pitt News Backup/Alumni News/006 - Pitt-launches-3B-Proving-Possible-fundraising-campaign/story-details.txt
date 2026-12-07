@@ -1,0 +1,10 @@
+key: pitt-7792
+headline: Pitt launches $3B Proving Possible fundraising campaign
+summary: Campaign will champion transformation and growth at all University schools and campuses
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=7792&cid=22251&ecid=22251&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 006 - Pitt-launches-3B-Proving-Possible-fundraising-campaign
+status: review
+date: 
+byline: 
+issues: Publication date not provided

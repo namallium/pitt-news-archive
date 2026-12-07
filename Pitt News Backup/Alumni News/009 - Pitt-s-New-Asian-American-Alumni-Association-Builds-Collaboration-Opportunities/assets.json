@@ -1,0 +1,19 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/PAA_PC_Thumbnail_480x327_639232654402549431.png",
+    "alt": "Pitt’s New Asian American Alumni Association Builds Collaboration, Opportunities ",
+    "note": "Existing file in original story folder; not included in recovery package. Preserve it."
+  },
+  {
+    "role": "banner",
+    "file": "alumni-009-banner.jpg",
+    "drupal_filename": "alumni-009-banner.jpg",
+    "original_filename": "paa_event26_banner.jpeg",
+    "source_saved_path": "./University of Pittsburgh Philanthropic & Alumni Engagement - Pitt’s New Asian American Alumni Association Builds Collaboration, Opportunities_files/paa_event26_banner.jpeg",
+    "alt": "2026 event",
+    "width": 1023,
+    "height": 402
+  }
+]

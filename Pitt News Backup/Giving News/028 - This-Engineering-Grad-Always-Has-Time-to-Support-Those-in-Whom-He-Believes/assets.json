@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Agbede_Thumbnail_638822131513166758.png",
+    "alt": "This Engineering Grad Always Has Time to Support Those in Whom He Believes"
+  },
+  {
+    "role": "banner",
+    "file": "giving-028-banner.png",
+    "drupal_filename": "giving-028-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/march2025/agdbede_web_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-c5c0a021fc6e-agbede_inset.jpg",
+    "drupal_filename": "giving-c5c0a021fc6e-agbede_inset.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/march2025/agbede_inset.jpeg",
+    "alt": ""
+  }
+]

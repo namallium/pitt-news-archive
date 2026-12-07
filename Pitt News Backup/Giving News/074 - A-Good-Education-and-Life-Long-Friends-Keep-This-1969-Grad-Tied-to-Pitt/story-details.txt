@@ -1,0 +1,10 @@
+key: pitt-6897
+headline: A Good Education and Life-Long Friends Keep This 1969 Grad Tied to Pitt
+summary: Leonard (A&S ’69) and Joy Baxt’s estate plan will add to their already created scholarships.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=6897&cid=19807&ecid=19807&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 074 - A-Good-Education-and-Life-Long-Friends-Keep-This-1969-Grad-Tied-to-Pitt
+status: review
+date: 
+byline: 
+issues: Publication date not provided

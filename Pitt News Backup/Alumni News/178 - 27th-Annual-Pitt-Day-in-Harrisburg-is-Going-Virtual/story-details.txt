@@ -1,0 +1,10 @@
+key: https://www.alumni.pitt.edu/s/1729/alumni/www.cgr.pitt.edu/pitt-day-harrisburg-2021
+headline: 27th Annual Pitt Day in Harrisburg is Going Virtual
+summary: Tuesday, March 23 Join the virtual event and learn how to advocate effectively to government officials, connect with and ask questions to Pennsylvania legislators, take a virtual tour the State Capitol Building, and more.
+url: https://www.alumni.pitt.edu/s/1729/alumni/www.cgr.pitt.edu/pitt-day-harrisburg-2021
+kind: external redirect
+folder: 178 - 27th-Annual-Pitt-Day-in-Harrisburg-is-Going-Virtual
+status: complete
+date: 
+byline: 
+issues: 

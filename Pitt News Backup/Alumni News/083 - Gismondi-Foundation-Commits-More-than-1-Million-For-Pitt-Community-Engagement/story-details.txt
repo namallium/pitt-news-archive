@@ -1,0 +1,10 @@
+key: pitt-6652
+headline: Gismondi Foundation Commits More than $1 Million For Pitt Community Engagement
+summary: John (A&S ’75, LAW ’78) and Lisa Gismondi’s gift will enrich in- and out-of-school programs in four neighborhoods.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=6652&cid=19049&ecid=19049&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 083 - Gismondi-Foundation-Commits-More-than-1-Million-For-Pitt-Community-Engagement
+status: review
+date: 
+byline: 
+issues: Publication date not provided

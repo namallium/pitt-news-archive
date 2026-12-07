@@ -1,0 +1,10 @@
+key: pitt-5379
+headline: A Freedom to Help Others Made Possible by Scholarship Support
+summary: From a troubled past to a future of service through engineering, David Paquette (ENGR ’22) is driving ahead.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=5379&cid=14818&ecid=14818&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 144 - A-Freedom-to-Help-Others-Made-Possible-by-Scholarship-Support
+status: review
+date: 
+byline: 
+issues: Publication date not provided

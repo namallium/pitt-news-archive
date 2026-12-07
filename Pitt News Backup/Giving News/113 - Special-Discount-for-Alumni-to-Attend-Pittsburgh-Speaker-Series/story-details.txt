@@ -1,0 +1,10 @@
+key: pitt-6268
+headline: Special Discount for Alumni to Attend Pittsburgh Speaker Series
+summary: Now in its 21st year, the series brings captivating speakers to Heinz Hall for one of the city’s most engaging cultural events. Don’t miss this opportunity to enjoy these events at a special price.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=6268&cid=17835&ecid=17835&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 113 - Special-Discount-for-Alumni-to-Attend-Pittsburgh-Speaker-Series
+status: review
+date: 
+byline: 
+issues: Publication date not provided; No confirmed banner; review original

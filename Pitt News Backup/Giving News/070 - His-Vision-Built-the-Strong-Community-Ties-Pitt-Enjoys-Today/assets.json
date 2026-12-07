@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/wilds_Thumbnail_480x327_638487746443214187.png",
+    "alt": "His Vision Built the Strong Community Ties Pitt Enjoys Today"
+  },
+  {
+    "role": "banner",
+    "file": "giving-070-banner.jpg",
+    "drupal_filename": "giving-070-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/february2024/hero_wilds.jpg",
+    "alt": "John Wilds"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-a22a7306a729-inset_wilds.jpg",
+    "drupal_filename": "giving-a22a7306a729-inset_wilds.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/february2024/inset_wilds.jpg",
+    "alt": "John Wilds"
+  }
+]

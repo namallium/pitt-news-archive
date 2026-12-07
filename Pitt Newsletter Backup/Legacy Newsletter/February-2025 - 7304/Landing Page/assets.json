@@ -1,0 +1,99 @@
+[
+  {
+    "role": "landing",
+    "file": "images/legacy-7304-landing-001.png",
+    "drupal_filename": "legacy-7304-landing-001.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/pglegacy_weblogo.png",
+    "alt": "Planned Giving"
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-7304-7c8b08fe22-thumbnail.png",
+    "drupal_filename": "legacy-7304-7c8b08fe22-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/letter_newherowhite.jpg",
+    "alt": "placeholder",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-7304-867b095ceb-thumbnail.png",
+    "drupal_filename": "legacy-7304-867b095ceb-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/saxe_thumbnail.png",
+    "alt": "Pitt Launchpad",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-7304-d522c04d23-thumbnail.png",
+    "drupal_filename": "legacy-7304-d522c04d23-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/abiol_thumbnail.png",
+    "alt": "Advocate for Mental Health",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-7304-f7749b450d-thumbnail.png",
+    "drupal_filename": "legacy-7304-f7749b450d-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/murrell_thumbnail.png",
+    "alt": "Murrell",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-7304-8e75c9e44f-thumbnail.png",
+    "drupal_filename": "legacy-7304-8e75c9e44f-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/pearson_thumbnail.png",
+    "alt": "Pearsons",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-7304-ca8f31b891-thumbnail.png",
+    "drupal_filename": "legacy-7304-ca8f31b891-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/detailed_plans_web_hero.png",
+    "alt": "",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-7304-6846c75883-thumbnail.png",
+    "drupal_filename": "legacy-7304-6846c75883-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/recent_gift_web_hero.png",
+    "alt": "",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-7304-750f75e906-thumbnail.png",
+    "drupal_filename": "legacy-7304-750f75e906-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/open_lab_thumbnail.png",
+    "alt": "",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-7304-4c96519383-thumbnail.png",
+    "drupal_filename": "legacy-7304-4c96519383-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/mens_study_thumbnail.png",
+    "alt": "",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-7304-f3d7de0b35-thumbnail.png",
+    "drupal_filename": "legacy-7304-f3d7de0b35-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/honors_thumbnail.png",
+    "alt": "",
+    "width": 600,
+    "height": 600
+  }
+]

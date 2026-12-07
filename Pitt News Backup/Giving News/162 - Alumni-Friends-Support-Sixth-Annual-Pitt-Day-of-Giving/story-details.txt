@@ -1,0 +1,10 @@
+key: pitt-5228
+headline: Alumni, Friends Support Sixth Annual Pitt Day of Giving
+summary: The Pitt community once again showed its generosity and resolve by coming together to support the University on February 22 for the sixth annual Pitt Day of Giving (PDoG).
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=5228&cid=14300&ecid=14300&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 162 - Alumni-Friends-Support-Sixth-Annual-Pitt-Day-of-Giving
+status: review
+date: 
+byline: 
+issues: Publication date not provided; No confirmed banner; review original

@@ -1,0 +1,10 @@
+key: pitt-5123
+headline: From CS to SCI, this Alumnus Just Wants to Help Make Pitt a Better Place
+summary: Mark Shozda gives his time, talent, and treasure to Pitt and helped launch a new school.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=5123&cid=13955&ecid=13955&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 173 - From-CS-to-SCI-this-Alumnus-Just-Wants-to-Help-Make-Pitt-a-Better-Place
+status: review
+date: 
+byline: 
+issues: Publication date not provided

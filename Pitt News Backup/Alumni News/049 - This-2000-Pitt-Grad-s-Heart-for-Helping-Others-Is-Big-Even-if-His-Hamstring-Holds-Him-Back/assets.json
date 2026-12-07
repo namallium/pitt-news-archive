@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Dilday_Thumbnail_638632929956992151.jpeg",
+    "alt": "This 2000 Pitt Grad’s Heart for Helping Others Is Big, Even if His Hamstring Holds Him Back"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-049-banner.png",
+    "drupal_filename": "alumni-049-banner.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/august2024/dilday_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-7ed472132400-dad_and_son.jpg",
+    "drupal_filename": "alumni-7ed472132400-dad_and_son.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/august2024/dad_and_son.jpg",
+    "alt": "Sekou Dilday with his son at a Boston United event"
+  }
+]

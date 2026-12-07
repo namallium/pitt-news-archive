@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Rizzo103NEWS_638009945040908954.jpg",
+    "alt": "Hometown Girl and an Out-of-Town Boy Meet in Bradford"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-119-banner.jpg",
+    "drupal_filename": "alumni-119-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/hero_rizzo.jpg",
+    "alt": "Frank (A&S ’68) and Mary (A&S ’68, SCI ’69) Rizzo during a 2019 visit to the University of Pittsburgh at Bradford."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-4d6c40b99fd5-inset_rizzo2.jpg",
+    "drupal_filename": "alumni-4d6c40b99fd5-inset_rizzo2.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/inset_rizzo2.jpg",
+    "alt": "Frank and Mary Rizzo at the Bradford airport in the mid-1960s."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-e7be69a687f2-inset_rizzo1.jpg",
+    "drupal_filename": "alumni-e7be69a687f2-inset_rizzo1.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/inset_rizzo1.jpg",
+    "alt": "Frank (A&S ’68) and Mary Rizzo (A&S ’68, SCI ’69) in 2018 with Dean of Students K. James Evans. The Rizzos support a fund named in his honor that helps students facing unexpected financial need."
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Korenman_thumb_637804409797753627.jpg",
+    "alt": "This Alumni Couple Gives Smiles to Kids Every Day Through Dentistry and Philanthropy"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-154-banner.jpg",
+    "drupal_filename": "alumni-154-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/december2021/korenman_hero.jpg",
+    "alt": "Ed (A&S ’74, DEN ’78) and Jan (EDUC ’75, ’76G) Korenman"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-6b13d70c22f6-korenman_party.jpg",
+    "drupal_filename": "alumni-6b13d70c22f6-korenman_party.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/december2021/korenman_party.jpg",
+    "alt": "Ed Korenman speaking at a graduation party for one of his students."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-254fc4086dd1-extra-fancy-swash.png",
+    "drupal_filename": "alumni-254fc4086dd1-extra-fancy-swash.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/NEWS_Thumbnail_480x327_638354734022069566.png",
+    "alt": "New Chair Takes Helm of Prestigious Chancellor’s Circle"
+  },
+  {
+    "role": "banner",
+    "file": "giving-086-banner.jpg",
+    "drupal_filename": "giving-086-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/october2023/hero_golden.jpg",
+    "alt": "Lisa Golden"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-dd3e4be272f1-inset_golden.jpg",
+    "drupal_filename": "giving-dd3e4be272f1-inset_golden.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/october2023/inset_golden.jpg",
+    "alt": "Lisa Golden tailgates with classmates and friends before a recent Pitt game."
+  }
+]

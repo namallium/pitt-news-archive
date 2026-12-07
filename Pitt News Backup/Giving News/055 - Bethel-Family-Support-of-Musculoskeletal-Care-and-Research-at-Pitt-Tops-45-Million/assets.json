@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/thumb_bethel_638623261657280093.png",
+    "alt": "Bethel Family Support of Musculoskeletal Care and Research at Pitt Tops $45 Million"
+  },
+  {
+    "role": "banner",
+    "file": "giving-055-banner.jpg",
+    "drupal_filename": "giving-055-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_paawebsite/news/hero_bethel.jpg",
+    "alt": "Orland Bethel"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-a7464381004f-inset_orland_bethel.jpg",
+    "drupal_filename": "giving-a7464381004f-inset_orland_bethel.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_paawebsite/news/inset_orland_bethel.jpg",
+    "alt": "Orland Bethel"
+  }
+]

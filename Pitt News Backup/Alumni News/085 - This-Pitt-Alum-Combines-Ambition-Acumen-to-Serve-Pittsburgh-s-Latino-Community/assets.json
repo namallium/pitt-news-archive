@@ -1,0 +1,15 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Sofia_Thumbnail_480x327_638301058557969705.jpeg",
+    "alt": "This Pitt Alum Combines Ambition, Acumen to Serve Pittsburgh’s Latino Community"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-085-banner.png",
+    "drupal_filename": "alumni-085-banner.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/alm/sofia_hero_with_blue_bg.png",
+    "alt": ""
+  }
+]

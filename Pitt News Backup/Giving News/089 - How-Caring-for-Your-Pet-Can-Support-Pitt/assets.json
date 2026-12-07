@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/petfund_thumbnail_638336517770170914.jpeg",
+    "alt": "How Caring for Your Pet Can Support Pitt"
+  },
+  {
+    "role": "banner",
+    "file": "giving-089-banner.jpg",
+    "drupal_filename": "giving-089-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/sept2023/hero_petfund.jpg",
+    "alt": "Gwenyth Ortman (LAW ’24)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-0d9df7b30702-inset_pittpet.jpg",
+    "drupal_filename": "giving-0d9df7b30702-inset_pittpet.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/sept2023/inset_pittpet.jpg",
+    "alt": "a cute little dog in a Pitt jersey"
+  }
+]

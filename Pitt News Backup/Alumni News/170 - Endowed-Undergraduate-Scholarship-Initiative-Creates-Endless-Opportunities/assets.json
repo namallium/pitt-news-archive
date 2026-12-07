@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Panther_Thumb_637641006440043344.jpg",
+    "alt": "Endowed Undergraduate Scholarship Initiative Creates Endless Opportunities"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-170-banner.jpg",
+    "drupal_filename": "alumni-170-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/august2021/hero_scholarship.jpg",
+    "alt": "Bronze panther statue on campus with Cathedral in the background"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-a15b942e21f3-scholarship_brookep.jpg",
+    "drupal_filename": "alumni-a15b942e21f3-scholarship_brookep.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/august2021/scholarship_brookep.jpg",
+    "alt": "Brooke Pantano (SHRS '20)"
+  }
+]

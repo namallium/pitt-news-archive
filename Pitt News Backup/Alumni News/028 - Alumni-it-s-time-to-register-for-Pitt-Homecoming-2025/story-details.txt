@@ -1,0 +1,10 @@
+key: https://www.pittwire.pitt.edu/announcements-and-updates/2025/08/14/paa-homecoming-registration
+headline: Alumni, it’s time to register for Pitt Homecoming 2025
+summary: Are you ready to reconnect with friends, make new memories and, of course, hail to Pitt? Join the Pitt Alumni Association for a full schedule of alumni events starting Oct. 23 at Pitt Homecoming 2025.
+url: https://www.pittwire.pitt.edu/announcements-and-updates/2025/08/14/paa-homecoming-registration
+kind: external
+folder: 028 - Alumni-it-s-time-to-register-for-Pitt-Homecoming-2025
+status: complete
+date: 
+byline: 
+issues: 

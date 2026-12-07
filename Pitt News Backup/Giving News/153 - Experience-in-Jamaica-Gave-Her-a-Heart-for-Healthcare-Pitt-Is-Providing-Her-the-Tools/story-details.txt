@@ -1,0 +1,10 @@
+key: pitt-5412
+headline: Experience in Jamaica Gave Her a Heart for Healthcare; Pitt Is Providing Her the Tools
+summary: Rena Reid (PHARM ’24) wants to help underserved populations and sees her degree as the best way to do it.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=5412&cid=14957&ecid=14957&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 153 - Experience-in-Jamaica-Gave-Her-a-Heart-for-Healthcare-Pitt-Is-Providing-Her-the-Tools
+status: review
+date: 
+byline: 
+issues: Publication date not provided

@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Jorge_Thumbnail_638905059651259291.jpeg",
+    "alt": "A Career of Saving Lives Includes a Bequest to Continue the Work"
+  },
+  {
+    "role": "banner",
+    "file": "giving-018-banner.png",
+    "drupal_filename": "giving-018-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2025/jorge_hero.png",
+    "alt": "Jorge Reyes"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-2120229267c2-reyes_inset.jpg",
+    "drupal_filename": "giving-2120229267c2-reyes_inset.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2025/reyes_inset.jpg",
+    "alt": ""
+  }
+]

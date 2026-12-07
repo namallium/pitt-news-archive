@@ -1,0 +1,43 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Sedory_Thumbnail_638735803408908440.jpeg",
+    "alt": "Students Find Freedom to Pursue Interests through Special OCC Fund Created by Alumni"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-043-banner.png",
+    "drupal_filename": "alumni-043-banner.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/dec2024/sedory_web_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-ad89384fc13f-anna_inset.jpg",
+    "drupal_filename": "alumni-ad89384fc13f-anna_inset.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/dec2024/anna_inset.jpeg",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-86820ccf70a4-sammy_inset.jpg",
+    "drupal_filename": "alumni-86820ccf70a4-sammy_inset.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/dec2024/sammy_inset.jpeg",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-aecf2640bdc6-neha_inset.jpg",
+    "drupal_filename": "alumni-aecf2640bdc6-neha_inset.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/dec2024/neha_inset.jpeg",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-2633764b5f97-sedory_thumbnail.png",
+    "drupal_filename": "alumni-2633764b5f97-sedory_thumbnail.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/dec2024/sedory_thumbnail.png",
+    "alt": ""
+  }
+]

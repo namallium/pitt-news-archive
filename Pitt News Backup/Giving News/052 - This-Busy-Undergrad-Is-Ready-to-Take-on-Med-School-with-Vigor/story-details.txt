@@ -1,0 +1,10 @@
+key: pitt-7242
+headline: This Busy Undergrad Is Ready to Take on Med School with Vigor
+summary: Benjamin Leslie’s (ENGR ’24, MED ’28) experiences include research, entrepreneurship, and hands-on work in a clinic.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=7242&cid=20706&ecid=20706&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 052 - This-Busy-Undergrad-Is-Ready-to-Take-on-Med-School-with-Vigor
+status: review
+date: 
+byline: 
+issues: Publication date not provided

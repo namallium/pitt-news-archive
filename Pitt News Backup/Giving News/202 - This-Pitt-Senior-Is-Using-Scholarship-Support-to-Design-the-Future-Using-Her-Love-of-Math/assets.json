@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Foust_THUMB_637502053520696404.jpg",
+    "alt": "This Pitt Senior Is Using Scholarship Support to Design the Future Using Her Love of Math"
+  },
+  {
+    "role": "banner",
+    "file": "giving-202-banner.jpg",
+    "drupal_filename": "giving-202-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/jan2021/cchero_foust.jpg",
+    "alt": "Julia Foust (ENGR ’21) outside Benedum Hall where she spends countless hours as an undergraduate."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-e590f472769c-foust_nemeth.jpg",
+    "drupal_filename": "giving-e590f472769c-foust_nemeth.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/jan2021/foust_nemeth.jpg",
+    "alt": "Eleanor and Ed Nemeth (ENGR ’60, PhD ’67) at a Celebration of Scholarship event on campus."
+  }
+]

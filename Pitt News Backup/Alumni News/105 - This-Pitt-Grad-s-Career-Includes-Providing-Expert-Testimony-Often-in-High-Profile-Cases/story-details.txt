@@ -1,0 +1,10 @@
+key: pitt-6144
+headline: This Pitt Grad’s Career Includes Providing Expert Testimony, Often in High-Profile Cases
+summary: Barry Epstein (KGSB ’79PhD) is a forensic accountant, philanthropist, and life-long advocate of higher education.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=6144&cid=17462&ecid=17462&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 105 - This-Pitt-Grad-s-Career-Includes-Providing-Expert-Testimony-Often-in-High-Profile-Cases
+status: review
+date: 
+byline: 
+issues: Publication date not provided

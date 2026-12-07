@@ -1,0 +1,10 @@
+key: pitt-7006
+headline: Anonymous Donor Gift Supports SmartTech Implementation Hub for Paralysis Care
+summary: Thanks to a generous investment, Pitt launched an innovative research hub using smart technology interventions.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=7006&cid=20073&ecid=20073&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 068 - Anonymous-Donor-Gift-Supports-SmartTech-Implementation-Hub-for-Paralysis-Care
+status: review
+date: 
+byline: 
+issues: Publication date not provided

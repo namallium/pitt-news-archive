@@ -1,0 +1,10 @@
+key: pitt-6436
+headline: Alumni-Led Entrepreneurship and Philanthropy Partnership Yields Early Returns
+summary: The Big Idea Advantage Fund mixes financial support, mentorship, and guidance for Pitt-related startups.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=6436&cid=18331&ecid=18331&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 089 - Alumni-Led-Entrepreneurship-and-Philanthropy-Partnership-Yields-Early-Returns
+status: review
+date: 
+byline: 
+issues: Publication date not provided

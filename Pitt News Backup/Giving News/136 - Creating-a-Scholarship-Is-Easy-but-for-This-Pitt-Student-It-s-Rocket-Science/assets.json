@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/My_project1_3_637997778944036799.jpg",
+    "alt": "Creating a Scholarship Is Easy; but for This Pitt Student It’s Rocket Science"
+  },
+  {
+    "role": "banner",
+    "file": "giving-136-banner.jpg",
+    "drupal_filename": "giving-136-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/august2022/hero_schunn.jpg",
+    "alt": "Nikolas Schunn (ENGR ’23) at a recent student engineering convention."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-79250171340f-inset_schunn.jpg",
+    "drupal_filename": "giving-79250171340f-inset_schunn.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/august2022/inset_schunn.jpg",
+    "alt": "Nikolas Schunn (ENGR ’23) with his fellow SpaceX interns."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "drupal_filename": "giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  }
+]

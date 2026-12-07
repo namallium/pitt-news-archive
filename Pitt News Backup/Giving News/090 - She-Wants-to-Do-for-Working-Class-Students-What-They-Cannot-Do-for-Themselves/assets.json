@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/harris_schenz_Thumbnail_480x327_638324448449365213.jpeg",
+    "alt": "She Wants to Do for Working Class Students What They Cannot Do for Themselves"
+  },
+  {
+    "role": "banner",
+    "file": "giving-090-banner.jpg",
+    "drupal_filename": "giving-090-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/sept2023/hero_harris-schenz.jpg",
+    "alt": "Beverly Harris-Schenz in the German Nationality Room."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "drupal_filename": "giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-bb95e0ca9aba-inset_harris-schenz.jpg",
+    "drupal_filename": "giving-bb95e0ca9aba-inset_harris-schenz.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/sept2023/inset_harris-schenz.jpg",
+    "alt": "Beverly Harris-Schenz enjoys visiting the Frick Fine Arts Building."
+  }
+]

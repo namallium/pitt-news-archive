@@ -1,0 +1,10 @@
+key: pitt-5668
+headline: As an Ethics Expert, Mark Pastin Influenced the Nation; As a Donor, He Influences Research
+summary: His bequest will help PhD candidates be more secure in their endeavors.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=5668&cid=15914&ecid=15914&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 127 - As-an-Ethics-Expert-Mark-Pastin-Influenced-the-Nation-As-a-Donor-He-Influences-Research
+status: review
+date: 
+byline: 
+issues: Publication date not provided

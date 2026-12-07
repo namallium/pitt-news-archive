@@ -1,0 +1,40 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-7304-8e75c9e44f-thumbnail.png",
+    "drupal_filename": "legacy-7304-8e75c9e44f-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/pearson_thumbnail.png",
+    "alt": "Pearsons",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-7304-8e75c9e44f-original-thumbnail.png"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-7304-8e75c9e44f-banner.jpg",
+    "drupal_filename": "legacy-7304-8e75c9e44f-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/pearson_hero_large.jpeg",
+    "alt": "Joe and Jack"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-7304-8e75c9e44f-inline-002.jpg",
+    "drupal_filename": "legacy-7304-8e75c9e44f-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/jack_1_large.jpeg",
+    "alt": "Jack"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-7304-8e75c9e44f-inline-003.jpg",
+    "drupal_filename": "legacy-7304-8e75c9e44f-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/joe_1_large.jpeg",
+    "alt": "Joe"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-7304-8e75c9e44f-inline-004.jpg",
+    "drupal_filename": "legacy-7304-8e75c9e44f-inline-004.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/website_image_2.jpeg",
+    "alt": "Screen image of the Forevergreen App"
+  }
+]

@@ -1,0 +1,11 @@
+key: pitt-7750
+headline: A Chance Encounter at the Law School Changed His Trajectory
+summary: Meeting a fellow law grad and the dean turned into a new job and eventually naming a fellowship.
+url: https://www.giveto.pitt.edu/?sid=1729&gid=2&pgid=7750
+kind: internal
+section: Featured Stories
+folder: 005 - A-Chance-Encounter-at-the-Law-School-Changed-His-Trajectory
+status: review
+date: 
+byline: 
+issues: Publication date not provided

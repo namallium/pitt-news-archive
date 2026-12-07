@@ -1,0 +1,10 @@
+key: pitt-7467
+headline: She Was at Pitt for Nine Years, But She Has Her Own Way of Counting
+summary: Ferne Mosley (A&S ’85) includes her years at Falk Laboratory School.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=7467&cid=21405&ecid=21405&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 019 - She-Was-at-Pitt-for-Nine-Years-But-She-Has-Her-Own-Way-of-Counting
+status: review
+date: 
+byline: 
+issues: Publication date not provided

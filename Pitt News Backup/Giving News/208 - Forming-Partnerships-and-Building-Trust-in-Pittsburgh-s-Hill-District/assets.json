@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Hill_District_CEC_637483824711374521.jpg",
+    "alt": "Forming Partnerships and Building Trust in Pittsburgh’s Hill District "
+  },
+  {
+    "role": "banner",
+    "file": "giving-208-banner.jpg",
+    "drupal_filename": "giving-208-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/jan2021/cchero_cec.jpg",
+    "alt": "Street rendering of The Hill District Community Engagement Center that will occupy the third floor of the redeveloped New Granada Theater."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-d863dba2fbe8-cec_holbrook.jpg",
+    "drupal_filename": "giving-d863dba2fbe8-cec_holbrook.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/jan2021/cec_holbrook.jpg",
+    "alt": "Hill CEC Director Kirk Holbrook"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-97f540d4bc51-cec_zoom.jpg",
+    "drupal_filename": "giving-97f540d4bc51-cec_zoom.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/jan2021/cec_zoom.jpg",
+    "alt": "Pitt SCI students teach Hill District residents the basics of using Zoom during a class in December 2020."
+  }
+]

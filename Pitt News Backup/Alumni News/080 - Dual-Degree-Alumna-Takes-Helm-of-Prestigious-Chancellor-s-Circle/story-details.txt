@@ -1,0 +1,10 @@
+key: pitt-6676
+headline: Dual Degree Alumna Takes Helm of Prestigious Chancellor’s Circle
+summary: Lisa Golden (A&S ’93, KGSB ’22) is excited by new challenge and growing her circle of Pitt friends.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=6676&cid=19179&ecid=19179&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 080 - Dual-Degree-Alumna-Takes-Helm-of-Prestigious-Chancellor-s-Circle
+status: review
+date: 
+byline: 
+issues: Publication date not provided

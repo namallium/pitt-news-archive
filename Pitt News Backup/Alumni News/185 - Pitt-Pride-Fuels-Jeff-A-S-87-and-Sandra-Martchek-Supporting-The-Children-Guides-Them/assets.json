@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Martcheck_Thumb_637417571027094112.jpg",
+    "alt": "Pitt Pride Fuels Jeff (A&S ’87) and Sandra Martchek, Supporting “The Children” Guides Them"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-185-banner.jpg",
+    "drupal_filename": "alumni-185-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/hero_martchek.jpg",
+    "alt": "Jeff and Sandra Martchek"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-254fc4086dd1-extra-fancy-swash.png",
+    "drupal_filename": "alumni-254fc4086dd1-extra-fancy-swash.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-af3ebea036c8-vh_overview.jpg",
+    "drupal_filename": "alumni-af3ebea036c8-vh_overview.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/vh_overview.jpg",
+    "alt": "Victory Heights overview"
+  }
+]

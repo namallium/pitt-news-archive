@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Pitt_Global_News_637943361948874939.jpg",
+    "alt": "Study Abroad Program Gets New Name and Philosophy"
+  },
+  {
+    "role": "banner",
+    "file": "giving-147-banner.jpg",
+    "drupal_filename": "giving-147-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2022/hero_studyaway.jpg",
+    "alt": "Pitt students studying abroad in England."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-49baa284997e-studyaway_map.jpg",
+    "drupal_filename": "giving-49baa284997e-studyaway_map.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2022/studyaway_map.jpg",
+    "alt": "map of the world"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-76efdbc2ccee-studyaway_heather.jpg",
+    "drupal_filename": "giving-76efdbc2ccee-studyaway_heather.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2022/studyaway_heather.jpg",
+    "alt": "Allaina Wagner (A&S ’24)"
+  }
+]

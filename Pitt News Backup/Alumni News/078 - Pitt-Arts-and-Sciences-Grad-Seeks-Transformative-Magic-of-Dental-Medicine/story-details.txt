@@ -1,0 +1,10 @@
+key: pitt-6711
+headline: Pitt Arts and Sciences Grad Seeks “Transformative Magic” of Dental Medicine
+summary: Scholarship support fuels Kevin Lu’s (A&S ’22) goal of closing the oral health disparities gap.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=6711&cid=19278&ecid=19278&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 078 - Pitt-Arts-and-Sciences-Grad-Seeks-Transformative-Magic-of-Dental-Medicine
+status: review
+date: 
+byline: 
+issues: Publication date not provided

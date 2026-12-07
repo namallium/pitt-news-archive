@@ -1,0 +1,10 @@
+key: pitt-7397
+headline: The Giorgio Foundation and Pitt Establish $2 Million Chair in Neurosurgery
+summary: 
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=7397&cid=21227&ecid=21227&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 029 - The-Giorgio-Foundation-and-Pitt-Establish-2-Million-Chair-in-Neurosurgery
+status: review
+date: 
+byline: 
+issues: Publication date not provided

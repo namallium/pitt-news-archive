@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Cohens_Thumbnail_480x327_639052755745689550.jpeg",
+    "alt": "Their Love for Pitt Transforms Meals for Students"
+  },
+  {
+    "role": "banner",
+    "file": "giving-012-banner.png",
+    "drupal_filename": "giving-012-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/giving/cohens_hero_945x371.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-44ebe2bda52b-cohens_wedding.jpg",
+    "drupal_filename": "giving-44ebe2bda52b-cohens_wedding.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/giving/cohens_wedding.jpeg",
+    "alt": "Michael (A&S ’92, BUS ’93G) and Reina Cohen expressed their love for each other and Pitt in a Heinz Chapel ceremony."
+  }
+]

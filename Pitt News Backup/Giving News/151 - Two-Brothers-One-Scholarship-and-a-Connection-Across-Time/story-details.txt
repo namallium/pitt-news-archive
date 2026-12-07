@@ -1,0 +1,10 @@
+key: pitt-5431
+headline: Two Brothers, One Scholarship, and a Connection Across Time
+summary: A scholarship created 50 years ago helps students realize their dreams today.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=5431&cid=15000&ecid=15000&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 151 - Two-Brothers-One-Scholarship-and-a-Connection-Across-Time
+status: review
+date: 
+byline: 
+issues: Publication date not provided

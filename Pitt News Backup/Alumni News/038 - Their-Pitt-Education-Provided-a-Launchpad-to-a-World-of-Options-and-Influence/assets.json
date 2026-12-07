@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Saxe_Thumbnail_638796194089211205.png",
+    "alt": "Their Pitt Education Provided a Launchpad to a World of Options and Influence"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-038-banner.png",
+    "drupal_filename": "alumni-038-banner.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/saxe_hero.png",
+    "alt": "Leonard Saxe"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-04cee122fa3d-saxe_inset_large.jpg",
+    "drupal_filename": "alumni-04cee122fa3d-saxe_inset_large.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/saxe_inset_large.jpeg",
+    "alt": ""
+  }
+]

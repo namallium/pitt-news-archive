@@ -1,0 +1,89 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Alumni_awards_26_Thumbnail_480x327_639237853587022811.png",
+    "alt": "Pitt’s 2026 Alumni Awards Honorees ",
+    "note": "Existing file in original story folder; not included in recovery package. Preserve it."
+  },
+  {
+    "role": "banner",
+    "file": "alumni-008-banner.png",
+    "drupal_filename": "alumni-008-banner.png",
+    "original_filename": "paa_alumniawards_945x500.png",
+    "source_saved_path": "./University of Pittsburgh Philanthropic & Alumni Engagement - Pitt’s 2026 Alumni Awards Honorees_files/paa_alumniawards_945x500.png",
+    "alt": "",
+    "width": 945,
+    "height": 500
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-008-moye_3_large.jpg",
+    "drupal_filename": "alumni-008-moye_3_large.jpg",
+    "original_filename": "moye_3_large.jpeg",
+    "source_saved_path": "./University of Pittsburgh Philanthropic & Alumni Engagement - Pitt’s 2026 Alumni Awards Honorees_files/moye_3_large.jpeg",
+    "alt": "",
+    "width": 614,
+    "height": 767
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-008-munsch_-_headshot.jpg",
+    "drupal_filename": "alumni-008-munsch_-_headshot.jpg",
+    "original_filename": "munsch_-_headshot.jpeg",
+    "source_saved_path": "./University of Pittsburgh Philanthropic & Alumni Engagement - Pitt’s 2026 Alumni Awards Honorees_files/munsch_-_headshot.jpeg",
+    "alt": "",
+    "width": 480,
+    "height": 600
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-008-benjamin_cardin_large.jpg",
+    "drupal_filename": "alumni-008-benjamin_cardin_large.jpg",
+    "original_filename": "benjamin_cardin_large.jpeg",
+    "source_saved_path": "./University of Pittsburgh Philanthropic & Alumni Engagement - Pitt’s 2026 Alumni Awards Honorees_files/benjamin_cardin_large.jpeg",
+    "alt": "",
+    "width": 614,
+    "height": 767
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-008-njie_head_shot_submited_large.jpg",
+    "drupal_filename": "alumni-008-njie_head_shot_submited_large.jpg",
+    "original_filename": "njie_head_shot_submited_large.jpeg",
+    "source_saved_path": "./University of Pittsburgh Philanthropic & Alumni Engagement - Pitt’s 2026 Alumni Awards Honorees_files/njie_head_shot_submited_large.jpeg",
+    "alt": "",
+    "width": 614,
+    "height": 767
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-008-priore_headshot.jpg",
+    "drupal_filename": "alumni-008-priore_headshot.jpg",
+    "original_filename": "priore_headshot.jpeg",
+    "source_saved_path": "./University of Pittsburgh Philanthropic & Alumni Engagement - Pitt’s 2026 Alumni Awards Honorees_files/priore_headshot.jpeg",
+    "alt": "",
+    "width": 614,
+    "height": 767
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-008-rick_gradisek_headshot.jpg",
+    "drupal_filename": "alumni-008-rick_gradisek_headshot.jpg",
+    "original_filename": "rick_gradisek_headshot.jpeg",
+    "source_saved_path": "./University of Pittsburgh Philanthropic & Alumni Engagement - Pitt’s 2026 Alumni Awards Honorees_files/rick_gradisek_headshot.jpeg",
+    "alt": "",
+    "width": 614,
+    "height": 767
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-008-orland_bethel_large.jpg",
+    "drupal_filename": "alumni-008-orland_bethel_large.jpg",
+    "original_filename": "orland_bethel_large.jpeg",
+    "source_saved_path": "./University of Pittsburgh Philanthropic & Alumni Engagement - Pitt’s 2026 Alumni Awards Honorees_files/orland_bethel_large.jpeg",
+    "alt": "",
+    "width": 614,
+    "height": 767
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/thumbnail_alumnimedal_637690464774632731.jpg",
+    "alt": "Annual Alumni Awards Spark Pride at Homecoming Event"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-165-banner.jpg",
+    "drupal_filename": "alumni-165-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_paawebsite/news/hero_alumnimedal.jpg",
+    "alt": "Alumni Awardee medals shine on a table, waiting for their recipients"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-243bb2c98239-drjagdishsheth_new.jpg",
+    "drupal_filename": "alumni-243bb2c98239-drjagdishsheth_new.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_paawebsite/alumni_recognition/drjagdishsheth_new.jpg",
+    "alt": "Dr. Jagdish Sheth"
+  }
+]

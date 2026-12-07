@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/ngo_Thumbnail_480x327_638463473062081764.png",
+    "alt": "How Raising Backyard Chickens Led This Student to Plastic Recycling"
+  },
+  {
+    "role": "banner",
+    "file": "giving-073-banner.jpg",
+    "drupal_filename": "giving-073-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2024/hero_ngo.jpg",
+    "alt": "Stacey Ngo (ENGR ’25)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-b8ebba454c86-inset_ngo.jpg",
+    "drupal_filename": "giving-b8ebba454c86-inset_ngo.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2024/inset_ngo.jpg",
+    "alt": ""
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/hero_parham_638210475127230708.jpg",
+    "alt": "Forget About the Beat of a Different Drummer; This Is About Marching in the Band"
+  },
+  {
+    "role": "banner",
+    "file": "giving-108-banner.jpg",
+    "drupal_filename": "giving-108-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/april2023/hero_parham.jpg",
+    "alt": "Neil Parham (A&S ’01, EDUC ’05G) visits Sutherland Hall where he was a resident most of his college career."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-85b9beacb3ce-parham_band.jpg",
+    "drupal_filename": "giving-85b9beacb3ce-parham_band.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/april2023/parham_band.jpg",
+    "alt": "Neal Parham from his Pitt marching band days."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-59c084e7f7fe-parham_souvenir.jpg",
+    "drupal_filename": "giving-59c084e7f7fe-parham_souvenir.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/april2023/parham_souvenir.jpg",
+    "alt": "Mexican tribal wooden mask with Pitt carved into it"
+  }
+]

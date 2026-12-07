@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/My_project1_637973641438087338.jpg",
+    "alt": "As an Ethics Expert, Mark Pastin Influenced the Nation; As a Donor, He Influences Research"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-127-banner.jpg",
+    "drupal_filename": "alumni-127-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/august2022/hero_pastin.jpg",
+    "alt": "Mark Pastin (A&S ’70) in his home office."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-2a400593cfad-inset_pastin.jpg",
+    "drupal_filename": "alumni-2a400593cfad-inset_pastin.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/august2022/inset_pastin.jpg",
+    "alt": "Beth Piraino"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-254fc4086dd1-extra-fancy-swash.png",
+    "drupal_filename": "alumni-254fc4086dd1-extra-fancy-swash.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  }
+]

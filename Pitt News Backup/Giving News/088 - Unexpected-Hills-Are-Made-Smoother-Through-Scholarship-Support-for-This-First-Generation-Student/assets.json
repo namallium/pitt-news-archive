@@ -1,0 +1,36 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Shamiah_Williams_Thumbnail_480x327_638342532785187940.jpeg",
+    "alt": "Unexpected Hills Are Made Smoother Through Scholarship Support for This First-Generation Student"
+  },
+  {
+    "role": "banner",
+    "file": "giving-088-banner.jpg",
+    "drupal_filename": "giving-088-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/sept2023/hero_williams.jpg",
+    "alt": "Shamiah Williams (ENGR ’26) "
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-e2622721078c-inset_williams.jpg",
+    "drupal_filename": "giving-e2622721078c-inset_williams.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/sept2023/inset_williams.jpg",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "drupal_filename": "giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-52042d04cd52-inset_williams2.jpg",
+    "drupal_filename": "giving-52042d04cd52-inset_williams2.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/sept2023/inset_williams2.jpg",
+    "alt": ""
+  }
+]

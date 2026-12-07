@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/thumb_jackkeeler_637937457719893689.jpg",
+    "alt": "2022 Business Grad Ready to Launch Career with Big Three Accounting Firm Thanks to Scholarship"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-133-banner.jpg",
+    "drupal_filename": "alumni-133-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2022/hero_jack.jpg",
+    "alt": "Jack Keeler (BUS ’22)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-ab66e3423cc5-jack_london.jpg",
+    "drupal_filename": "alumni-ab66e3423cc5-jack_london.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2022/jack_london.jpg",
+    "alt": "Jack Keeler (Top left) while studying abroad in London"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-f66248369c73-jack_video.jpg",
+    "drupal_filename": "alumni-f66248369c73-jack_video.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2022/jack_video.jpg",
+    "alt": "screenshot of Jack talking in a video about the scholarship support he received"
+  }
+]

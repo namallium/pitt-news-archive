@@ -1,0 +1,10 @@
+key: pitt-5075
+headline: Pitt Grad’s Thinking and Activism Drive this Former Congressman to Empower Others
+summary: Lawyer, politician, lobbyist … it started with a special professor-student relationship.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=5075&cid=13743&ecid=13743&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 162 - Pitt-Grad-s-Thinking-and-Activism-Drive-this-Former-Congressman-to-Empower-Others
+status: review
+date: 
+byline: 
+issues: Publication date not provided

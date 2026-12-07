@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Agbede_Thumbnail_638822133271850789.png",
+    "alt": "This Engineering Grad Always Has Time to Support Those in Whom He Believes"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-035-banner.png",
+    "drupal_filename": "alumni-035-banner.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/march2025/agdbede_web_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-d6c0a2d581ce-agbede_inset.jpg",
+    "drupal_filename": "alumni-d6c0a2d581ce-agbede_inset.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/march2025/agbede_inset.jpeg",
+    "alt": ""
+  }
+]

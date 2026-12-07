@@ -1,0 +1,10 @@
+key: pitt-5220
+headline: “Deathly Good Entertainment” an Interesting Capstone Project by a Unique Alumna
+summary: Without scholarship support Kiara De Vore (UPG ’21) might not have studied Roman amphitheaters.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=5220&cid=14282&ecid=14282&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 164 - Deathly-Good-Entertainment-an-Interesting-Capstone-Project-by-a-Unique-Alumna
+status: review
+date: 
+byline: 
+issues: Publication date not provided

@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/thumbnail_honors_638524857347117260.png",
+    "alt": "Frederick Honors College Dean’s Suite to Carry Name of Program’s Founder, G. Alec Stewart"
+  },
+  {
+    "role": "banner",
+    "file": "giving-065-banner.jpg",
+    "drupal_filename": "giving-065-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/may2024/hero_honors.jpg",
+    "alt": "student on the steps of the Honors Suite"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-954fd1b8e5a7-inset_honors.jpg",
+    "drupal_filename": "giving-954fd1b8e5a7-inset_honors.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/may2024/inset_honors.jpg",
+    "alt": "students spending time in the Honors suite lounge"
+  }
+]

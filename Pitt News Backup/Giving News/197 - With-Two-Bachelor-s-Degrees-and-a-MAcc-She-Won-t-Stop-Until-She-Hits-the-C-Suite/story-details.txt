@@ -1,0 +1,10 @@
+key: pitt-4634
+headline: With Two Bachelor’s Degrees and a MAcc, She Won’t Stop Until She Hits the C-Suite
+summary: Katie Gerber (CBA ’21) chartered a women in business group on campus and strives to empower others.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=4634&cid=11808&ecid=11808&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 197 - With-Two-Bachelor-s-Degrees-and-a-MAcc-She-Won-t-Stop-Until-She-Hits-the-C-Suite
+status: review
+date: 
+byline: 
+issues: Publication date not provided

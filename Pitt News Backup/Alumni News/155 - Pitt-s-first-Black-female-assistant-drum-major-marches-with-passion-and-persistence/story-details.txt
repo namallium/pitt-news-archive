@@ -1,0 +1,10 @@
+key: https://www.pitt.edu/pittwire/features-articles/pitt-band-assistant-drum-major-dejovia-davis%EF%BB%BF
+headline: Pitt’s first Black female assistant drum major marches with passion and persistence
+summary: "Pitt Band exceeded my expectations and has been the best part of my experience," Davis said.
+url: https://www.pitt.edu/pittwire/features-articles/pitt-band-assistant-drum-major-dejovia-davis%EF%BB%BF
+kind: external
+folder: 155 - Pitt-s-first-Black-female-assistant-drum-major-marches-with-passion-and-persistence
+status: complete
+date: 
+byline: 
+issues: 

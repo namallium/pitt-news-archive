@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Max_Laun_Thumbnail_638614716881927657.png",
+    "alt": "This 1988 Law Grad Thinks and Acts Both Globally and Locally"
+  },
+  {
+    "role": "banner",
+    "file": "giving-057-banner.png",
+    "drupal_filename": "giving-057-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/august2024/max_laun_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-b2f510500c56-max_laun.jpg",
+    "drupal_filename": "giving-b2f510500c56-max_laun.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/august2024/max_laun.jpeg",
+    "alt": ""
+  }
+]

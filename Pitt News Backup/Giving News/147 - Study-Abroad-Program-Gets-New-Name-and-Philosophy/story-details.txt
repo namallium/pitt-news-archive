@@ -1,0 +1,10 @@
+key: pitt-5587
+headline: Study Abroad Program Gets New Name and Philosophy
+summary: Pitt Global Experiences Office launches a new era in experiential learning.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=5587&cid=15644&ecid=15644&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 147 - Study-Abroad-Program-Gets-New-Name-and-Philosophy
+status: review
+date: 
+byline: 
+issues: Publication date not provided

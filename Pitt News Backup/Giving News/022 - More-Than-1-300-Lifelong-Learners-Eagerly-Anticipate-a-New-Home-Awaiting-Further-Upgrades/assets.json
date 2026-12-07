@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Osher_Thumbnail_480x327_638880882567059857.png",
+    "alt": "More Than 1,300 Lifelong Learners Eagerly Anticipate a New Home, Awaiting Further Upgrades"
+  },
+  {
+    "role": "banner",
+    "file": "giving-022-banner.png",
+    "drupal_filename": "giving-022-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2025/osher_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-ddad9246d2a7-osher_inset_1_large.jpg",
+    "drupal_filename": "giving-ddad9246d2a7-osher_inset_1_large.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2025/osher_inset_1_large.jpeg",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-4dd6d0fcee58-osher_inset_2_large.jpg",
+    "drupal_filename": "giving-4dd6d0fcee58-osher_inset_2_large.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2025/osher_inset_2_large.jpeg",
+    "alt": ""
+  }
+]

@@ -1,0 +1,10 @@
+key: pitt-4914
+headline: Taking Care of Your Children—and Pitt—With an Investment Grade Gift
+summary: The SECURE Act severely limits IRA beneficiary options; a CRUT solves the problem.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=4914&cid=13083&ecid=13083&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 185 - Taking-Care-of-Your-Children-and-Pitt-With-an-Investment-Grade-Gift
+status: review
+date: 
+byline: 
+issues: Publication date not provided

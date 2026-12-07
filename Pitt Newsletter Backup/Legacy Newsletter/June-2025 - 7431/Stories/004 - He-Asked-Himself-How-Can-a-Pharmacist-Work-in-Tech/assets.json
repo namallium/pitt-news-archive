@@ -1,0 +1,26 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-7431-b78a47c8f4-thumbnail.png",
+    "drupal_filename": "legacy-7431-b78a47c8f4-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2025/walter_thumbnail.png",
+    "alt": "Walter Nieves-Canabal",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-7431-b78a47c8f4-original-thumbnail.png"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-7431-b78a47c8f4-banner.png",
+    "drupal_filename": "legacy-7431-b78a47c8f4-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2025/walter_hero.png",
+    "alt": "Walter Nieves-Canabal (PHARM ’27)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-7431-b78a47c8f4-inline-002.png",
+    "drupal_filename": "legacy-7431-b78a47c8f4-inline-002.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2025/walter_inset.png",
+    "alt": "Walter Nieves-Canabal works on the VR pharmacist trainer being developed at Pitt"
+  }
+]

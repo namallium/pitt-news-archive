@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/William_George_thumb_637798288172081807.jpg",
+    "alt": "Earning a Degree in Physical Therapy at Pitt Is His Way of Helping Others"
+  },
+  {
+    "role": "banner",
+    "file": "giving-166-banner.jpg",
+    "drupal_filename": "giving-166-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/december2021/george_hero.jpg",
+    "alt": "William George (A&S ’24) on his high school graduation day as he prepares to become a Pittsburgher."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "drupal_filename": "giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-2ff730613bd5-george_campus.jpg",
+    "drupal_filename": "giving-2ff730613bd5-george_campus.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/december2021/george_campus.jpg",
+    "alt": "Building access and student mobility was greatly curtailed during the height of the COVID-19 pandemic."
+  }
+]

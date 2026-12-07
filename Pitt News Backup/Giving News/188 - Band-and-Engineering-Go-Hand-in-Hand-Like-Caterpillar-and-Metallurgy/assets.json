@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Emily_Gurgan_thumb_637635822191708087.jpg",
+    "alt": "Band and Engineering Go Hand-in-Hand Like Caterpillar and Metallurgy"
+  },
+  {
+    "role": "banner",
+    "file": "giving-188-banner.jpg",
+    "drupal_filename": "giving-188-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/july2021/legacyhero_grugan.jpg",
+    "alt": "Emily Grugan"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-b8ef034f0edc-legacy_grugan_tuba.jpg",
+    "drupal_filename": "giving-b8ef034f0edc-legacy_grugan_tuba.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/july2021/legacy_grugan_tuba.jpg",
+    "alt": "Emily Grugan playing a giant tuba"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "drupal_filename": "giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  }
+]

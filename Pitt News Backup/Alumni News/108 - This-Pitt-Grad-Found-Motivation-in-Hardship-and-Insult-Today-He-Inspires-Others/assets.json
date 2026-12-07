@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/dennis_stitch_638097078477826329.jpg",
+    "alt": "This Pitt Grad Found Motivation in Hardship and Insult; Today He Inspires Others"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-108-banner.jpg",
+    "drupal_filename": "alumni-108-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/hero_stitch.jpg",
+    "alt": "Valerie and Dennis (A&S ’83) Stitch."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-69c03380f225-stitch_inset2.jpg",
+    "drupal_filename": "alumni-69c03380f225-stitch_inset2.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/stitch_inset2.jpg",
+    "alt": "Dennis Stitch's college baseball photo "
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-deafff470e16-stitch_inset1.jpg",
+    "drupal_filename": "alumni-deafff470e16-stitch_inset1.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/stitch_inset1.jpg",
+    "alt": "Dennis Stitch (A&S ’83)"
+  }
+]

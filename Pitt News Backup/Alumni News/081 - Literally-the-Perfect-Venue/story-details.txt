@@ -1,0 +1,10 @@
+key: pitt-6664
+headline: “Literally the Perfect Venue”
+summary: Alumni Share Memories of Their Wedding Celebrations in Heinz Memorial Chapel
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=6664&cid=19125&ecid=19125&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 081 - Literally-the-Perfect-Venue
+status: review
+date: 
+byline: 
+issues: Publication date not provided; No confirmed banner; review original

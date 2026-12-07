@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/NEWS_Thumbnail_480x327_638354735829859122.png",
+    "alt": "Dual Degree Alumna Takes Helm of Prestigious Chancellor’s Circle"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-080-banner.jpg",
+    "drupal_filename": "alumni-080-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/october2023/hero_golden.jpg",
+    "alt": "Lisa Golden"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-ed28d78200cf-inset_golden.jpg",
+    "drupal_filename": "alumni-ed28d78200cf-inset_golden.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/october2023/inset_golden.jpg",
+    "alt": "Lisa Golden tailgates with classmates and friends before a recent Pitt game."
+  }
+]

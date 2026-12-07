@@ -1,0 +1,10 @@
+key: pitt-5881
+headline: Skipping Steps Can Be Good for an Electrochemist, but Not for Bakers
+summary: Scholarship Recipient Maxwell Vance’s (ENGR ’22) hobby and vocation are based on the same ideas.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=5881&cid=16599&ecid=16599&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 131 - Skipping-Steps-Can-Be-Good-for-an-Electrochemist-but-Not-for-Bakers
+status: review
+date: 
+byline: 
+issues: Publication date not provided

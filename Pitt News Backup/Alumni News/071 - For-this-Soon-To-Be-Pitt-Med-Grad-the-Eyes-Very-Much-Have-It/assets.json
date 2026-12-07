@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/driban_Thumbnail_480x327_638439357257927597.jpeg",
+    "alt": "For this Soon-To-Be Pitt Med Grad, the ‘Eyes’ Very Much Have It"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-071-banner.jpg",
+    "drupal_filename": "alumni-071-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2024/hero_driban.jpg",
+    "alt": "Matthew Driban (MED ’24) outside the Birmingham Free Clinic where volunteers."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-b41913778d6a-inset_driban.jpg",
+    "drupal_filename": "alumni-b41913778d6a-inset_driban.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2024/inset_driban.jpg",
+    "alt": "Matthew Driban (MED ’24)"
+  }
+]

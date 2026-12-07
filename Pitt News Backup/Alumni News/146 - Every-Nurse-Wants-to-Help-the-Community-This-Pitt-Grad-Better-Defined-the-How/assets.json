@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/thumb_weir_637840653366882086.jpg",
+    "alt": "Every Nurse Wants to Help the Community, This Pitt Grad Better Defined the ‘How’"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-146-banner.jpg",
+    "drupal_filename": "alumni-146-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/feb2022/hero_weir2.jpg",
+    "alt": "Robert Weir (NURS ’88) in the mid 1980s"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-a9f79f29be67-weir_victoriahall.jpg",
+    "drupal_filename": "alumni-a9f79f29be67-weir_victoriahall.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/feb2022/weir_victoriahall.jpg",
+    "alt": "Victoria Hall, home of the University of Pittsburgh School of Nursing"
+  }
+]

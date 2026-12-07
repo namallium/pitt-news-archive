@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Sarita_Gopal_637631621864382874.jpg",
+    "alt": "A CGA Today Becomes Your Income Tomorrow and a Scholarship for the Next Generations"
+  },
+  {
+    "role": "banner",
+    "file": "giving-189-banner.jpg",
+    "drupal_filename": "giving-189-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/july2021/legacyhero_gopal.jpg",
+    "alt": "Sarita Gopal (A&S ’83)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-8100670debff-legacy_gopal_bike.jpg",
+    "drupal_filename": "giving-8100670debff-legacy_gopal_bike.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/july2021/legacy_gopal_bike.jpg",
+    "alt": "Sarita Gopal stands on the Hot Metal Bride gofer the Monongahela after biking from Washington, D.C."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-f5416f431263-legacy_gopal_allaina.jpg",
+    "drupal_filename": "giving-f5416f431263-legacy_gopal_allaina.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/july2021/legacy_gopal_allaina.jpg",
+    "alt": "Allaina Wagner (A&S ’24)"
+  }
+]

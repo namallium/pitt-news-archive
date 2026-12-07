@@ -1,0 +1,10 @@
+key: https://www.pittwire.pitt.edu/features-articles/2026/02/11/ash-de-lima-gilbert-family-foundation-nf1-blindness-research
+headline: Pitt researchers received $2.2M from the Gilbert Family Foundation to combat blindness caused by NF1
+summary: John Ash’s research made him a member of the Vision Restoration Initiative “Dream Team.”
+url: https://www.pittwire.pitt.edu/features-articles/2026/02/11/ash-de-lima-gilbert-family-foundation-nf1-blindness-research
+kind: external
+folder: 011 - Pitt-researchers-received-2.2M-from-the-Gilbert-Family-Foundation-to-combat-blindness-caused-by-NF1
+status: complete
+date: 
+byline: 
+issues: 

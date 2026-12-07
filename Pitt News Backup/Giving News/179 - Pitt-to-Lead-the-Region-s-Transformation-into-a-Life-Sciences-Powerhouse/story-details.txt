@@ -1,0 +1,10 @@
+key: https://www.pitt.edu/pittwire/features-articles/bioforge-hazelwood-green-richard-king-mellon-foundation
+headline: Pitt to Lead the Region’s Transformation into a Life Sciences Powerhouse
+summary: The University of Pittsburgh, with a historic nine-figure grant from the Richard King Mellon Foundation, looks to bring manufacturing back to the city — and catalyze game-changing economic growth.
+url: https://www.pitt.edu/pittwire/features-articles/bioforge-hazelwood-green-richard-king-mellon-foundation
+kind: external
+folder: 179 - Pitt-to-Lead-the-Region-s-Transformation-into-a-Life-Sciences-Powerhouse
+status: complete
+date: 
+byline: 
+issues: 

@@ -1,0 +1,36 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/alumniawards_thumb_637387114509839964.jpg",
+    "alt": "Congratulations to the 2020 Pitt Alumni Association Awardees"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-c6c6fb6e7143-outstandingaward_metz.jpg",
+    "drupal_filename": "alumni-c6c6fb6e7143-outstandingaward_metz.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_paawebsite/alumni_recognition/outstandingaward_metz.jpg",
+    "alt": "Ferdinand Metz"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-550b0f9200cc-billbaierlaward_dougbrowning.jpg",
+    "drupal_filename": "alumni-550b0f9200cc-billbaierlaward_dougbrowning.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_paawebsite/alumni_recognition/billbaierlaward_dougbrowning.jpg",
+    "alt": "Doug Browning"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-433c2c863012-yaaward_shannonfinley.jpg",
+    "drupal_filename": "alumni-433c2c863012-yaaward_shannonfinley.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_paawebsite/alumni_recognition/yaaward_shannonfinley.jpg",
+    "alt": "Shannon Finley"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-0fa77073ff7e-rocspiritaward_johnobeid.jpg",
+    "drupal_filename": "alumni-0fa77073ff7e-rocspiritaward_johnobeid.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_paawebsite/alumni_recognition/rocspiritaward_johnobeid.jpg",
+    "alt": "John Obeid"
+  }
+]

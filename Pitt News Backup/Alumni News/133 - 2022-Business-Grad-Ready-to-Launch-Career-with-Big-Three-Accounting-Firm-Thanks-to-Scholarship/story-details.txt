@@ -1,0 +1,10 @@
+key: pitt-5567
+headline: 2022 Business Grad Ready to Launch Career with Big Three Accounting Firm Thanks to Scholarship
+summary: For Jack Keeler (BUS ’22), scholarships opened new doors to enrich his college experience.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=5567&cid=15562&ecid=15562&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 133 - 2022-Business-Grad-Ready-to-Launch-Career-with-Big-Three-Accounting-Firm-Thanks-to-Scholarship
+status: review
+date: 
+byline: 
+issues: Publication date not provided

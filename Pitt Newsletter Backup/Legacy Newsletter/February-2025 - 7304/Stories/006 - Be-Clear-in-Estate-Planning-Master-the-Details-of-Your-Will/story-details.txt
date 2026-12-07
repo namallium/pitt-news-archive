@@ -1,0 +1,11 @@
+key: pitt-7324
+headline: Be Clear in Estate Planning: Master the Details of Your Will
+summary: Being specific in your estate plan will help ensure your wishes are followed and remove stress from your heirs.
+url: https://www.giveto.pitt.edu/?sid=1729&gid=2&pgid=7324
+kind: internal
+section: Tips, Trends, and Timely Updates
+folder: 006 - Be-Clear-in-Estate-Planning-Master-the-Details-of-Your-Will
+status: review
+date: 
+byline: 
+issues: Publication date not provided

@@ -1,0 +1,26 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-7304-867b095ceb-thumbnail.png",
+    "drupal_filename": "legacy-7304-867b095ceb-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/saxe_thumbnail.png",
+    "alt": "Pitt Launchpad",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-7304-867b095ceb-original-thumbnail.png"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-7304-867b095ceb-banner.png",
+    "drupal_filename": "legacy-7304-867b095ceb-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/saxe_hero.png",
+    "alt": "Leonard Saxe"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-7304-867b095ceb-inline-002.jpg",
+    "drupal_filename": "legacy-7304-867b095ceb-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/saxe_inset_large.jpeg",
+    "alt": ""
+  }
+]

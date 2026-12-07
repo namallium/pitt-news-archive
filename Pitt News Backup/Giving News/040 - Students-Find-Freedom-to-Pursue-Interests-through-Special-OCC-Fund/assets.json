@@ -1,0 +1,43 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Sedory_Thumbnail_638735801287753506.jpeg",
+    "alt": "Students Find Freedom to Pursue Interests through Special OCC Fund"
+  },
+  {
+    "role": "banner",
+    "file": "giving-040-banner.png",
+    "drupal_filename": "giving-040-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/dec2024/sedory_web_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-a83775352f96-anna_inset.jpg",
+    "drupal_filename": "giving-a83775352f96-anna_inset.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/dec2024/anna_inset.jpeg",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-11150966f6f9-sammy_inset.jpg",
+    "drupal_filename": "giving-11150966f6f9-sammy_inset.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/dec2024/sammy_inset.jpeg",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-10f8eae148d7-neha_inset.jpg",
+    "drupal_filename": "giving-10f8eae148d7-neha_inset.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/dec2024/neha_inset.jpeg",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-c1416e8835d2-sedory_thumbnail.png",
+    "drupal_filename": "giving-c1416e8835d2-sedory_thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/dec2024/sedory_thumbnail.png",
+    "alt": ""
+  }
+]

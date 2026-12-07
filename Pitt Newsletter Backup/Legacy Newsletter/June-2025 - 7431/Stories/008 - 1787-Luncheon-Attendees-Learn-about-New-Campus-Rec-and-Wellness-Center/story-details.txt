@@ -1,0 +1,11 @@
+key: pitt-7439
+headline: 1787 Luncheon Attendees Learn about New Campus Rec and Wellness Center
+summary: See photos and watch the speakers from the annual event.
+url: https://www.giveto.pitt.edu/?sid=1729&gid=2&pgid=7439
+kind: internal
+section: Planned Giving Out and About
+folder: 008 - 1787-Luncheon-Attendees-Learn-about-New-Campus-Rec-and-Wellness-Center
+status: review
+date: 
+byline: 
+issues: Publication date not provided

@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Goossen_480x327_NEWS_copy_637986639407244572.jpg",
+    "alt": "The Intersection of Art and Business"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-800d4a0f1f0d-profile_alumna_ivanagoossen.jpg",
+    "drupal_filename": "alumni-800d4a0f1f0d-profile_alumna_ivanagoossen.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_paawebsite/news/profile_alumna_ivanagoossen.jpg",
+    "alt": "Ivana Goossen"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-5c977c7e832a-ivanagoossen_profile_groupalumni.jpg",
+    "drupal_filename": "alumni-5c977c7e832a-ivanagoossen_profile_groupalumni.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_paawebsite/news/ivanagoossen_profile_groupalumni.jpg",
+    "alt": "group of alumni gathering at Pitt Networking event in Prague that Ivana hosted"
+  }
+]

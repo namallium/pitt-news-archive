@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/hero_jessicamuney_638215543852729441.jpg",
+    "alt": "Torn ACLs and Sprained Thumbs Make an Aspiring Athletic Trainer a Future Success"
+  },
+  {
+    "role": "banner",
+    "file": "giving-107-banner.jpg",
+    "drupal_filename": "giving-107-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/april2023/hero_jessicamuney.jpg",
+    "alt": "Jessica Muney (SHRS ’23) "
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-42bfdb551129-jessica_field.jpg",
+    "drupal_filename": "giving-42bfdb551129-jessica_field.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/april2023/jessica_field.jpg",
+    "alt": "Jessica Muney on the practice field with the Pitt football team in 2022."
+  }
+]

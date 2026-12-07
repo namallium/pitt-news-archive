@@ -1,0 +1,10 @@
+key: pitt-6195
+headline: Leading Honors College Philanthropist Chooses Pitt for $2 Million Gift
+summary: John H. Martinson has given to multiple schools and finds Pitt among the best.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=6195&cid=17650&ecid=17650&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 119 - Leading-Honors-College-Philanthropist-Chooses-Pitt-for-2-Million-Gift
+status: review
+date: 
+byline: 
+issues: Publication date not provided

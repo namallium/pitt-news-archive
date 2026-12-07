@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Gerber_Thumb_637544277940828455.jpg",
+    "alt": "With Two Bachelor’s Degrees and a MAcc, She Won’t Stop Until She Hits the C-Suite"
+  },
+  {
+    "role": "banner",
+    "file": "giving-197-banner.jpg",
+    "drupal_filename": "giving-197-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/march2021/hero_gerber.jpg",
+    "alt": "Katie Gerber"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "drupal_filename": "giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-442467256ad7-gerber_italy.jpg",
+    "drupal_filename": "giving-442467256ad7-gerber_italy.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/march2021/gerber_italy.jpg",
+    "alt": "Katie Gerber (CBA ’21) on the rooftop of the Duomo Cathedral in Milan during her study abroad trip to Italy in 2019. "
+  }
+]

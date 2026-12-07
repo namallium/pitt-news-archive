@@ -1,0 +1,10 @@
+key: pitt-7457
+headline: You Can Take the Actor Out of the Theater, But You Can’t Take the Theater Out of the Actor
+summary: Gerald Hathaway (LAW ’79) held on to his roots as he grew as a lawyer.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=7457&cid=21384&ecid=21384&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 023 - You-Can-Take-the-Actor-Out-of-the-Theater-But-You-Can-t-Take-the-Theater-Out-of-the-Actor
+status: review
+date: 
+byline: 
+issues: Publication date not provided

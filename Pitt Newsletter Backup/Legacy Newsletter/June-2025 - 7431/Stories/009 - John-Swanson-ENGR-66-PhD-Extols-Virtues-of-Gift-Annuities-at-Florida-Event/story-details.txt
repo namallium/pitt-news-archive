@@ -1,0 +1,11 @@
+key: pitt-7440
+headline: John Swanson (ENGR ’66 PhD) Extols Virtues of Gift Annuities at Florida Event
+summary: See pictures from the annual planned giving gathering in Naples.
+url: https://www.giveto.pitt.edu/?sid=1729&gid=2&pgid=7440
+kind: internal
+section: Planned Giving Out and About
+folder: 009 - John-Swanson-ENGR-66-PhD-Extols-Virtues-of-Gift-Annuities-at-Florida-Event
+status: review
+date: 
+byline: 
+issues: Publication date not provided

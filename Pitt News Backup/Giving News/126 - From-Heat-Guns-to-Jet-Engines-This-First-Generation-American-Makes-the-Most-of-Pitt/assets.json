@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Untitled1_638132665294938124.jpg",
+    "alt": "From Heat Guns to Jet Engines, This First-Generation American Makes the Most of Pitt"
+  },
+  {
+    "role": "banner",
+    "file": "giving-126-banner.jpg",
+    "drupal_filename": "giving-126-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/hero_lukas.jpg",
+    "alt": "Lukas Betancur (ENGR ’24) at his Fall 2022 co-op at American Airlines in Dallas, TX."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-fad664042cf4-lukas_inset1.jpg",
+    "drupal_filename": "giving-fad664042cf4-lukas_inset1.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/lukas_inset1.jpg",
+    "alt": "big rig machine on wheels that Lukas created"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-3fa1ae978d04-lukas_inset2.jpg",
+    "drupal_filename": "giving-3fa1ae978d04-lukas_inset2.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/lukas_inset2.jpg",
+    "alt": "Lukas with his mom and dad at a Pitt football game."
+  }
+]

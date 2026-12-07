@@ -1,0 +1,10 @@
+key: pitt-7803
+headline: Plant Walls in Health Sciences Library Provide More Than Beauty
+summary: "The plants are a living piece of artwork in the library that welcomes anyone who comes through the door."
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=7803&cid=22281&ecid=22281&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 003 - Plant-Walls-in-Health-Sciences-Library-Provide-More-Than-Beauty
+status: review
+date: 
+byline: By Alison Cooley
+issues: Publication date not provided; No confirmed banner; review original

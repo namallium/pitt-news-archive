@@ -1,0 +1,10 @@
+key: https://www.pitt.edu/pittwire/features-articles/responsible-data-science-southwestern-pennsylvania-workforce-training
+headline: Responsible Data Science@Pitt Initiative Wins Richard King Mellon Foundation Support
+summary: The Office of the Provost initiative will use the funding to build online programs to ensure the Pennsylvania workers are job-ready.
+url: https://www.pitt.edu/pittwire/features-articles/responsible-data-science-southwestern-pennsylvania-workforce-training
+kind: external
+folder: 080 - Responsible-Data-Science-Pitt-Initiative-Wins-Richard-King-Mellon-Foundation-Support
+status: complete
+date: 
+byline: 
+issues: 

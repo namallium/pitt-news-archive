@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/My_project1_2_637991737720612212.jpg",
+    "alt": "Kidney Expert and Pitt Grad Gives Back to Program that Launched and Guided Her Career"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-122-banner.jpg",
+    "drupal_filename": "alumni-122-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/august2022/hero_piraino.jpg",
+    "alt": "Beth Piraino (A&S ’70, MED ’77) in her Scaife Hall office."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-f87fd446d4f4-inset_piraino.jpg",
+    "drupal_filename": "alumni-f87fd446d4f4-inset_piraino.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/august2022/inset_piraino.jpg",
+    "alt": "Beth Piraino"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-254fc4086dd1-extra-fancy-swash.png",
+    "drupal_filename": "alumni-254fc4086dd1-extra-fancy-swash.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  }
+]

@@ -1,0 +1,10 @@
+key: https://homecoming.pitt.edu/s/1729/hc19/home.aspx?sid=1729&gid=2&pgid=4176
+headline: Hail from Home
+summary: Check out the many ways you can connect to your alma mater and each other in a safe and distant way.
+url: https://homecoming.pitt.edu/s/1729/hc19/home.aspx?sid=1729&gid=2&pgid=4176
+kind: external
+folder: 195 - Hail-from-Home
+status: complete
+date: 
+byline: 
+issues: 

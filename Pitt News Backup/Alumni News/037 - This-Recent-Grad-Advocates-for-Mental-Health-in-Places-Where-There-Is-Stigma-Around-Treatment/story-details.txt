@@ -1,0 +1,10 @@
+key: pitt-7389
+headline: This Recent Grad Advocates for Mental Health in Places Where There Is Stigma Around Treatment
+summary: Oluwatofunmi Abiola (A&S ’24) saw firsthand in Nigeria how a culture can stand in the way of treatment.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=7389&cid=21210&ecid=21210&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 037 - This-Recent-Grad-Advocates-for-Mental-Health-in-Places-Where-There-Is-Stigma-Around-Treatment
+status: review
+date: 
+byline: 
+issues: Publication date not provided

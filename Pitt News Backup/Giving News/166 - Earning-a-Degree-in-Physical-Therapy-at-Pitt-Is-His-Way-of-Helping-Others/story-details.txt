@@ -1,0 +1,10 @@
+key: pitt-5188
+headline: Earning a Degree in Physical Therapy at Pitt Is His Way of Helping Others
+summary: Moved by an injury to a friend, William George wants to help others get back on the field.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=5188&cid=14222&ecid=14222&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 166 - Earning-a-Degree-in-Physical-Therapy-at-Pitt-Is-His-Way-of-Helping-Others
+status: review
+date: 
+byline: 
+issues: Publication date not provided

@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Peggy_Liu_638015990458544876.png",
+    "alt": "Using Friendly Texts, This Business Professor Is Improving Public Health"
+  },
+  {
+    "role": "banner",
+    "file": "giving-134-banner.jpg",
+    "drupal_filename": "giving-134-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/hero_peggy.jpg",
+    "alt": "Dr. Peggy Liu, University of Pittsburgh associate professor of business administration and Ben L. Fryrear Chair in Marketing."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-5d8234fce0c3-inset_peggy1.jpg",
+    "drupal_filename": "giving-5d8234fce0c3-inset_peggy1.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/inset_peggy1.jpg",
+    "alt": "Dr. Peggy Liu presenting her research at a conference."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-f72d182337b5-inset_peggy2.jpg",
+    "drupal_filename": "giving-f72d182337b5-inset_peggy2.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/inset_peggy2.jpg",
+    "alt": "Prototype cards that will be included in the healthy oral hygiene family activity boxes."
+  }
+]

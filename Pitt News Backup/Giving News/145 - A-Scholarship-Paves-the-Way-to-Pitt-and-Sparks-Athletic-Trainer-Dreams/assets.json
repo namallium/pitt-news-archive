@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Ariana_Ortiz_news_637956339868804163.jpg",
+    "alt": "A Scholarship Paves the Way to Pitt and Sparks Athletic Trainer Dreams"
+  },
+  {
+    "role": "banner",
+    "file": "giving-145-banner.jpg",
+    "drupal_filename": "giving-145-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2022/hero_ariana.jpg",
+    "alt": "Ariana Ortiz (SHRS ’25)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-1900e842f520-ariana_video.jpg",
+    "drupal_filename": "giving-1900e842f520-ariana_video.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2022/ariana_video.jpg",
+    "alt": "screenshot of Arianna talking in a video about the scholarship support she received"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-5dc2d5b32ae8-ariana_donors.jpg",
+    "drupal_filename": "giving-5dc2d5b32ae8-ariana_donors.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2022/ariana_donors.jpg",
+    "alt": "James and Angela Maher with their 2022 scholarship recipients Ariana Dawson-Sarabia (CBA ’22) and Ariana Ortiz (SHRS ’25)."
+  }
+]

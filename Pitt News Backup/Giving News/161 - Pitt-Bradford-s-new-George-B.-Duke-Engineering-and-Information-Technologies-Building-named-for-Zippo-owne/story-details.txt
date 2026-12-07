@@ -1,0 +1,10 @@
+key: https://www.pitt.edu/pittwire/features-articles/pitt-bradfords-new-george-b-duke-building
+headline: Pitt-Bradford’s new George B. Duke Engineering and Information Technologies Building named for Zippo owner
+summary: Pitt’s Board of Trustees on Friday announced the name of the building, which will feature multiple labs, a machine shop, a makerspace and more.
+url: https://www.pitt.edu/pittwire/features-articles/pitt-bradfords-new-george-b-duke-building
+kind: external
+folder: 161 - Pitt-Bradford-s-new-George-B.-Duke-Engineering-and-Information-Technologies-Building-named-for-Zippo-owne
+status: complete
+date: 
+byline: 
+issues: 

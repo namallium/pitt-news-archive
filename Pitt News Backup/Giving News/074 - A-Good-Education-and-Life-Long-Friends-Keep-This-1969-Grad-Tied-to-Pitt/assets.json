@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/baxt_Thumbnail_480x327_638457476901919116.png",
+    "alt": "A Good Education and Life-Long Friends Keep This 1969 Grad Tied to Pitt"
+  },
+  {
+    "role": "banner",
+    "file": "giving-074-banner.jpg",
+    "drupal_filename": "giving-074-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2024/hero_baxt.jpg",
+    "alt": "Leonard Baxt (A&S ’69) on field at a Pitt game September 10, 2022."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-b2c1f484f73c-inset_baxt-joy.jpg",
+    "drupal_filename": "giving-b2c1f484f73c-inset_baxt-joy.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2024/inset_baxt-joy.jpg",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-d0fc99967a97-inset_baxt.jpg",
+    "drupal_filename": "giving-d0fc99967a97-inset_baxt.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2024/inset_baxt.jpg",
+    "alt": "Leonard Baxt (bottom right) from the Pitt News."
+  }
+]

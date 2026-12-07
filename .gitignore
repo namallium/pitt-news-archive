@@ -1,0 +1,24 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+github-pages-export/
+.env
+.env.*
+*.pem
+*.key
+
+# Recovery archives
+Banner Rename Backup*/
+News Cleanup Archive*/
+
+# Raw source captures
+original-page.html
+original-listing.html
+captured-content.html
+.previous-attempts/
+
+# System and temporary files
+*.log
+*.tmp

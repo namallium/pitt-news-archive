@@ -1,0 +1,39 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/tortured_souls_1_638611208616721462.png",
+    "alt": "Alumni and Friends can “Ale to Pitt” at Homecoming",
+    "note": "Existing file in original story folder; not included in recovery package. Preserve it."
+  },
+  {
+    "role": "banner",
+    "file": "alumni-053-banner.png",
+    "drupal_filename": "alumni-053-banner.png",
+    "original_filename": "paa_aletopitt_web_c.png",
+    "source_saved_path": "./University of Pittsburgh Philanthropic & Alumni Engagement - Alumni and Friends can “Ale to Pitt” at Homecoming_files/paa_aletopitt_web_c.png",
+    "alt": "",
+    "width": 945,
+    "height": 371
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-053-tortured_souls_1.png",
+    "drupal_filename": "alumni-053-tortured_souls_1.png",
+    "original_filename": "tortured_souls_1.png",
+    "source_saved_path": "./University of Pittsburgh Philanthropic & Alumni Engagement - Alumni and Friends can “Ale to Pitt” at Homecoming_files/tortured_souls_1.png",
+    "alt": "Scott and Angela Wyman, owners of Tortured Souls Brewing in New Kensington",
+    "width": 480,
+    "height": 327
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-053-engr_1.png",
+    "drupal_filename": "alumni-053-engr_1.png",
+    "original_filename": "engr_1.png",
+    "source_saved_path": "./University of Pittsburgh Philanthropic & Alumni Engagement - Alumni and Friends can “Ale to Pitt” at Homecoming_files/engr_1.png",
+    "alt": "A weekly sensory session in the Science, Technology and Culture of Craft Brewing course",
+    "width": 480,
+    "height": 327
+  }
+]

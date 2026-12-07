@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/hero_brown_638257811116754537.jpg",
+    "alt": "This Beloved Professor’s Desire to “See the People” Brought Life to Japanese Studies"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-091-banner.jpg",
+    "drupal_filename": "alumni-091-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/may2023/hero_brown.jpg",
+    "alt": "Dr. Keith Brown on a research trip to Japan Circa 1965."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-b90bb294cf4b-inset_brown1.jpg",
+    "drupal_filename": "alumni-b90bb294cf4b-inset_brown1.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/may2023/inset_brown1.jpg",
+    "alt": "Dennis and Regina Stover on the field after a Panther victory on November 20, 2021."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-254fc4086dd1-extra-fancy-swash.png",
+    "drupal_filename": "alumni-254fc4086dd1-extra-fancy-swash.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  }
+]

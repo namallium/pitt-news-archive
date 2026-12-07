@@ -1,0 +1,10 @@
+key: pitt-4717
+headline: She Works to Change the Legal System for Those Who Don’t Have a Voice
+summary: Dolly Prabhu (A&S ’16, LAW ’20) has the freedom to fight injustice thanks to scholarship support.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=4717&cid=12058&ecid=12058&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 191 - She-Works-to-Change-the-Legal-System-for-Those-Who-Don-t-Have-a-Voice
+status: review
+date: 
+byline: 
+issues: Publication date not provided

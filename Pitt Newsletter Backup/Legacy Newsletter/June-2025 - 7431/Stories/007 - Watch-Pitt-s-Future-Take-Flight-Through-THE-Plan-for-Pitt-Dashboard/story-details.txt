@@ -1,0 +1,11 @@
+key: pitt-7438
+headline: Watch Pitt’s Future Take Flight Through THE Plan for Pitt Dashboard
+summary: The University is making great strides in all facets of the Plan for Pitt 2028.
+url: https://www.giveto.pitt.edu/?sid=1729&gid=2&pgid=7438
+kind: internal
+section: Tips, Trends, and Timely Updates
+folder: 007 - Watch-Pitt-s-Future-Take-Flight-Through-THE-Plan-for-Pitt-Dashboard
+status: review
+date: 
+byline: By engaging in intentional planning and purposeful programming, the University aims to make the Pitt experience exceptional, from the moment students first step on campus through their postgraduation journey.
+issues: Publication date not provided

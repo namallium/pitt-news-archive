@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Donovan_Thumbnail_638626813248023706.jpeg",
+    "alt": "Nearly Four Dozen Students Launch Projects with Brackenridge Funds"
+  },
+  {
+    "role": "banner",
+    "file": "giving-054-banner.png",
+    "drupal_filename": "giving-054-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/august2024/donovan_hero.png",
+    "alt": "Donovan Allen"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-06d7f4971f68-julia_1.jpg",
+    "drupal_filename": "giving-06d7f4971f68-julia_1.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/august2024/julia_1.jpg",
+    "alt": "Julia Caterino (A&S ’25) with Brett Say, director of honors research programs"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-f151304ca375-santos_1.jpg",
+    "drupal_filename": "giving-f151304ca375-santos_1.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/august2024/santos_1.jpg",
+    "alt": "Phillip Santos (A&S ’26) (center) with a small group of other Brackenridge Fellows."
+  }
+]

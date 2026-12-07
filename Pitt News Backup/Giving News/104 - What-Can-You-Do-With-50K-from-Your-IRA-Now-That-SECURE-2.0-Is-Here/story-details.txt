@@ -1,0 +1,10 @@
+key: pitt-6367
+headline: What Can You Do With $50K from Your IRA Now That SECURE 2.0 Is Here?
+summary: The new law allows IRA holders to lock in a guaranteed lifetime income—and also help Pitt.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=6367&cid=18124&ecid=18124&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 104 - What-Can-You-Do-With-50K-from-Your-IRA-Now-That-SECURE-2.0-Is-Here
+status: review
+date: 
+byline: 
+issues: Publication date not provided

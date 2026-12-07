@@ -1,0 +1,10 @@
+key: pitt-5170
+headline: Pitt Donor Brings All Three “Ts” to the Table at Every Opportunity
+summary: Doug Browning (A&S ’72) gives his time, talent, and treasure to Pitt and encourages others to do the same.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=5170&cid=14161&ecid=14161&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 168 - Pitt-Donor-Brings-All-Three-Ts-to-the-Table-at-Every-Opportunity
+status: review
+date: 
+byline: 
+issues: Publication date not provided

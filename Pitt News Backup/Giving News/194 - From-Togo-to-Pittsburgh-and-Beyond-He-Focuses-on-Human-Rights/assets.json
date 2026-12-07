@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Koffi_Thumb_637562505587160644.jpg",
+    "alt": "From Togo to Pittsburgh and Beyond; He Focuses on Human Rights"
+  },
+  {
+    "role": "banner",
+    "file": "giving-194-banner.jpg",
+    "drupal_filename": "giving-194-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/april2021/hero_koffi.jpg",
+    "alt": "Margaret and Stella Stein."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-dcba805976ec-koffi_home.jpg",
+    "drupal_filename": "giving-dcba805976ec-koffi_home.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/april2021/koffi_home.jpg",
+    "alt": "Koffi Kengbo on a recent visit to his family’s ancestral home in Granp Popo, Benin."
+  }
+]

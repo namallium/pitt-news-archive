@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Saxe_Thumbnail_638796191819697438.png",
+    "alt": "Their Pitt Education Provided a Launchpad to a World of Options and Influence"
+  },
+  {
+    "role": "banner",
+    "file": "giving-033-banner.png",
+    "drupal_filename": "giving-033-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/saxe_hero.png",
+    "alt": "Leonard Saxe"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-526b633a5bf5-saxe_inset_large.jpg",
+    "drupal_filename": "giving-526b633a5bf5-saxe_inset_large.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/saxe_inset_large.jpeg",
+    "alt": ""
+  }
+]

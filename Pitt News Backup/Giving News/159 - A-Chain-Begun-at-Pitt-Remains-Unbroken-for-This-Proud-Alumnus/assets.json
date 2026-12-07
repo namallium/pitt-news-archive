@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Mark_Hassell_637828639423167881.jpg",
+    "alt": "A Chain Begun at Pitt Remains Unbroken for This Proud Alumnus"
+  },
+  {
+    "role": "banner",
+    "file": "giving-159-banner.jpg",
+    "drupal_filename": "giving-159-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/feb2022/hero_hassell.jpg",
+    "alt": "Mark (A&S ’82, EDUC ’85G) and Dayna Hassell (A&S ’81, EDUC ’82G)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-9d88fd7e6d89-hassell_soroity.jpg",
+    "drupal_filename": "giving-9d88fd7e6d89-hassell_soroity.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/feb2022/hassell_soroity.jpg",
+    "alt": "Dayna Hassell (nee Hollis) with her sorority sisters in 1981."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-07069aa47897-hassell_square.jpg",
+    "drupal_filename": "giving-07069aa47897-hassell_square.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/feb2022/hassell_square.jpg",
+    "alt": "Mark Hassell at the Pan-Hellenic Plot unveiling in 2021."
+  }
+]

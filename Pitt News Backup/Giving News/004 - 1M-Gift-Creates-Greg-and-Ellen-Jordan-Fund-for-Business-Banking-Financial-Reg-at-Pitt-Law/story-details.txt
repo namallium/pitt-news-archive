@@ -1,0 +1,10 @@
+key: https://www.pittwire.pitt.edu/features-articles/2026/05/14/jordan-fund-business-banking-financial-regulation
+headline: $1M Gift Creates Greg and Ellen Jordan Fund for Business, Banking, & Financial Reg at Pitt Law
+summary: The fund will provide support for strategic initiatives at Pitt Law focused on corporate, business, financial regulation, and banking law.
+url: https://www.pittwire.pitt.edu/features-articles/2026/05/14/jordan-fund-business-banking-financial-regulation
+kind: external
+folder: 004 - 1M-Gift-Creates-Greg-and-Ellen-Jordan-Fund-for-Business-Banking-Financial-Reg-at-Pitt-Law
+status: complete
+date: 
+byline: 
+issues: 

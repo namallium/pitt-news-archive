@@ -1,0 +1,10 @@
+key: https://www.shrs.pitt.edu/news/children-cerebral-palsy-setting-them-success
+headline: Children with Cerebral Palsy: Setting Them Up for Success
+summary: After graduation, Kern Dacosta (SHRS ’11) returned to Mumbai and fulfilled her goal of applying newfound research and studies to her patient care.
+url: https://www.shrs.pitt.edu/news/children-cerebral-palsy-setting-them-success
+kind: external
+folder: 121 - Children-with-Cerebral-Palsy-Setting-Them-Up-for-Success
+status: complete
+date: 
+byline: 
+issues: 

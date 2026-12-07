@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/greg_Thumbnail_638669101901003862.jpeg",
+    "alt": "A Famous Uncle Helped Him Pay for College, Now He Is Helping Others"
+  },
+  {
+    "role": "banner",
+    "file": "giving-048-banner.png",
+    "drupal_filename": "giving-048-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/oct2024/greg_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-ee517c76d116-morris_inset.jpg",
+    "drupal_filename": "giving-ee517c76d116-morris_inset.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/oct2024/morris_inset.jpg",
+    "alt": ""
+  }
+]

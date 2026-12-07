@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Bob_Jackie_Thumbnail_638863602689171527.jpeg",
+    "alt": "Celebrating a Transformative Gift to Sarcoma Research"
+  },
+  {
+    "role": "banner",
+    "file": "giving-024-banner.png",
+    "drupal_filename": "giving-024-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/bob_jackie_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-a15d32cf4a2a-1787_jackie_inset__1_.jpg",
+    "drupal_filename": "giving-a15d32cf4a2a-1787_jackie_inset__1_.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/1787_jackie_inset__1_.jpeg",
+    "alt": "Jackie"
+  }
+]

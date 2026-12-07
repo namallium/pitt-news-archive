@@ -1,0 +1,43 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/NEWS_Thumbnail_480x327_638403075451085190.jpeg",
+    "alt": "Still Under Construction, It’s Already Billed as the Coolest Place on Campus"
+  },
+  {
+    "role": "banner",
+    "file": "giving-081-banner.jpg",
+    "drupal_filename": "giving-081-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/october2023/hero_crwc.jpg",
+    "alt": "Artist rendering of the Campus Recreation and Wellness Center as seen from O’Hara Street."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-2f9e02f1f650-inset_crwc_physical.jpg",
+    "drupal_filename": "giving-2f9e02f1f650-inset_crwc_physical.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/october2023/inset_crwc_physical.jpg",
+    "alt": "Tony Bennae Richard (EDUC ’22PhD)."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-141b5495c07b-inset_crwc_mental.jpg",
+    "drupal_filename": "giving-141b5495c07b-inset_crwc_mental.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/october2023/inset_crwc_mental.jpg",
+    "alt": "Tony Bennae Richard (EDUC ’22PhD)."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-810665f26e96-inset_crcw_community.jpg",
+    "drupal_filename": "giving-810665f26e96-inset_crcw_community.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/october2023/inset_crcw_community.jpg",
+    "alt": "Tony Bennae Richard (EDUC ’22PhD)."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-260fa52b4be4-inset_crwc_ethos.jpg",
+    "drupal_filename": "giving-260fa52b4be4-inset_crwc_ethos.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/october2023/inset_crwc_ethos.jpg",
+    "alt": "Tony Bennae Richard (EDUC ’22PhD)."
+  }
+]

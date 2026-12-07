@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/NEWS_Thumbnail_480x327_638372792317625416.png",
+    "alt": "Pitt Student Seeks “Transformative Magic” of Dental Medicine"
+  },
+  {
+    "role": "banner",
+    "file": "giving-084-banner.jpg",
+    "drupal_filename": "giving-084-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/october2023/hero_lu.jpg",
+    "alt": "Kevin Lu (A&S ’22, DEN ’24)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-259aab17d081-inset_lu.jpg",
+    "drupal_filename": "giving-259aab17d081-inset_lu.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/october2023/inset_lu.jpg",
+    "alt": "Kevin Lu works on a dental training mannequin."
+  }
+]

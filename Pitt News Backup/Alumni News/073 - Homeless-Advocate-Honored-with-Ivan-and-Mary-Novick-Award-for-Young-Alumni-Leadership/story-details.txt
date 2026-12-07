@@ -1,0 +1,10 @@
+key: pitt-6821
+headline: Homeless Advocate Honored with Ivan and Mary Novick Award for Young Alumni Leadership
+summary: Julia Lam (A&S ’20, SHRS ’20, 23G)
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=6821&cid=19671&ecid=19671&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 073 - Homeless-Advocate-Honored-with-Ivan-and-Mary-Novick-Award-for-Young-Alumni-Leadership
+status: review
+date: 
+byline: 
+issues: Publication date not provided

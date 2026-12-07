@@ -1,0 +1,26 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-7304-f7749b450d-thumbnail.png",
+    "drupal_filename": "legacy-7304-f7749b450d-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/murrell_thumbnail.png",
+    "alt": "Murrell",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-7304-f7749b450d-original-thumbnail.png"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-7304-f7749b450d-banner.png",
+    "drupal_filename": "legacy-7304-f7749b450d-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/murrell_web_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-7304-f7749b450d-inline-002.jpg",
+    "drupal_filename": "legacy-7304-f7749b450d-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/feb2025/murrell_inset.jpg",
+    "alt": "Food21"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/driban_Thumbnail_480x327_638439354606659629.jpeg",
+    "alt": "For this Pitt Med Student, the ‘Eyes’ Very Much Have It"
+  },
+  {
+    "role": "banner",
+    "file": "giving-076-banner.jpg",
+    "drupal_filename": "giving-076-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2024/hero_driban.jpg",
+    "alt": "Matthew Driban (MED ’24) outside the Birmingham Free Clinic where volunteers."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-aa388f981c7e-inset_driban.jpg",
+    "drupal_filename": "giving-aa388f981c7e-inset_driban.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2024/inset_driban.jpg",
+    "alt": "Matthew Driban (MED ’24)"
+  }
+]

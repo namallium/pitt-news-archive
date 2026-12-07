@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/dejong_Thumbnail_480x327_638306237713914082.png",
+    "alt": "Broken Leg Led to a Life-Changing Diagnosis; Patient Took on a New Challenge"
+  },
+  {
+    "role": "banner",
+    "file": "giving-094-banner.jpg",
+    "drupal_filename": "giving-094-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/sept2023/hero_dejong.jpg",
+    "alt": "(L to R) Dr. Daniel Petro, Carrie Nestor, Stephanie Kaiser, Laura Stabile, Elizabeth de Jong, and Sven de Jong at Elizabeth’s 50th birthday party."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "drupal_filename": "giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-7a1c7b939c01-inset_dejong.jpg",
+    "drupal_filename": "giving-7a1c7b939c01-inset_dejong.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/sept2023/inset_dejong.jpg",
+    "alt": "Elizabeth and Sven de Jong in Switzerland in 2017 shortly after her diagnosis."
+  }
+]

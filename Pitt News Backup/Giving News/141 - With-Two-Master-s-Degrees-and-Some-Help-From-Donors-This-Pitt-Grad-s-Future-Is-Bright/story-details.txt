@@ -1,0 +1,10 @@
+key: pitt-5697
+headline: With Two Master’s Degrees and Some Help From Donors, This Pitt Grad’s Future Is Bright
+summary: Social work and public health make a powerful combination to improve lives.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=5697&cid=16010&ecid=16010&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 141 - With-Two-Master-s-Degrees-and-Some-Help-From-Donors-This-Pitt-Grad-s-Future-Is-Bright
+status: review
+date: 
+byline: 
+issues: Publication date not provided

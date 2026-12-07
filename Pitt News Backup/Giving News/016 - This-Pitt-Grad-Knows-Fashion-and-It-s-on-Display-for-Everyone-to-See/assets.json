@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Maya_Thumbnail_638930209180875580.png",
+    "alt": "This Pitt Grad Knows Fashion and It’s on Display for Everyone to See"
+  },
+  {
+    "role": "banner",
+    "file": "giving-016-banner.png",
+    "drupal_filename": "giving-016-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2025/maya_jones_hero.png",
+    "alt": "Maya Jones (A&S ’25)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-5e317535bc50-maya_jones_inset_large.jpg",
+    "drupal_filename": "giving-5e317535bc50-maya_jones_inset_large.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2025/maya_jones_inset_large.jpeg",
+    "alt": ""
+  }
+]

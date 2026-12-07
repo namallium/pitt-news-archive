@@ -1,0 +1,10 @@
+key: pitt-7728
+headline: A Dream Delayed Becomes a Dream Achieved for This First Generation Student
+summary: An undergrad degree was not a possibility for Ashika Henry Richardson (SOC WK ’25G), but a master’s degree was.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=7728&cid=22030&ecid=22030&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 005 - A-Dream-Delayed-Becomes-a-Dream-Achieved-for-This-First-Generation-Student
+status: review
+date: 
+byline: 
+issues: Publication date not provided

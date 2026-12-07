@@ -1,0 +1,10 @@
+key: pitt-7564
+headline: Pitt Alumni Association Honors Seven Leaders with Annual Awards
+summary: Winners exemplify all that is possible with a Pitt degree.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=7564&cid=21663&ecid=21663&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 020 - Pitt-Alumni-Association-Honors-Seven-Leaders-with-Annual-Awards
+status: review
+date: 
+byline: - By Mark Nootbaar
+issues: Publication date not provided

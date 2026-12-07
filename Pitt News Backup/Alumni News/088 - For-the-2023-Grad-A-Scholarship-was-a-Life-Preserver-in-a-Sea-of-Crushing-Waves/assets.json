@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/hero_chloe_638265640325673795.jpg",
+    "alt": "For the 2023 Grad, A Scholarship was a Life Preserver in a Sea of Crushing Waves"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-088-banner.jpg",
+    "drupal_filename": "alumni-088-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/july2023/hero_chloe.jpg",
+    "alt": "Chloe Davis (CBA ’23)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-1fb0b15b4e04-inset_chloe.jpg",
+    "drupal_filename": "alumni-1fb0b15b4e04-inset_chloe.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/july2023/inset_chloe.jpg",
+    "alt": "Chloe Davis (CBA ’23) with Jim Zurcher (A&S ’56) before her graduation."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-106c9af24d0f-inset_jimz.jpg",
+    "drupal_filename": "alumni-106c9af24d0f-inset_jimz.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/july2023/inset_jimz.jpg",
+    "alt": "Jim Zurcher (A&S ’56) in the English nationality room of the Cathedral of Learning"
+  }
+]

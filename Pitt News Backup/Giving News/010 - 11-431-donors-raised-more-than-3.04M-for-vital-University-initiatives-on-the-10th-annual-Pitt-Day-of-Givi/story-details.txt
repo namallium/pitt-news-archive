@@ -1,0 +1,10 @@
+key: https://www.pittwire.pitt.edu/features-articles/2026/02/25/day-of-giving-10th-anniversary
+headline: 11,431 donors raised more than $3.04M for vital University initiatives on the 10th annual Pitt Day of Giving
+summary: The Pitt community celebrated the 10th annual Pitt Day of Giving (PDoG) on Feb. 24, rallying together to show its incredible commitment and generosity.
+url: https://www.pittwire.pitt.edu/features-articles/2026/02/25/day-of-giving-10th-anniversary
+kind: external
+folder: 010 - 11-431-donors-raised-more-than-3.04M-for-vital-University-initiatives-on-the-10th-annual-Pitt-Day-of-Givi
+status: complete
+date: 
+byline: 
+issues: 

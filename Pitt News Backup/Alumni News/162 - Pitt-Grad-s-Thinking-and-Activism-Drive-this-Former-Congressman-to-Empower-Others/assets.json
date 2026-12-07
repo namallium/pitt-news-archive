@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Albert_Wynn_637731836424675788.jpg",
+    "alt": "Pitt Grad’s Thinking and Activism Drive this Former Congressman to Empower Others"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-162-banner.jpg",
+    "drupal_filename": "alumni-162-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/nov2021/wynn_hero.jpg",
+    "alt": "Albert Wynn (third from right) with other members of the Black Action Society in 1973"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-587d50ed52d3-wynn_headshot.jpg",
+    "drupal_filename": "alumni-587d50ed52d3-wynn_headshot.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/nov2021/wynn_headshot.jpg",
+    "alt": "Albert Wynn (A&S ’73)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-b912ec22a92d-wynn_button.jpg",
+    "drupal_filename": "alumni-b912ec22a92d-wynn_button.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/nov2021/wynn_button.jpg",
+    "alt": "A campaign button from Albert Wynn’s successful 1994 congressional campaign."
+  }
+]

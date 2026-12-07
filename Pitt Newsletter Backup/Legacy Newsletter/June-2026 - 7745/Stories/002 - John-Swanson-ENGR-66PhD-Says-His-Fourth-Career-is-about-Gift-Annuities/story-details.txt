@@ -1,0 +1,11 @@
+key: pitt-7747
+headline: John Swanson (ENGR ’66PhD) Says His Fourth Career is about Gift Annuities
+summary: The retired engineer, entrepreneur, and investor wonders why more retirees have not yet created one or more CGAs.
+url: https://www.giveto.pitt.edu/?sid=1729&gid=2&pgid=7747
+kind: internal
+section: Featured Stories
+folder: 002 - John-Swanson-ENGR-66PhD-Says-His-Fourth-Career-is-about-Gift-Annuities
+status: review
+date: 
+byline: 
+issues: Publication date not provided

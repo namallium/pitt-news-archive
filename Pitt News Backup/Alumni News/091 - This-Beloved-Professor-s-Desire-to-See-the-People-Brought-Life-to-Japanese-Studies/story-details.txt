@@ -1,0 +1,10 @@
+key: pitt-6422
+headline: This Beloved Professor’s Desire to “See the People” Brought Life to Japanese Studies
+summary: From landlocked Iowa to the island nation of Japan, Dr. Brown’s journey made breakthroughs and launched careers.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=6422&cid=18286&ecid=18286&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 091 - This-Beloved-Professor-s-Desire-to-See-the-People-Brought-Life-to-Japanese-Studies
+status: review
+date: 
+byline: 
+issues: Publication date not provided

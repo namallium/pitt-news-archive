@@ -1,0 +1,79 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/AlumniAwards25_Web_Collage_480x327_638924924686268253.png",
+    "alt": "Announcing Pitt’s 2025 Alumni Awards Honorees ",
+    "note": "Existing file in original story folder; not included in recovery package. Preserve it."
+  },
+  {
+    "role": "banner",
+    "file": "alumni-027-banner.png",
+    "drupal_filename": "alumni-027-banner.png",
+    "original_filename": "alumniawards25_945x500_collage_c2.png",
+    "source_saved_path": "./University of Pittsburgh Philanthropic & Alumni Engagement - Announcing Pitt’s 2025 Alumni Awards Honorees_files/alumniawards25_945x500_collage_c2.png",
+    "alt": "Announcing Pitt’s 2025 Alumni Awards Honorees",
+    "width": 945,
+    "height": 500
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-027-bean_thumbnail_480x327.png",
+    "drupal_filename": "alumni-027-bean_thumbnail_480x327.png",
+    "original_filename": "bean_thumbnail_480x327.png",
+    "source_saved_path": "./University of Pittsburgh Philanthropic & Alumni Engagement - Announcing Pitt’s 2025 Alumni Awards Honorees_files/bean_thumbnail_480x327.png",
+    "alt": "Rita M. Bean",
+    "width": 480,
+    "height": 327
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-027-david_thumbnail_480x327.png",
+    "drupal_filename": "alumni-027-david_thumbnail_480x327.png",
+    "original_filename": "david_thumbnail_480x327.png",
+    "source_saved_path": "./University of Pittsburgh Philanthropic & Alumni Engagement - Announcing Pitt’s 2025 Alumni Awards Honorees_files/david_thumbnail_480x327.png",
+    "alt": "David C. Chavern",
+    "width": 480,
+    "height": 327
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-027-carl_thumbnail_480x327.png",
+    "drupal_filename": "alumni-027-carl_thumbnail_480x327.png",
+    "original_filename": "carl_thumbnail_480x327.png",
+    "source_saved_path": "./University of Pittsburgh Philanthropic & Alumni Engagement - Announcing Pitt’s 2025 Alumni Awards Honorees_files/carl_thumbnail_480x327.png",
+    "alt": "Carl Ware",
+    "width": 480,
+    "height": 327
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-027-broadhurst_thumbnail_480x327.png",
+    "drupal_filename": "alumni-027-broadhurst_thumbnail_480x327.png",
+    "original_filename": "broadhurst_thumbnail_480x327.png",
+    "source_saved_path": "./University of Pittsburgh Philanthropic & Alumni Engagement - Announcing Pitt’s 2025 Alumni Awards Honorees_files/broadhurst_thumbnail_480x327.png",
+    "alt": "Suzy and Jim Broadhurst",
+    "width": 480,
+    "height": 327
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-027-luke_thumbnail_480x327.png",
+    "drupal_filename": "alumni-027-luke_thumbnail_480x327.png",
+    "original_filename": "luke_thumbnail_480x327.png",
+    "source_saved_path": "./University of Pittsburgh Philanthropic & Alumni Engagement - Announcing Pitt’s 2025 Alumni Awards Honorees_files/luke_thumbnail_480x327.png",
+    "alt": "Luke William Neal",
+    "width": 480,
+    "height": 327
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-027-barry_thumbnail_480x327.png",
+    "drupal_filename": "alumni-027-barry_thumbnail_480x327.png",
+    "original_filename": "barry_thumbnail_480x327.png",
+    "source_saved_path": "./University of Pittsburgh Philanthropic & Alumni Engagement - Announcing Pitt’s 2025 Alumni Awards Honorees_files/barry_thumbnail_480x327.png",
+    "alt": "Barry Josowitz",
+    "width": 480,
+    "height": 327
+  }
+]

@@ -1,0 +1,10 @@
+key: https://www.pitt.edu/pittwire/features-articles/chancellor-joan-gabel-first-day
+headline: Pitt welcomes Joan T.A. Gabel as its 19th chancellor
+summary: Watch the leader’s first official message to the Pitt community and share your thoughts with her in a survey.
+url: https://www.pitt.edu/pittwire/features-articles/chancellor-joan-gabel-first-day
+kind: external
+folder: 092 - Pitt-welcomes-Joan-T.A.-Gabel-as-its-19th-chancellor
+status: complete
+date: 
+byline: 
+issues: 

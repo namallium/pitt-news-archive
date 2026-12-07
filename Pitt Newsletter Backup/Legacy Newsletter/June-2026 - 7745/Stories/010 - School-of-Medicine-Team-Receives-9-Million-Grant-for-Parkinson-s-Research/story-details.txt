@@ -1,0 +1,11 @@
+key: https://www.medschool.pitt.edu/news/pitt-team-receives-9m-grant-parkinson-s-research
+headline: School of Medicine Team Receives $9 Million Grant for Parkinson’s Research
+summary: The project will explore how various environmental exposures impact the disease.
+url: https://www.medschool.pitt.edu/news/pitt-team-receives-9m-grant-parkinson-s-research
+kind: external
+section: More Stories
+folder: 010 - School-of-Medicine-Team-Receives-9-Million-Grant-for-Parkinson-s-Research
+status: complete
+date: 
+byline: 
+issues: 

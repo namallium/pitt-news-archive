@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Browning_thumb_637792307544594491.jpg",
+    "alt": "Pitt Alumnus Brings All Three “Ts” to the Table at Every Opportunity"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-156-banner.jpg",
+    "drupal_filename": "alumni-156-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/december2021/browning_hero.jpg",
+    "alt": "Doug Browning (A&S ’72) receiving the Bill Baierl Distinguished Alumni Service Award."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-254fc4086dd1-extra-fancy-swash.png",
+    "drupal_filename": "alumni-254fc4086dd1-extra-fancy-swash.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-f1dbbab6f98c-browning_portrait.jpg",
+    "drupal_filename": "alumni-f1dbbab6f98c-browning_portrait.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/december2021/browning_portrait.jpg",
+    "alt": "Doug Browning (A&S ’72)"
+  }
+]

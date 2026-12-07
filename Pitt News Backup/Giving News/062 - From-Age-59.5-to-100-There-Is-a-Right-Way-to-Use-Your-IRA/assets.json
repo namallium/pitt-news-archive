@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/tax_thumbnail_638554261774049812.jpeg",
+    "alt": "From Age 59.5 to 100, There Is a Right Way to Use Your IRA"
+  },
+  {
+    "role": "banner",
+    "file": "giving-062-banner.jpg",
+    "drupal_filename": "giving-062-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2024/hero_tax.jpg",
+    "alt": "group of smiling 60-something adults"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-2378dcdb568e-inset_tax.jpg",
+    "drupal_filename": "giving-2378dcdb568e-inset_tax.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2024/inset_tax.jpg",
+    "alt": "Matthew Driban (MED ’24)"
+  }
+]

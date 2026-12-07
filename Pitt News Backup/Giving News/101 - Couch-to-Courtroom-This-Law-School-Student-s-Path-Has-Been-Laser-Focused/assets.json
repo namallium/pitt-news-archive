@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/hero_gwenyth_638251818425299571.jpg",
+    "alt": "Couch to Courtroom, This Law School Student’s Path Has Been Laser Focused"
+  },
+  {
+    "role": "banner",
+    "file": "giving-101-banner.jpg",
+    "drupal_filename": "giving-101-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/may2023/hero_gwenyth.jpg",
+    "alt": "Gwenyth Ortman (LAW ’24)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "drupal_filename": "giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-b57cf9a9ebe1-inset_gwenyth.jpg",
+    "drupal_filename": "giving-b57cf9a9ebe1-inset_gwenyth.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/may2023/inset_gwenyth.jpg",
+    "alt": "Gwenyth Ortman with mentors Josh Kobrin and James Rosenberg at her Marcus & Shapira internship."
+  }
+]

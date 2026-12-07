@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Chiavetta_Thumbnail_638808431075468553.jpeg",
+    "alt": "He Found a Lot More than Lunch in the Tuck Shop, He Found Love"
+  },
+  {
+    "role": "banner",
+    "file": "giving-031-banner.png",
+    "drupal_filename": "giving-031-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/march2025/chiavetta_web_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-120a202f5823-chiavetta_inset_1.jpg",
+    "drupal_filename": "giving-120a202f5823-chiavetta_inset_1.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/march2025/chiavetta_inset_1.jpg",
+    "alt": "Donald Chiavetta"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-6e459508a9f3-chiavetta_inset_2.jpg",
+    "drupal_filename": "giving-6e459508a9f3-chiavetta_inset_2.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/march2025/chiavetta_inset_2.jpg",
+    "alt": "Donald Chiavetta"
+  }
+]

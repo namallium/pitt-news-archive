@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Barry_Epstein_638142985946106069.jpg",
+    "alt": "His Career Includes Providing Expert Testimony, Often in High-Profile Cases"
+  },
+  {
+    "role": "banner",
+    "file": "giving-124-banner.jpg",
+    "drupal_filename": "giving-124-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/hero_epstein.jpg",
+    "alt": "Barry Epstein (KGSB ’79PhD) in his Chicago office."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-17400a452087-epstein_cathedral.jpg",
+    "drupal_filename": "giving-17400a452087-epstein_cathedral.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/epstein_cathedral.jpg",
+    "alt": "The Cathedral of Learning called a young Barry Epstein to the University of Pittsburgh."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-5fc4a1c18a80-epstein_portrait.jpg",
+    "drupal_filename": "giving-5fc4a1c18a80-epstein_portrait.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/epstein_portrait.jpg",
+    "alt": "Barry Epstein."
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Site_Thumb_637558071017477903.jpg",
+    "alt": "The Pitt Grad and Professor Has Known Every Dean in the 102-Year History of the Pitt School of Social Work"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-175-banner.jpg",
+    "drupal_filename": "alumni-175-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/march2021/hero_sites.jpg",
+    "alt": "Christopher Darby"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-a9bcb3592ba9-sites_edportraits.jpg",
+    "drupal_filename": "alumni-a9bcb3592ba9-sites_edportraits.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/march2021/sites_edportraits.jpg",
+    "alt": "Edward Sites portrait"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-254fc4086dd1-extra-fancy-swash.png",
+    "drupal_filename": "alumni-254fc4086dd1-extra-fancy-swash.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-254fc4086dd1-extra-fancy-swash.png",
+    "drupal_filename": "alumni-254fc4086dd1-extra-fancy-swash.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  }
+]

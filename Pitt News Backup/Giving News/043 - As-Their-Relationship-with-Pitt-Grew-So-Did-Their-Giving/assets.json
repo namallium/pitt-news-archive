@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Reinecke_Thumbnail_638717558238393435.jpeg",
+    "alt": "As Their Relationship with Pitt Grew, So Did Their Giving"
+  },
+  {
+    "role": "banner",
+    "file": "giving-043-banner.png",
+    "drupal_filename": "giving-043-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/dec2024/reinecke_web_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-e7ab7cf99558-reinecke_inset_2.jpg",
+    "drupal_filename": "giving-e7ab7cf99558-reinecke_inset_2.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/dec2024/reinecke_inset_2.jpg",
+    "alt": ""
+  }
+]

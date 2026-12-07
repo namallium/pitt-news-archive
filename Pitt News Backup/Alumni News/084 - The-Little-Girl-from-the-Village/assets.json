@@ -1,0 +1,15 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Bibie_and_Fred_Thumbnail_638324560060302132.jpeg",
+    "alt": "The Little Girl from the Village"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-084-banner.png",
+    "drupal_filename": "alumni-084-banner.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/bibie_and__fred_web_hero.png",
+    "alt": "Bibie Boerio (KGSB ’76)"
+  }
+]

@@ -1,0 +1,10 @@
+key: pitt-4683
+headline: The Pitt Grad and Professor Has Known Every Dean in the 102-Year History of the Pitt School of Social Work
+summary: Higher education and social work are in his blood and he’s not slowing down.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=4683&cid=11921&ecid=11921&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 175 - The-Pitt-Grad-and-Professor-Has-Known-Every-Dean-in-the-102-Year-History-of-the-Pitt-School-of-Social-Wor
+status: review
+date: 
+byline: 
+issues: Publication date not provided

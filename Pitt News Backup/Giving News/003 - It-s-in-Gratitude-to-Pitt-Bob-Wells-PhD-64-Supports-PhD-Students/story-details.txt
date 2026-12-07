@@ -1,0 +1,10 @@
+key: pitt-7781
+headline: "It's in Gratitude to Pitt": Bob Wells (PhD '64) Supports PhD Students
+summary: Knowing how much Pitt Medicine had shaped her husband’s path, Dotty suggested they give back.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=7781&cid=22202&ecid=22202&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 003 - It-s-in-Gratitude-to-Pitt-Bob-Wells-PhD-64-Supports-PhD-Students
+status: review
+date: 
+byline: - By Alison Cooley
+issues: Publication date not provided

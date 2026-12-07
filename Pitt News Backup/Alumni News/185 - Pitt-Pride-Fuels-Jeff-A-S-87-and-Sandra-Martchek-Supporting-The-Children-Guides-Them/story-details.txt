@@ -1,0 +1,10 @@
+key: pitt-4341
+headline: Pitt Pride Fuels Jeff (A&S ’87) and Sandra Martchek, Supporting “The Children” Guides Them
+summary: The family uses its donor advised fund to help student athletes and instill generational priorities.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=4341&cid=10313&ecid=10313&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 185 - Pitt-Pride-Fuels-Jeff-A-S-87-and-Sandra-Martchek-Supporting-The-Children-Guides-Them
+status: review
+date: 
+byline: 
+issues: Publication date not provided

@@ -1,0 +1,11 @@
+key: https://www.johnstown.pitt.edu/news/pitt-johnstown-announces-addition-three-new-sports
+headline: Pitt-Johnstown Adds Three Intercollegiate Sports Building on Regional Interests
+summary: All three sports are rapidly growing in western Pennsylvania and will boost school spirit.
+url: https://www.johnstown.pitt.edu/news/pitt-johnstown-announces-addition-three-new-sports
+kind: external
+section: — More News from Campus —
+folder: 010 - Pitt-Johnstown-Adds-Three-Intercollegiate-Sports-Building-on-Regional-Interests
+status: complete
+date: 
+byline: 
+issues: 

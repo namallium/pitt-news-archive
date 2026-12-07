@@ -1,0 +1,10 @@
+key: pitt-5145
+headline: Chancellor’s Circle Giving Drives Opportunity at Pitt
+summary: From scholarships to research to new construction, donors who give $1,000 or more annually support every school.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=5145&cid=14073&ecid=14073&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 170 - Chancellor-s-Circle-Giving-Drives-Opportunity-at-Pitt
+status: review
+date: 
+byline: 
+issues: Publication date not provided

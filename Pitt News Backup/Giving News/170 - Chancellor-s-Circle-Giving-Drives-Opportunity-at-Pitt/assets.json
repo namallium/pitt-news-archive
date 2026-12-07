@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/impact_thumb_637780976978505265.jpg",
+    "alt": "Chancellor’s Circle Giving Drives Opportunity at Pitt"
+  },
+  {
+    "role": "banner",
+    "file": "giving-170-banner.jpg",
+    "drupal_filename": "giving-170-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/nov2021/impact_hero.jpg",
+    "alt": "In 2020-2021 school year, 3,287 alumni, faculty, staff, parents, and friends in the Chancellor’s Circle contributed more than $58,100,000. Their gifts supported 1,330 different funds, created 75 new scholarships and fellowships, and offered $29 million in student support."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-bf84d9dac20d-impact_schools.jpg",
+    "drupal_filename": "giving-bf84d9dac20d-impact_schools.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/nov2021/impact_schools.jpg",
+    "alt": "decorative"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-631cb52ac8c0-impact_region.jpg",
+    "drupal_filename": "giving-631cb52ac8c0-impact_region.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/nov2021/impact_region.jpg",
+    "alt": " "
+  }
+]

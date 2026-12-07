@@ -1,0 +1,10 @@
+key: pitt-5208
+headline: This Alumni Couple Gives Smiles to Kids Every Day Through Dentistry and Philanthropy
+summary: Ed (A&S ’74, DEN ’78) and Jan (EDUC ’75, ’76G) Korenman use a planned gift to ensure a free children’s clinic continues after they are gone.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=5208&cid=14267&ecid=14267&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 154 - This-Alumni-Couple-Gives-Smiles-to-Kids-Every-Day-Through-Dentistry-and-Philanthropy
+status: review
+date: 
+byline: 
+issues: Publication date not provided

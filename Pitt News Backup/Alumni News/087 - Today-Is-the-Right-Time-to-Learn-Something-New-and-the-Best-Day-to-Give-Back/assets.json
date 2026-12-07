@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/tonyrichardson_Thumbnail_638276079182640236.png",
+    "alt": "Today Is the Right Time to Learn Something New and the Best Day to Give Back"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-087-banner.jpg",
+    "drupal_filename": "alumni-087-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/hero_tonyrichardson.jpg",
+    "alt": "Tony Richard"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-fcdc7e3b2479-inset_tony2.jpg",
+    "drupal_filename": "alumni-fcdc7e3b2479-inset_tony2.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/july2023/inset_tony2.jpg",
+    "alt": "Tony Bennae Richard (EDUC ’22PhD)."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-70364ddf2f0b-inset_tony.jpg",
+    "drupal_filename": "alumni-70364ddf2f0b-inset_tony.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/inset_tony.jpg",
+    "alt": "Tony Bennae Richard with the other founding members of the Imagine Us consulting group."
+  }
+]

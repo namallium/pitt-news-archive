@@ -1,0 +1,10 @@
+key: pitt-7469
+headline: He Spent Hours Trying to Fix a Coding Error and Learned He Loved Computer Science
+summary: Jeffrey Zheng (SCI ’25) has found his passion through classes and internships.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=7469&cid=21407&ecid=21407&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 020 - He-Spent-Hours-Trying-to-Fix-a-Coding-Error-and-Learned-He-Loved-Computer-Science
+status: review
+date: 
+byline: 
+issues: Publication date not provided

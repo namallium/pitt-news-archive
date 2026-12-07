@@ -1,0 +1,10 @@
+key: pitt-4599
+headline: His Goal Is to Create an Educational System That Works for Everyone
+summary: Christopher Darby (EDUC ’24G) wants to reform the educational system one policy at a time.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=4599&cid=11711&ecid=11711&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 200 - His-Goal-Is-to-Create-an-Educational-System-That-Works-for-Everyone
+status: review
+date: 
+byline: 
+issues: Publication date not provided

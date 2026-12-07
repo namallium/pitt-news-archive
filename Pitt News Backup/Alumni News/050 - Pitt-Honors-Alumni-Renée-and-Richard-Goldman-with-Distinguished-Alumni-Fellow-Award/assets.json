@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/goldman_Thumbnail_638633057745119278.jpeg",
+    "alt": "Pitt Honors Alumni Renée and Richard Goldman with Distinguished Alumni Fellow Award"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-050-banner.png",
+    "drupal_filename": "alumni-050-banner.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/pitt_connection/oct_24/dfw_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-27b178c6ed8a-goldman_inset.png",
+    "drupal_filename": "alumni-27b178c6ed8a-goldman_inset.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/pitt_connection/oct_24/goldman_inset.png",
+    "alt": ""
+  }
+]

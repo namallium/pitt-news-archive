@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/thumb_reid_637866711632741309.jpg",
+    "alt": "Experience in Jamaica Gave Her a Heart for Healthcare; Pitt Is Providing Her the Tools"
+  },
+  {
+    "role": "banner",
+    "file": "giving-153-banner.jpg",
+    "drupal_filename": "giving-153-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/april2022/hero_reid.jpg",
+    "alt": "Rena Reid (PHARM ’24) sits in the Cathedral of Learning"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "drupal_filename": "giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-55592489d416-reid_group.jpg",
+    "drupal_filename": "giving-55592489d416-reid_group.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/april2022/reid_group.jpg",
+    "alt": "Rena Reid with her Hearts Ablaze dance team"
+  }
+]

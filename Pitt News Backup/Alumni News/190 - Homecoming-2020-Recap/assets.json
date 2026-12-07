@@ -1,0 +1,85 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/homecomingrecap_featurethumb_637393875430146686.png",
+    "alt": "Homecoming 2020 Recap"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-190-banner.png",
+    "drupal_filename": "alumni-190-banner.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/00_2020_homecoming/hc20-recap-web_hero.png",
+    "alt": "social media posts"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-5e879635aa55-test_fb_logo.png",
+    "drupal_filename": "alumni-5e879635aa55-test_fb_logo.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/social-icons/test_fb_logo.png",
+    "alt": "facebook"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-069ac91aa54e-instagram2.png",
+    "drupal_filename": "alumni-069ac91aa54e-instagram2.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/social-icons/instagram2.png",
+    "alt": "instagram"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-287cf98bd6ed-twitter_new.png",
+    "drupal_filename": "alumni-287cf98bd6ed-twitter_new.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/social-icons/twitter_new.png",
+    "alt": "twitter"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-9089df8cb5fe-stayathomecoming_700px.jpg",
+    "drupal_filename": "alumni-9089df8cb5fe-stayathomecoming_700px.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/00_2020_homecoming/logos/stayathomecoming_700px.jpg",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-82e1d7fbb5e7-chancellor-emailhero.jpg",
+    "drupal_filename": "alumni-82e1d7fbb5e7-chancellor-emailhero.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/00_2020_homecoming/events/chancellor-emailhero.jpg",
+    "alt": "Chancellor Gallagher"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-7a60ed3f42e3-audrey_and_david_color.png",
+    "drupal_filename": "alumni-7a60ed3f42e3-audrey_and_david_color.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/00_2020_homecoming/events/audrey_and_david_color.png",
+    "alt": "David Frederick and Audrey Murrell"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-54b23970aff2-slotterback_and_sundaa-color.png",
+    "drupal_filename": "alumni-54b23970aff2-slotterback_and_sundaa-color.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/00_2020_homecoming/events/slotterback_and_sundaa-color.png",
+    "alt": "Sundaa Bridgett-Jones and Carissas Slotterback"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-84e692f801f7-soundsofpitt20-emailbanner.png",
+    "drupal_filename": "alumni-84e692f801f7-soundsofpitt20-emailbanner.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/00_2020_homecoming/events/soundsofpitt20-emailbanner.png",
+    "alt": "student music groups"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-6c5425fbfe96-roctalk-emailhero.jpg",
+    "drupal_filename": "alumni-6c5425fbfe96-roctalk-emailhero.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/00_2020_homecoming/events/roctalk-emailhero.jpg",
+    "alt": "Roc Talk Alumni"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-8af792b99406-chalktalk_alumni.jpg",
+    "drupal_filename": "alumni-8af792b99406-chalktalk_alumni.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/00_2020_homecoming/events/chalktalk_alumni.jpg",
+    "alt": "chalktalk alumni"
+  }
+]

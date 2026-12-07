@@ -1,0 +1,26 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-7431-c28cae2ce1-thumbnail.png",
+    "drupal_filename": "legacy-7431-c28cae2ce1-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2025/jorge_thumbnail.jpeg",
+    "alt": "Jorge Reyes",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-7431-c28cae2ce1-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-7431-c28cae2ce1-banner.png",
+    "drupal_filename": "legacy-7431-c28cae2ce1-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2025/jorge_hero.png",
+    "alt": "Jorge Reyes"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-7431-c28cae2ce1-inline-002.jpg",
+    "drupal_filename": "legacy-7431-c28cae2ce1-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2025/reyes_inset.jpg",
+    "alt": ""
+  }
+]

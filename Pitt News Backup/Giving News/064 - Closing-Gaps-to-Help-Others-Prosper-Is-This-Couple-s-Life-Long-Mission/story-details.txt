@@ -1,0 +1,10 @@
+key: pitt-7055
+headline: Closing Gaps to Help Others Prosper Is This Couple’s Life-Long Mission
+summary: They believe helping individuals obtain an education increases wealth and health for succeeding generations.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=7055&cid=20223&ecid=20223&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 064 - Closing-Gaps-to-Help-Others-Prosper-Is-This-Couple-s-Life-Long-Mission
+status: review
+date: 
+byline: 
+issues: Publication date not provided

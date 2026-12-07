@@ -1,0 +1,11 @@
+key: https://www.pittwire.pitt.edu/features-articles/2026/05/12/benjamin-gilman-international-scholarships
+headline: 12 Pitt Students Earn Gilman Scholarships and Will Travel to Eight Countries
+summary: The U.S. Department of State program supports students with financial need.
+url: https://www.pittwire.pitt.edu/features-articles/2026/05/12/benjamin-gilman-international-scholarships
+kind: external
+section: More Stories
+folder: 009 - 12-Pitt-Students-Earn-Gilman-Scholarships-and-Will-Travel-to-Eight-Countries
+status: complete
+date: 
+byline: 
+issues: 

@@ -1,0 +1,11 @@
+key: pitt-7752
+headline: Annual 1787 Society Luncheon Showcases Intersection of AI and Medicine
+summary: The event also featured a tour of the new Recreation and Wellness Center.
+url: https://www.giveto.pitt.edu/?sid=1729&gid=2&pgid=7752
+kind: internal
+section: Tips, Trends, and Timely Updates
+folder: 007 - Annual-1787-Society-Luncheon-Showcases-Intersection-of-AI-and-Medicine
+status: review
+date: 
+byline: 
+issues: Publication date not provided

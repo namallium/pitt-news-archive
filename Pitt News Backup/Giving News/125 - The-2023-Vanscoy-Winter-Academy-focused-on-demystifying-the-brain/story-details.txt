@@ -1,0 +1,10 @@
+key: pitt-6145
+headline: The 2023 Vanscoy Winter Academy focused on demystifying the brain
+summary: Presentations during the Naples, Florida, event covered novel imaging for the eyes, ketamine treatment for depression and stroke interventions.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=6145&cid=17463&ecid=17463&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 125 - The-2023-Vanscoy-Winter-Academy-focused-on-demystifying-the-brain
+status: review
+date: 
+byline: 
+issues: Publication date not provided

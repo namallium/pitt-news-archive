@@ -1,0 +1,11 @@
+key: pitt-7434
+headline: This Pitt Grad's love of Fashion is on Display for Everyone to See
+summary: Maya Jones (A&S ’25) makes her research come to life on the stage.
+url: https://www.giveto.pitt.edu/?sid=1729&gid=2&pgid=7434
+kind: internal
+section: Featured Stories
+folder: 003 - This-Pitt-Grad-s-love-of-Fashion-is-on-Display-for-Everyone-to-See
+status: review
+date: 
+byline: 
+issues: Publication date not provided

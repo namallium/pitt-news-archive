@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Rizzo103NEWS_638009941982824661.jpg",
+    "alt": "Hometown Girl and an Out-of-Town Boy Meet in Bradford"
+  },
+  {
+    "role": "banner",
+    "file": "giving-135-banner.jpg",
+    "drupal_filename": "giving-135-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/hero_rizzo.jpg",
+    "alt": "Frank (A&S ’68) and Mary (A&S ’68, SCI ’69) Rizzo during a 2019 visit to the University of Pittsburgh at Bradford."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-e2eab6962e59-inset_rizzo2.jpg",
+    "drupal_filename": "giving-e2eab6962e59-inset_rizzo2.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/inset_rizzo2.jpg",
+    "alt": "Frank and Mary Rizzo at the Bradford airport in the mid-1960s."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-fb9c725f0d03-inset_rizzo1.jpg",
+    "drupal_filename": "giving-fb9c725f0d03-inset_rizzo1.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/inset_rizzo1.jpg",
+    "alt": "Frank (A&S ’68) and Mary Rizzo (A&S ’68, SCI ’69) in 2018 with Dean of Students K. James Evans. The Rizzos support a fund named in his honor that helps students facing unexpected financial need."
+  }
+]

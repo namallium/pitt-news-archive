@@ -1,0 +1,15 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/AA26_Thumbnail_480x327_639268194038435055.jpeg",
+    "alt": "alumni award 2026"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-001-banner.jpg",
+    "drupal_filename": "alumni-001-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2025_homecoming/aa26_-_945x500_-_web_header.jpg",
+    "alt": ""
+  }
+]

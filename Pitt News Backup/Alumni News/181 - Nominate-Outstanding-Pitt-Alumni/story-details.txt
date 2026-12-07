@@ -1,0 +1,10 @@
+key: https://app.reviewr.com/s1/site/Pitt_Alumni_Awards_21
+headline: Nominate Outstanding Pitt Alumni
+summary: Each year, outstanding alumni are officially recognized for their personal and professional accomplishments as well as for their outstanding service to the University and the Pitt Alumni Association. Nominations are open!
+url: https://app.reviewr.com/s1/site/Pitt_Alumni_Awards_21
+kind: external
+folder: 181 - Nominate-Outstanding-Pitt-Alumni
+status: complete
+date: 
+byline: 
+issues: 

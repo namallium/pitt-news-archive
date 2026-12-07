@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Martcheck_Thumb_637417580102093982.jpg",
+    "alt": "Pitt Pride Fuels the Martcheks, Supporting “The Children” Guides Them"
+  },
+  {
+    "role": "banner",
+    "file": "giving-215-banner.jpg",
+    "drupal_filename": "giving-215-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/hero_martchek.jpg",
+    "alt": "Jeff and Sandra Martchek"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "drupal_filename": "giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-24b6c79478fa-vh_overview.jpg",
+    "drupal_filename": "giving-24b6c79478fa-vh_overview.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/vh_overview.jpg",
+    "alt": "Victory Heights overview"
+  }
+]

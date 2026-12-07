@@ -1,0 +1,10 @@
+key: pitt-7241
+headline: Trailblazing Pitt Alumna Leads—and Serves—by Example
+summary: Helping others succeed motivates Karenthia Barber (CGS '84) as a CEO and community leader.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=7241&cid=20705&ecid=20705&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 047 - Trailblazing-Pitt-Alumna-Leads-and-Serves-by-Example
+status: review
+date: 
+byline: By Josh Tysiachney
+issues: Publication date not provided

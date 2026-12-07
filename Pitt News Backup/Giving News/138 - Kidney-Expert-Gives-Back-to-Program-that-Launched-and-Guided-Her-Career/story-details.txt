@@ -1,0 +1,10 @@
+key: pitt-5745
+headline: Kidney Expert Gives Back to Program that Launched and Guided Her Career
+summary: Beth Piraino (A&S ’70, MED ’77) was one of the first Renal Fellows at Pitt and is now a leader in the field.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=5745&cid=16128&ecid=16128&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 138 - Kidney-Expert-Gives-Back-to-Program-that-Launched-and-Guided-Her-Career
+status: review
+date: 
+byline: 
+issues: Publication date not provided

@@ -1,0 +1,10 @@
+key: pitt-7383
+headline: Two Brothers, One App, and Limitless Career Possibilities
+summary: Joe (A&S ’27) and Jack (CBA ’24, FHC ’24) Pearson say scholarships gave them the flexibility to explore their dreams.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=7383&cid=21180&ecid=21180&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 034 - Two-Brothers-One-App-and-Limitless-Career-Possibilities
+status: review
+date: 
+byline: 
+issues: Publication date not provided

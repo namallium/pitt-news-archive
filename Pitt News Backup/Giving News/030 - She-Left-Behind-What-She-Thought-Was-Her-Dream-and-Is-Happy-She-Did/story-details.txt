@@ -1,0 +1,10 @@
+key: pitt-7398
+headline: She Left Behind What She Thought Was Her Dream and Is Happy She Did
+summary: Shayaana Ubhayaratne (SHRS ’25) landed at the intersection of health care and technology.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=7398&cid=21228&ecid=21228&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 030 - She-Left-Behind-What-She-Thought-Was-Her-Dream-and-Is-Happy-She-Did
+status: review
+date: 
+byline: 
+issues: Publication date not provided

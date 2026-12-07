@@ -1,0 +1,10 @@
+key: pitt-7571
+headline: Larry Fitzgerald’s return to Pitt was a tribute to his greatest fan—his mom
+summary: NFL Films spotlights Larry Fitzgerald’s Pitt return, honoring his mom and a legacy beyond football.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=7571&cid=21678&ecid=21678&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 019 - Larry-Fitzgerald-s-return-to-Pitt-was-a-tribute-to-his-greatest-fan-his-mom
+status: review
+date: 
+byline: - By Pat Holmes
+issues: Publication date not provided

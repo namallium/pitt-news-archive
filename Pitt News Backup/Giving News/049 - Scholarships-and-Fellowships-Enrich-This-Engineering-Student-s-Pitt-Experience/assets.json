@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/kylie_Thumbnail_480x327_638669109106289829.jpeg",
+    "alt": "Scholarships and Fellowships Enrich This Engineering Student’s Pitt Experience"
+  },
+  {
+    "role": "banner",
+    "file": "giving-049-banner.png",
+    "drupal_filename": "giving-049-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/oct2024/kylie_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-c37bff06a167-kylie_thumbnail.png",
+    "drupal_filename": "giving-c37bff06a167-kylie_thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/oct2024/kylie_thumbnail.png",
+    "alt": "Kylie Wishneski"
+  }
+]

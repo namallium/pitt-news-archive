@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Hathaway_Thumbnail_480x327_638880889411147492.png",
+    "alt": "You Can Take the Actor Out of the Theater, But You Can’t Take the Theater Out of the Actor"
+  },
+  {
+    "role": "banner",
+    "file": "giving-023-banner.png",
+    "drupal_filename": "giving-023-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2025/hathaway_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-19a2f811869a-hathaway_inset_a.jpg",
+    "drupal_filename": "giving-19a2f811869a-hathaway_inset_a.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2025/hathaway_inset_a.jpg",
+    "alt": ""
+  }
+]

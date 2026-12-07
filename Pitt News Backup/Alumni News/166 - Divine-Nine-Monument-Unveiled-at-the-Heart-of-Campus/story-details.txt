@@ -1,0 +1,10 @@
+key: https://www.pitt.edu/pittwire/features-articles/divine-nine-monument-unveiled-heart-pitts-campus
+headline: ‘Divine Nine’ Monument Unveiled at the Heart of Campus
+summary: The plot installed in Schenley Quad celebrates each of the “Divine Nine” — historical Black fraternities and sororities — with their seal, information about their founding and the names of donors who helped make the plot possible.
+url: https://www.pitt.edu/pittwire/features-articles/divine-nine-monument-unveiled-heart-pitts-campus
+kind: external
+folder: 166 - Divine-Nine-Monument-Unveiled-at-the-Heart-of-Campus
+status: complete
+date: 
+byline: 
+issues: 

@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/hayes_thumb_637654044704651622.jpg",
+    "alt": "A Surprise Scholarship Offer Set the Stage; This New Pitt Grad Made the Most of It"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-169-banner.jpg",
+    "drupal_filename": "alumni-169-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/july2021/legacyhero_hayes_adj2.jpg",
+    "alt": "Craig Hayes"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-254fc4086dd1-extra-fancy-swash.png",
+    "drupal_filename": "alumni-254fc4086dd1-extra-fancy-swash.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-1262e38742ce-legacy_hayes_finearts.jpg",
+    "drupal_filename": "alumni-1262e38742ce-legacy_hayes_finearts.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/july2021/legacy_hayes_finearts.jpg",
+    "alt": "Craig Hayes at the Frick Fine Arts Building on the University of Pittsburgh campus."
+  }
+]

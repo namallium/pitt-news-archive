@@ -1,0 +1,10 @@
+key: pitt-6387
+headline: Helping Others Improve Their Lives Is the 1968 Grad’s Constant Goal
+summary: Martha Jenner (NURS ’68) says she owes her career to Pitt and she shares that with the next generation.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=6387&cid=18168&ecid=18168&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 103 - Helping-Others-Improve-Their-Lives-Is-the-1968-Grad-s-Constant-Goal
+status: review
+date: 
+byline: 
+issues: Publication date not provided

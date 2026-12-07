@@ -1,0 +1,50 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/PAA_winners_Thumbnail_638633058905360585.jpeg",
+    "alt": "Pitt Alumni Association Honors Six Leaders with Annual Awards"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-051-banner.png",
+    "drupal_filename": "alumni-051-banner.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/pitt_connection/oct_24/winners_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-27b178c6ed8a-goldman_inset.png",
+    "drupal_filename": "alumni-27b178c6ed8a-goldman_inset.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/pitt_connection/oct_24/goldman_inset.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-0195e3cae750-debra_todd_program_le_auto_x2.jpg",
+    "drupal_filename": "alumni-0195e3cae750-debra_todd_program_le_auto_x2.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/pitt_connection/oct_24/debra_todd_program_le_auto_x2.jpg",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-776ddb230b23-john_wilds_program.jpg",
+    "drupal_filename": "alumni-776ddb230b23-john_wilds_program.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/pitt_connection/oct_24/john_wilds_program.jpg",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-530d53164e1c-katie_baric_program.jpg",
+    "drupal_filename": "alumni-530d53164e1c-katie_baric_program.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/pitt_connection/oct_24/katie_baric_program.jpg",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-f042b9806a7d-pamela_toto_program.jpg",
+    "drupal_filename": "alumni-f042b9806a7d-pamela_toto_program.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/pitt_connection/oct_24/pamela_toto_program.jpg",
+    "alt": ""
+  }
+]

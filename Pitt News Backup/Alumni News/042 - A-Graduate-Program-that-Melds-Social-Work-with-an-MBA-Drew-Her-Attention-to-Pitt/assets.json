@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Bonilla_Thumbnail_638741803467047690.png",
+    "alt": "A Graduate Program that Melds Social Work with an MBA Drew Her Attention to Pitt"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-042-banner.png",
+    "drupal_filename": "alumni-042-banner.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/dec2024/bonilla_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-8677c39902bf-bonilla_inset_large.jpg",
+    "drupal_filename": "alumni-8677c39902bf-bonilla_inset_large.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/dec2024/bonilla_inset_large.jpeg",
+    "alt": ""
+  }
+]

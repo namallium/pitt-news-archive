@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Keri_Thumbnail_638282061528944784.png",
+    "alt": "With Donor Help, This Student Will Help Patients by Leveraging Her Background"
+  },
+  {
+    "role": "banner",
+    "file": "giving-096-banner.jpg",
+    "drupal_filename": "giving-096-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/july2023/hero_keri.jpg",
+    "alt": "Keri Connolly (NURS ’26)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-28296ff16d0e-inset_keri.jpg",
+    "drupal_filename": "giving-28296ff16d0e-inset_keri.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/july2023/inset_keri.jpg",
+    "alt": "Keri Connolly with her mother on a recent family trip to Puerto Rico."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-41f677c8c46d-inset_keri2.jpg",
+    "drupal_filename": "giving-41f677c8c46d-inset_keri2.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/july2023/inset_keri2.jpg",
+    "alt": "Keri Connolly was featured on a student panel at the 2023 Celebration of Scholarships dinner"
+  }
+]

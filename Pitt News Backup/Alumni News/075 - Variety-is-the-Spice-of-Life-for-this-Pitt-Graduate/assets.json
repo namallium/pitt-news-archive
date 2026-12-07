@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/alum_focs_story_pic_638379722990677515.png",
+    "alt": "Variety is the Spice of Life for this Pitt Graduate"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-ae89451fb82c-alum_focs_story_pic.png",
+    "drupal_filename": "alumni-ae89451fb82c-alum_focs_story_pic.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/paa/pitt_connection/dec_2023/alum_focs_story_pic.png",
+    "alt": "margin: 10px !important;"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-7ed61437b939-web_hero_alumni_focus.png",
+    "drupal_filename": "alumni-7ed61437b939-web_hero_alumni_focus.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/paa/pitt_connection/dec_2023/web_hero_alumni_focus.png",
+    "alt": ""
+  }
+]

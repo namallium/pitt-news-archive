@@ -1,0 +1,10 @@
+key: pitt-4344
+headline: Pitt Pride Fuels the Martcheks, Supporting “The Children” Guides Them
+summary: Using their donor advised fund helps student athletes and instills family priorities.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=4344&cid=10317&ecid=10317&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 215 - Pitt-Pride-Fuels-the-Martcheks-Supporting-The-Children-Guides-Them
+status: review
+date: 
+byline: 
+issues: Publication date not provided

@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Darby_thumb_637528852438454007.jpg",
+    "alt": "His Goal Is to Create an Educational System That Works for Everyone"
+  },
+  {
+    "role": "banner",
+    "file": "giving-200-banner.jpg",
+    "drupal_filename": "giving-200-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/march2021/hero_darby.jpg",
+    "alt": "Christopher Darby"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "drupal_filename": "giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-e40aede2cd76-darby_urbaned.jpg",
+    "drupal_filename": "giving-e40aede2cd76-darby_urbaned.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/march2021/darby_urbaned.jpg",
+    "alt": "The Center for Urban Education is a modern space"
+  }
+]

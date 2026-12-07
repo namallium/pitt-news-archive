@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Troy_Barlow_638152125045832486.jpg",
+    "alt": "Scholarship Support Helped Transform This Modern Renaissance Man"
+  },
+  {
+    "role": "banner",
+    "file": "giving-123-banner.jpg",
+    "drupal_filename": "giving-123-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/hero_barlow.jpg",
+    "alt": "Troy Barlow (A&S ’23)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-7f3269f2d2dd-barlow_inset1.jpg",
+    "drupal_filename": "giving-7f3269f2d2dd-barlow_inset1.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/barlow_inset1.jpg",
+    "alt": "Troy in Warsaw, Poland"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-88314d62a350-barlow_inset2.jpg",
+    "drupal_filename": "giving-88314d62a350-barlow_inset2.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/barlow_inset2.jpg",
+    "alt": "Troy in Prague, Czech Republic."
+  }
+]

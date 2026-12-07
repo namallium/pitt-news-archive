@@ -1,0 +1,10 @@
+key: pitt-5882
+headline: Skipping Steps Can Be Good for an Electrochemist, but Not for Bakers; Max Knows the Difference
+summary: Maxwell Vance’s (ENGR ’22) hobby and vocation are very different but based on the same ideas.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=5882&cid=16600&ecid=16600&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 114 - Skipping-Steps-Can-Be-Good-for-an-Electrochemist-but-Not-for-Bakers-Max-Knows-the-Difference
+status: review
+date: 
+byline: 
+issues: Publication date not provided

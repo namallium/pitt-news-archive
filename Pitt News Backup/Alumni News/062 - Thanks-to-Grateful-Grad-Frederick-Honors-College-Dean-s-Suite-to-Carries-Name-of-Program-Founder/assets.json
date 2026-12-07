@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/thumbnail_honors_638524859105676337.png",
+    "alt": "Thanks to Grateful Grad, Frederick Honors College Dean’s Suite to Carries Name of Program Founder"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-062-banner.jpg",
+    "drupal_filename": "alumni-062-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/may2024/hero_honors.jpg",
+    "alt": "student on the steps of the Honors Suite"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-2b7a431c81de-inset_honors.jpg",
+    "drupal_filename": "alumni-2b7a431c81de-inset_honors.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/may2024/inset_honors.jpg",
+    "alt": "students spending time in the Honors suite lounge"
+  }
+]

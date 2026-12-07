@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/waronsky_Thumbnail_Large_638723631285110120.jpeg",
+    "alt": "When Someone Believes in You, You Believe in Yourself"
+  },
+  {
+    "role": "banner",
+    "file": "giving-042-banner.png",
+    "drupal_filename": "giving-042-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/dec2024/waronsky_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-b092eb4ff965-waronsky_inset_large.jpg",
+    "drupal_filename": "giving-b092eb4ff965-waronsky_inset_large.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/dec2024/waronsky_inset_large.jpeg",
+    "alt": ""
+  }
+]

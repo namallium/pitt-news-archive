@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/hero_kyronjames_638200004859259293.jpg",
+    "alt": "Growing From a “Broken Boy” in Philly to a Thriving Student at Pitt-Bradford"
+  },
+  {
+    "role": "banner",
+    "file": "giving-110-banner.jpg",
+    "drupal_filename": "giving-110-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/april2023/hero_kyronjames.jpg",
+    "alt": "Kyron James (UPB ’24)."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-78c851532b9d-kyron_lectern.jpg",
+    "drupal_filename": "giving-78c851532b9d-kyron_lectern.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/april2023/kyron_lectern.jpg",
+    "alt": "Kyron James stands at a lectern in a snazzy red suit jacket to speak at the UPB scholarship luncheon."
+  }
+]

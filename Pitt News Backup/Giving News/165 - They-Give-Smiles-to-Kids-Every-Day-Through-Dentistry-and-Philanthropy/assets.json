@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Korenman_thumb_637804385287825694.jpg",
+    "alt": "They Give Smiles to Kids Every Day Through Dentistry and Philanthropy"
+  },
+  {
+    "role": "banner",
+    "file": "giving-165-banner.jpg",
+    "drupal_filename": "giving-165-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/december2021/korenman_hero.jpg",
+    "alt": "Ed (A&S ’74, DEN ’78) and Jan (EDUC ’75, ’76G) Korenman"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-39db76478fff-korenman_party.jpg",
+    "drupal_filename": "giving-39db76478fff-korenman_party.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/december2021/korenman_party.jpg",
+    "alt": "Ed Korenman speaking at a graduation party for one of his students."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "drupal_filename": "giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  }
+]

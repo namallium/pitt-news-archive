@@ -1,0 +1,10 @@
+key: https://www.pitt.edu/pittwire/features-articles/pitt-winter-academy-renamed
+headline: Pitt’s annual health sciences symposium is getting a new name
+summary: The University of Pittsburgh Health Sciences has renamed its annual symposium at Naples, Florida, to the Vanscoy Winter Academy to honor a major commitment from Bethann and Gordon J. Vanscoy (PHARM ’84, BUS ’91G).
+url: https://www.pitt.edu/pittwire/features-articles/pitt-winter-academy-renamed
+kind: external
+folder: 145 - Pitt-s-annual-health-sciences-symposium-is-getting-a-new-name
+status: complete
+date: 
+byline: 
+issues: 

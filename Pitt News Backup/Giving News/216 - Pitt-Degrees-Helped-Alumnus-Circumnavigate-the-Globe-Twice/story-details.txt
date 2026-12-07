@@ -1,0 +1,10 @@
+key: pitt-4332
+headline: Pitt Degrees Helped Alumnus Circumnavigate the Globe… Twice
+summary: This 1959 engineering grad shows his appreciation through service and giving.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=4332&cid=10299&ecid=10299&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 216 - Pitt-Degrees-Helped-Alumnus-Circumnavigate-the-Globe-Twice
+status: review
+date: 
+byline: 
+issues: Publication date not provided

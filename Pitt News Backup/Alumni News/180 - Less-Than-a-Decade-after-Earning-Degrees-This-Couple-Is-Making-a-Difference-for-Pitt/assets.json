@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Pricedemaria_Thumbnail_637490032767494616.jpg",
+    "alt": "Less Than a Decade after Earning Degrees, This Couple Is Making a Difference for Pitt"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-180-banner.jpg",
+    "drupal_filename": "alumni-180-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/jan2021/cchero_pricedemaria.jpg",
+    "alt": "Sarah DeMaria and William Price visit the Honors College office in 2020."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-68687b306a7d-pricedemaria_cathedral.jpg",
+    "drupal_filename": "alumni-68687b306a7d-pricedemaria_cathedral.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/jan2021/pricedemaria_cathedral.jpg",
+    "alt": "Sarah DeMaria (A&S ’13, EDUC ’15G) and William Price (ENGR ’14) enjoy an outing in Schenley Park in 2011."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-b80b08952ced-pricedemaria_studying.jpg",
+    "drupal_filename": "alumni-b80b08952ced-pricedemaria_studying.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/jan2021/pricedemaria_studying.jpg",
+    "alt": "Sarah Street (A&S ’21) finds an open patch of grass near the Cathedral of Learning to work on finals."
+  }
+]

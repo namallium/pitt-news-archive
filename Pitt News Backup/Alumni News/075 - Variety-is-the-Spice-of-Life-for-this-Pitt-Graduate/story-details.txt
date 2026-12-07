@@ -1,0 +1,10 @@
+key: pitt-6729
+headline: Variety is the Spice of Life for this Pitt Graduate
+summary: Christian Peper (A&S ’90)
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=6729&cid=19340&ecid=19340&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 075 - Variety-is-the-Spice-of-Life-for-this-Pitt-Graduate
+status: review
+date: 
+byline: 
+issues: Publication date not provided; No confirmed banner; review original

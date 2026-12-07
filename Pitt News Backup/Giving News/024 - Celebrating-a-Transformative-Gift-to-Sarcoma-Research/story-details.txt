@@ -1,0 +1,10 @@
+key: pitt-7445
+headline: Celebrating a Transformative Gift to Sarcoma Research
+summary: A $1.5 million gift from a grateful patient will advance sarcoma research at UPMC Hillman Cancer Center.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=7445&cid=21360&ecid=21360&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 024 - Celebrating-a-Transformative-Gift-to-Sarcoma-Research
+status: review
+date: 
+byline: 
+issues: Publication date not provided

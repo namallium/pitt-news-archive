@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/HHMI_Thumbnail_638826401230114549.jpeg",
+    "alt": "Howard Hughes Medical Institute Funds Innovative Pitt Research and Education Opportunities"
+  },
+  {
+    "role": "banner",
+    "file": "giving-027-banner.png",
+    "drupal_filename": "giving-027-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/march2025/hhmi_web_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-e9a41ef8183d-hhmi_inset.jpg",
+    "drupal_filename": "giving-e9a41ef8183d-hhmi_inset.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/march2025/hhmi_inset.jpg",
+    "alt": "Graham Hatfull"
+  }
+]

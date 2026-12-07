@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/hero_holzinger_638198222726738305.jpg",
+    "alt": "From Pitt to St. Francis and Back, This Doctor Cares for the Whole Patient"
+  },
+  {
+    "role": "banner",
+    "file": "giving-111-banner.jpg",
+    "drupal_filename": "giving-111-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/april2023/hero_holzinger.jpg",
+    "alt": "Elmer and Ethel Holzinger"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-5f5929a28ee5-elmer_award.jpg",
+    "drupal_filename": "giving-5f5929a28ee5-elmer_award.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/april2023/elmer_award.jpg",
+    "alt": "Elmer Holzinger receiving the 2004 University of Pittsburgh Chancellor’s Distinguished Teaching Award."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-e82242538ca1-elmer_desk.jpg",
+    "drupal_filename": "giving-e82242538ca1-elmer_desk.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/april2023/elmer_desk.jpg",
+    "alt": "Elmer Holzinger in his home office."
+  }
+]

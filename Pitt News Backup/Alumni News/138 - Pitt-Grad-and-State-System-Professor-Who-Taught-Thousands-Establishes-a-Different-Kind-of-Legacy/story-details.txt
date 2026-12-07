@@ -1,0 +1,10 @@
+key: pitt-5426
+headline: Pitt Grad and State System Professor Who Taught Thousands Establishes a Different Kind of Legacy
+summary: Keshav Gupta (KGSB ’76, ’84 PhD) is using annual gifts to support a fund to be endowed through his estate.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=5426&cid=14989&ecid=14989&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 138 - Pitt-Grad-and-State-System-Professor-Who-Taught-Thousands-Establishes-a-Different-Kind-of-Legacy
+status: review
+date: 
+byline: 
+issues: Publication date not provided

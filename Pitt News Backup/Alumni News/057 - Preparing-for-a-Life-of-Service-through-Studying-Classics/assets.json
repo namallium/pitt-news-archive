@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/peart_Thumbnail_480x327_638566294983612883.jpeg",
+    "alt": "Preparing for a Life of Service through Studying Classics"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-057-banner.jpg",
+    "drupal_filename": "alumni-057-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2024/hero_peart.jpg",
+    "alt": "Alex-Jaden Peart (A&S ’24) in the library of the University of Pittsburgh Department of Classics."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-3700f8b00126-inset_peart.jpg",
+    "drupal_filename": "alumni-3700f8b00126-inset_peart.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2024/inset_peart.jpg",
+    "alt": "Alex-Jaden Peart"
+  }
+]

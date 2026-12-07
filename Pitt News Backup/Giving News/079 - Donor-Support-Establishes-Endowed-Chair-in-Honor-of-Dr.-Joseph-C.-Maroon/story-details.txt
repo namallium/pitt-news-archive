@@ -1,0 +1,10 @@
+key: pitt-6766
+headline: Donor Support Establishes Endowed Chair in Honor of Dr. Joseph C. Maroon
+summary: The Joseph C. Maroon Endowed Chair for Neurological Education and Research was officially announced during a formal event honoring the longtime Pitt Medicine and UPMC leader.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=6766&cid=19509&ecid=19509&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 079 - Donor-Support-Establishes-Endowed-Chair-in-Honor-of-Dr.-Joseph-C.-Maroon
+status: review
+date: 
+byline: 
+issues: Publication date not provided

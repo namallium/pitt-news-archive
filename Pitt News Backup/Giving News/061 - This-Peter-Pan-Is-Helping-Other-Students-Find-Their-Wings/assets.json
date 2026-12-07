@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/gutierrez_thumbnail_638560386837408932.jpeg",
+    "alt": "This “Peter Pan” Is Helping Other Students Find Their Wings"
+  },
+  {
+    "role": "banner",
+    "file": "giving-061-banner.jpg",
+    "drupal_filename": "giving-061-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2024/hero_Gutierrez.jpg",
+    "alt": "Alfredo Gutierrez (A&S ’69) and his wife, Luz on a biking excursion."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-cb4f3ee7156a-inset_Gutierrez2.jpg",
+    "drupal_filename": "giving-cb4f3ee7156a-inset_Gutierrez2.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2024/inset_Gutierrez2.jpg",
+    "alt": "Alfredo Gutierrez from the 1969 University of Pittsburgh Owl yearbook."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-c6e661aebb66-inset_Gutierrez.jpg",
+    "drupal_filename": "giving-c6e661aebb66-inset_Gutierrez.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2024/inset_Gutierrez.jpg",
+    "alt": "Alfredo Gutierrez and his wife, Luz."
+  }
+]

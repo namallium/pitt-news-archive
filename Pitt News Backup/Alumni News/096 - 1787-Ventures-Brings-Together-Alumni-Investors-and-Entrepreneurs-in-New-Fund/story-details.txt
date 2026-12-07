@@ -1,0 +1,10 @@
+key: pitt-6338
+headline: 1787 Ventures Brings Together Alumni Investors and Entrepreneurs in New Fund
+summary: The new syndicate has made its first investment in Pitt Alumni-associated businesses.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=6338&cid=17999&ecid=17999&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 096 - 1787-Ventures-Brings-Together-Alumni-Investors-and-Entrepreneurs-in-New-Fund
+status: review
+date: 
+byline: 
+issues: Publication date not provided

@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/My_project1_637973588446261557.jpg",
+    "alt": "As an Ethics Expert, He Influenced the Nation; As a Donor, He Is Influencing Future Research"
+  },
+  {
+    "role": "banner",
+    "file": "giving-143-banner.jpg",
+    "drupal_filename": "giving-143-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/august2022/hero_pastin.jpg",
+    "alt": "Mark Pastin (A&S ’70) in his home office."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-9ac93f223578-inset_pastin.jpg",
+    "drupal_filename": "giving-9ac93f223578-inset_pastin.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/august2022/inset_pastin.jpg",
+    "alt": "Beth Piraino"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "drupal_filename": "giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  }
+]

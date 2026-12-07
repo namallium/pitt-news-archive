@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/PAA_AlumniAwards_480x327_638979339817665864.png",
+    "alt": "Pitt Alumni Association Confers Highest Alumni Award"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-021-banner.png",
+    "drupal_filename": "alumni-021-banner.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2025_homecoming/paa_alumniawards_945x500.png",
+    "alt": "annual awards logo"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-3084a549ecd8-daf_-_bean_large.jpg",
+    "drupal_filename": "alumni-3084a549ecd8-daf_-_bean_large.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2025_homecoming/daf_-_bean_large.jpeg",
+    "alt": "Chancellor Joan Gabel, Rita M. Bean, PhD, and Nancy Merritt, Pitt’s vice chancellor for alumni relations"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-a804e60987a8-daf_-_chavern_large.jpg",
+    "drupal_filename": "alumni-a804e60987a8-daf_-_chavern_large.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2025_homecoming/daf_-_chavern_large.jpeg",
+    "alt": "Chancellor Joan Gabel, David C. Chavern and Nancy Merritt, Pitt’s vice chancellor for alumni relations"
+  }
+]

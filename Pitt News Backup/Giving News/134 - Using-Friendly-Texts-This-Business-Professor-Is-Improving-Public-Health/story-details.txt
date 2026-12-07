@@ -1,0 +1,10 @@
+key: pitt-5834
+headline: Using Friendly Texts, This Business Professor Is Improving Public Health
+summary: Dr. Peggy Liu says her freedom to discover is rooted in a donor-supported chair at Pitt Business.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=5834&cid=16388&ecid=16388&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 134 - Using-Friendly-Texts-This-Business-Professor-Is-Improving-Public-Health
+status: review
+date: 
+byline: 
+issues: Publication date not provided

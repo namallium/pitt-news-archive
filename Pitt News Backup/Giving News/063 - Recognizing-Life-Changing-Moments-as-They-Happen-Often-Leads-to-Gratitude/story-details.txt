@@ -1,0 +1,10 @@
+key: pitt-7057
+headline: Recognizing Life-Changing Moments as They Happen Often Leads to Gratitude
+summary: From earning a scholarship to finding a new passion, life is full of inflection points.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=7057&cid=20272&ecid=20272&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 063 - Recognizing-Life-Changing-Moments-as-They-Happen-Often-Leads-to-Gratitude
+status: review
+date: 
+byline: 
+issues: Publication date not provided

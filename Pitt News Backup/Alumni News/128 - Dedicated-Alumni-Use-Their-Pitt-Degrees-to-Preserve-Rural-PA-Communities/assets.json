@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Deist_news__637961492793855191.jpg",
+    "alt": "Dedicated Alumni Use Their Pitt Degrees to Preserve Rural PA Communities"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-128-banner.jpg",
+    "drupal_filename": "alumni-128-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2022/hero_deist.jpg",
+    "alt": "Barbara (A&S ’70, SCI ’71) and Dale (ENGR ’69, KGSB ’88) Deist with their scholarship recipient Jake Zilinskas (BUS ’20, KGSB ’25) at the 2022 Celebration of Scholarships dinner."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-d735ccc134cd-deist_football.jpg",
+    "drupal_filename": "alumni-d735ccc134cd-deist_football.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2022/deist_football.jpg",
+    "alt": "Barbara and Dale Deist traveled to Knoxville, TN to watch the Panthers beat the Vols 41-34."
+  }
+]

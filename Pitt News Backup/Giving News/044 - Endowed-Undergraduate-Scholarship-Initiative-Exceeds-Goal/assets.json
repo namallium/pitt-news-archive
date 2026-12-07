@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/EUSI_Thumbnail_638699397051756264.png",
+    "alt": "Endowed Undergraduate Scholarship Initiative Exceeds Goal"
+  },
+  {
+    "role": "banner",
+    "file": "giving-044-banner.png",
+    "drupal_filename": "giving-044-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/dec2024/scholarship_web_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-65a258d48531-scholarship_inset_large.jpg",
+    "drupal_filename": "giving-65a258d48531-scholarship_inset_large.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/dec2024/scholarship_inset_large.jpeg",
+    "alt": "cathy"
+  }
+]

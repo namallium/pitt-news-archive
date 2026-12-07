@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Entrepreneurship_637823325887471155.jpg",
+    "alt": "Pitt Entrepreneurs and Philanthropy Join Forces in New Pitt Program Spearheaded by Alumni"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-149-banner.jpg",
+    "drupal_filename": "alumni-149-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/feb2022/hero_bigidea.jpg",
+    "alt": "David Toth, Doug Condon, and Rhonda Schuldt meet at the Big Idea Center on Pitt’s Oakland campus in 2021."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-7f9b68a38bc3-bigidea_condon.jpg",
+    "drupal_filename": "alumni-7f9b68a38bc3-bigidea_condon.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/feb2022/bigidea_condon.jpg",
+    "alt": "Doug Condon offers insights from his years as an entrepreneur."
+  }
+]

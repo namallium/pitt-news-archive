@@ -1,0 +1,15 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/hero_securetax_638157919697444374.jpg",
+    "alt": "2023 Brings New Tax Laws that Benefit Donors"
+  },
+  {
+    "role": "banner",
+    "file": "giving-121-banner.jpg",
+    "drupal_filename": "giving-121-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2023/hero_securetax.jpg",
+    "alt": "two fingers pinch down to place a die on top of a stack of coins. instead of numbers, the die has a percentage symbol"
+  }
+]

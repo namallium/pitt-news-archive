@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/hero_biaf_638263835827057111.jpg",
+    "alt": "Alumni-Led Entrepreneurship and Philanthropy Partnership Yields Early Returns"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-089-banner.jpg",
+    "drupal_filename": "alumni-089-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/july2023/hero_biaf.jpg",
+    "alt": "Big Idea Fund lightbulb logo"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-9a363ffcde0b-inset_biaf.jpg",
+    "drupal_filename": "alumni-9a363ffcde0b-inset_biaf.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/july2023/inset_biaf.jpg",
+    "alt": "Rhonda Schuldt, Doug Condon, and David Toth"
+  }
+]

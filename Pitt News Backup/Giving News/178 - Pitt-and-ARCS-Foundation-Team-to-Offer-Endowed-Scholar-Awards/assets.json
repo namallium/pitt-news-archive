@@ -1,0 +1,36 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/ARCS_637743914194691143.jpg",
+    "alt": "Pitt and ARCS Foundation Team to Offer Endowed Scholar Awards"
+  },
+  {
+    "role": "banner",
+    "file": "giving-178-banner.jpg",
+    "drupal_filename": "giving-178-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/planned_giving/arcs_hero.jpg",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-4d5464de4b76-arcs_inset_1.jpg",
+    "drupal_filename": "giving-4d5464de4b76-arcs_inset_1.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/planned_giving/arcs_inset_1.jpg",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-0826ac6d7114-arcs_inset_2.jpg",
+    "drupal_filename": "giving-0826ac6d7114-arcs_inset_2.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/planned_giving/arcs_inset_2.jpg",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-c3fa60cd586c-arcs_inset_3.jpg",
+    "drupal_filename": "giving-c3fa60cd586c-arcs_inset_3.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/planned_giving/arcs_inset_3.jpg",
+    "alt": ""
+  }
+]

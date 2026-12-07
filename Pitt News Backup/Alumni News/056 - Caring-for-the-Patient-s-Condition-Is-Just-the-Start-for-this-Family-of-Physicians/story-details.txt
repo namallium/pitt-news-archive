@@ -1,0 +1,10 @@
+key: pitt-7100
+headline: Caring for the Patient’s Condition Is Just the Start for this Family of Physicians
+summary: From coal patch to med school, Donald Vrabec (Pharm ’54, MED ’59) built a legacy his children celebrate.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=7100&cid=20367&ecid=20367&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 056 - Caring-for-the-Patient-s-Condition-Is-Just-the-Start-for-this-Family-of-Physicians
+status: review
+date: 
+byline: 
+issues: Publication date not provided

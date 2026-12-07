@@ -1,0 +1,10 @@
+key: pitt-5799
+headline: Hometown Girl and an Out-of-Town Boy Meet in Bradford
+summary: For Frank Rizzo (A&S ’68) UPB was culture shock; for Mary Cattoni (A&S ’68, SCI ’69) it was a blessing.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=5799&cid=16307&ecid=16307&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 119 - Hometown-Girl-and-an-Out-of-Town-Boy-Meet-in-Bradford
+status: review
+date: 
+byline: 
+issues: Publication date not provided

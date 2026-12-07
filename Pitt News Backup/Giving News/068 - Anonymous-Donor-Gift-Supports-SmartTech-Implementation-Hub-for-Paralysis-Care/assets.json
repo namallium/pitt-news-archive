@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/SmartTech_Thumbnail_480x327_638496514069399150.png",
+    "alt": "Anonymous Donor Gift Supports SmartTech Implementation Hub for Paralysis Care"
+  },
+  {
+    "role": "banner",
+    "file": "giving-068-banner.png",
+    "drupal_filename": "giving-068-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/giving/smarttech_web_hero_945x371.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-765021988736-worobey_lynn_phd_dpt_20160830_.jpg",
+    "drupal_filename": "giving-765021988736-worobey_lynn_phd_dpt_20160830_.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/giving/worobey_lynn_phd_dpt_20160830_.jpg",
+    "alt": "Dr. Lynn Worobey"
+  }
+]

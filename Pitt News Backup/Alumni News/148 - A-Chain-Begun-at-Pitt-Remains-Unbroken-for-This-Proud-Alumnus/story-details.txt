@@ -1,0 +1,10 @@
+key: pitt-5284
+headline: A Chain Begun at Pitt Remains Unbroken for This Proud Alumnus
+summary: Husband and wife say they have endless reasons to thank Pitt and now they are giving back
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=5284&cid=14492&ecid=14492&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 148 - A-Chain-Begun-at-Pitt-Remains-Unbroken-for-This-Proud-Alumnus
+status: review
+date: 
+byline: 
+issues: Publication date not provided

@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/CC_Pell_Grant_thumbnail_637405192201335581.jpg",
+    "alt": "Pitt Pell Match a Success After One Year"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-187-banner.jpg",
+    "drupal_filename": "alumni-187-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2020/pell_hero.jpg",
+    "alt": "Naimah Aldridge (SCI ’23) is excited about her second year at Pitt"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-0bda6aca181e-pell_nicolette.jpg",
+    "drupal_filename": "alumni-0bda6aca181e-pell_nicolette.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2020/pell_nicolette.jpg",
+    "alt": "Nicolette Simon (UPB ’20)"
+  }
+]

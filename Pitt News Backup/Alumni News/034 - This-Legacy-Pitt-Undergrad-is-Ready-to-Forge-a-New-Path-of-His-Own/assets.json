@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Puerzer_Thumbnail_638832485161871771.jpeg",
+    "alt": "This Legacy Pitt Undergrad is Ready to Forge a New Path of His Own"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-034-banner.png",
+    "drupal_filename": "alumni-034-banner.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/march2025/puerzer_web_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-cc9bd9808196-puerzer_inset.jpg",
+    "drupal_filename": "alumni-cc9bd9808196-puerzer_inset.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/march2025/puerzer_inset.jpg",
+    "alt": ""
+  }
+]

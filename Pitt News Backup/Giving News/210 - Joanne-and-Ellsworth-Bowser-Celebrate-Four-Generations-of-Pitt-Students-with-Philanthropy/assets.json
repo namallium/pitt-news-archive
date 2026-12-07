@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Bowser_family_resize_637472567945697700.jpg",
+    "alt": "Joanne and Ellsworth Bowser Celebrate Four Generations of Pitt Students with Philanthropy"
+  },
+  {
+    "role": "banner",
+    "file": "giving-210-banner.jpg",
+    "drupal_filename": "giving-210-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/jan2021/cchero_bowser.jpg",
+    "alt": "Joanne (A&S ’62) and Ellsworth Bowser (A&S ’58, DEN ’60) enjoy retirement in Florida."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-5892eaeba035-bowser_lecture.jpg",
+    "drupal_filename": "giving-5892eaeba035-bowser_lecture.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/jan2021/bowser_lecture.jpg",
+    "alt": "Dental alumni and students gather for a recent T.F. Bowser Lecture."
+  }
+]

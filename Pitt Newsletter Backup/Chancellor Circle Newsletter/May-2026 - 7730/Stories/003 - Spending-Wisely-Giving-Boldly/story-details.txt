@@ -1,0 +1,11 @@
+key: pitt-7732
+headline: Spending Wisely, Giving Boldly
+summary: When they saw a student struggle on his path to med school, a lifetime of careful saving found its purpose.
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=7732
+kind: internal
+section: Chancellor’s Circle Update
+folder: 003 - Spending-Wisely-Giving-Boldly
+status: error
+date: 
+byline: 
+issues: Article body missing or empty

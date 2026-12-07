@@ -1,0 +1,10 @@
+key: pitt-7415
+headline: Howard Hughes Medical Institute Funds Innovative Pitt Research and Education Opportunities
+summary: The $3 million grant furthers the more than 20-year-old program.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=7415&cid=21282&ecid=21282&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 027 - Howard-Hughes-Medical-Institute-Funds-Innovative-Pitt-Research-and-Education-Opportunities
+status: review
+date: 
+byline: 
+issues: Publication date not provided

@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/bic_Thumbnail_480x327_638483360618520153.png",
+    "alt": "Budding Entrepreneurs at Pitt Are Eager for Your Time and Talent"
+  },
+  {
+    "role": "banner",
+    "file": "giving-071-banner.jpg",
+    "drupal_filename": "giving-071-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/february2024/hero_bic.jpg",
+    "alt": "Budding student-entrepreneurs meet with staff at the Big Idea Center"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-faaa70688d1b-inset_bic.jpg",
+    "drupal_filename": "giving-faaa70688d1b-inset_bic.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/february2024/inset_bic.jpg",
+    "alt": "TThe Innovation Institute offers support to Pitt researchers hoping to launch a product."
+  }
+]

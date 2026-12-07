@@ -1,0 +1,10 @@
+key: pitt-7243
+headline: He Was Busy as a Pitt Undergrad and Now He is Ready to Take on Med School with Vigor
+summary: Benjamin Leslie’s (ENGR ’24, MED ’28) experiences include research, entrepreneurship, and hands-on work in a clinic.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=7243&cid=20707&ecid=20707&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 048 - He-Was-Busy-as-a-Pitt-Undergrad-and-Now-He-is-Ready-to-Take-on-Med-School-with-Vigor
+status: review
+date: 
+byline: 
+issues: Publication date not provided

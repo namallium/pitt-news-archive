@@ -1,0 +1,10 @@
+key: pitt-6287
+headline: From Pitt to St. Francis and Back, This Doctor Cares for the Whole Patient
+summary: Elmer J. Holzinger’s (A&S ’49, MED ’54) career has focused on humanism in medicine; so has his giving.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=6287&cid=17910&ecid=17910&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 111 - From-Pitt-to-St.-Francis-and-Back-This-Doctor-Cares-for-the-Whole-Patient
+status: review
+date: 
+byline: 
+issues: Publication date not provided

@@ -1,0 +1,10 @@
+key: pitt-6385
+headline: Recent School of Nursing Graduate on Promising Path to Success
+summary: Sabella Prime (NURS ’23) began her studies at the University of Pittsburgh with an ambitious set of goals: to develop into an active public servant and leader, to master the work of a scholar and researcher, and to always serve as a mentor and friend.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=6385&cid=18166&ecid=18166&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 093 - Recent-School-of-Nursing-Graduate-on-Promising-Path-to-Success
+status: review
+date: 
+byline: 
+issues: Publication date not provided; No confirmed banner; review original

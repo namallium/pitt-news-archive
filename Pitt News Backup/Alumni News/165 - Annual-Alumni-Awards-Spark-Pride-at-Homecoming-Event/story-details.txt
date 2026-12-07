@@ -1,0 +1,10 @@
+key: pitt-4975
+headline: Annual Alumni Awards Spark Pride at Homecoming Event
+summary: Each year, four Pitt alumni are honored for their commitment to the University and their community. The Alumni Association was proud to honor the 2020 and 2021 winners at an in-person gathering on the Cathedral lawn during Homecoming.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=4975&cid=13309&ecid=13309&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 165 - Annual-Alumni-Awards-Spark-Pride-at-Homecoming-Event
+status: review
+date: 
+byline: 
+issues: Publication date not provided

@@ -1,0 +1,10 @@
+key: pitt-4885
+headline: Endowed Undergraduate Scholarship Initiative Creates Endless Opportunities
+summary: $50 million effort will result in hundreds of scholarships, changing countless lives and the world.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=4885&cid=12973&ecid=12973&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 170 - Endowed-Undergraduate-Scholarship-Initiative-Creates-Endless-Opportunities
+status: review
+date: 
+byline: 
+issues: Publication date not provided

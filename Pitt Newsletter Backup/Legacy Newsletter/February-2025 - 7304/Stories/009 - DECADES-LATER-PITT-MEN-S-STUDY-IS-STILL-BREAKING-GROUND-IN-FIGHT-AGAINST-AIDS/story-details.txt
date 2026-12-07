@@ -1,0 +1,11 @@
+key: https://www.pitt.edu/pittwire/features-articles/2024/12/19/pitt-mens-study-charles-rinaldo-marc-wagner
+headline: DECADES LATER, PITT MEN'S STUDY IS STILL BREAKING GROUND IN FIGHT AGAINST AIDS
+summary: The study in its 40th year has contributed to more than 1,700 scientific articles around the world.
+url: https://www.pitt.edu/pittwire/features-articles/2024/12/19/pitt-mens-study-charles-rinaldo-marc-wagner
+kind: external
+section: More Stories
+folder: 009 - DECADES-LATER-PITT-MEN-S-STUDY-IS-STILL-BREAKING-GROUND-IN-FIGHT-AGAINST-AIDS
+status: complete
+date: 
+byline: 
+issues: 

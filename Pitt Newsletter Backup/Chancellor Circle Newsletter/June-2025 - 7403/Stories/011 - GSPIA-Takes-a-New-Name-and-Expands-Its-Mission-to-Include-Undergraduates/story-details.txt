@@ -1,0 +1,11 @@
+key: https://www.pittwire.pitt.edu/features-articles/2025/03/20/new-name-school-of-public-international-affairs
+headline: GSPIA Takes a New Name and Expands Its Mission to Include Undergraduates
+summary: Now the School of Public and International Affairs, it is ready for new students this fall.
+url: https://www.pittwire.pitt.edu/features-articles/2025/03/20/new-name-school-of-public-international-affairs
+kind: external
+section: — More News from Campus —
+folder: 011 - GSPIA-Takes-a-New-Name-and-Expands-Its-Mission-to-Include-Undergraduates
+status: complete
+date: 
+byline: 
+issues: 

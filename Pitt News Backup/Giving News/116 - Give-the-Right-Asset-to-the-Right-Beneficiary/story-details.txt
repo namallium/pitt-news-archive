@@ -1,0 +1,10 @@
+key: pitt-6232
+headline: Give the Right Asset to the Right Beneficiary
+summary: What goes to whom in your estate plan is crucial in preserving wealth.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=6232&cid=17745&ecid=17745&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 116 - Give-the-Right-Asset-to-the-Right-Beneficiary
+status: review
+date: 
+byline: 
+issues: Publication date not provided

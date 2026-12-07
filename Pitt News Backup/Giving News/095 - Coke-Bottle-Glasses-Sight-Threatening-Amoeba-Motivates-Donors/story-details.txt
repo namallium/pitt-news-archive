@@ -1,0 +1,10 @@
+key: pitt-6531
+headline: “Coke Bottle” Glasses & Sight-Threatening Amoeba Motivates Donors
+summary: Barbara (EDUC ’72G) and Bruce (LAW ’73) Wiegand’s ongoing support could lead to blindness cures.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=6531&cid=18583&ecid=18583&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 095 - Coke-Bottle-Glasses-Sight-Threatening-Amoeba-Motivates-Donors
+status: review
+date: 
+byline: 
+issues: Publication date not provided

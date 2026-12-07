@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Laman_family_thumb_637660165392043520.jpg",
+    "alt": "This 1970 Med School Grad is Taking Care of His Children—and Pitt—With an Investment Grade Gift"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-168-banner.jpg",
+    "drupal_filename": "alumni-168-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/july2021/legacyhero_laman.jpg",
+    "alt": "Dr. David Laman (MED ’70) with his wife, Verna"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-254fc4086dd1-extra-fancy-swash.png",
+    "drupal_filename": "alumni-254fc4086dd1-extra-fancy-swash.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-a9c193570b11-legacy_laman_zoom.jpg",
+    "drupal_filename": "alumni-a9c193570b11-legacy_laman_zoom.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/july2021/legacy_laman_zoom.jpg",
+    "alt": "Zoom session screenshot from Pitt Med Class of 1970 virtual reunion"
+  }
+]

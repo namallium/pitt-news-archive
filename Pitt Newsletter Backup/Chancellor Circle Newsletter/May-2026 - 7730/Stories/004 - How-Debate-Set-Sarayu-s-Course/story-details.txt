@@ -1,0 +1,11 @@
+key: pitt-7733
+headline: How Debate Set Sarayu's Course
+summary: Sarayu Cheemalapati (A&S ’26) is showing her 50 cousins what is possible when they follow their own path.
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=7733
+kind: internal
+section: Chancellor’s Circle Update
+folder: 004 - How-Debate-Set-Sarayu-s-Course
+status: error
+date: 
+byline: 
+issues: Article body missing or empty

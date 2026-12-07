@@ -1,0 +1,10 @@
+key: pitt-7038
+headline: This Pitt Student Wants to Work Where Baseball and Math Come Together
+summary: Improving today’s players and teams means crunching numbers, Moneyball style.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=7038&cid=20137&ecid=20137&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 066 - This-Pitt-Student-Wants-to-Work-Where-Baseball-and-Math-Come-Together
+status: review
+date: 
+byline: 
+issues: Publication date not provided

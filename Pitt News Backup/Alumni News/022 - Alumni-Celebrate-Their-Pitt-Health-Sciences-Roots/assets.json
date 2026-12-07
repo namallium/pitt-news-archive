@@ -1,0 +1,36 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/hsrecap_thumb_638955200999254422.jpg",
+    "alt": "Alumni Celebrate Their Pitt Health Sciences Roots "
+  },
+  {
+    "role": "banner",
+    "file": "alumni-022-banner.jpg",
+    "drupal_filename": "alumni-022-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_paawebsite/news/hs-recap_hero.jpg",
+    "alt": "Health Sciences Deans"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-761792cf0aaa-hs-recap_shrs.jpg",
+    "drupal_filename": "alumni-761792cf0aaa-hs-recap_shrs.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_paawebsite/news/hs-recap_shrs.jpg",
+    "alt": "SHRS alumni in lively discussion"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-521576338f00-hs-rcap_50th.jpg",
+    "drupal_filename": "alumni-521576338f00-hs-rcap_50th.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_paawebsite/news/hs-rcap_50th.jpg",
+    "alt": "attendees at the Pitt Med 50th event"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-2d523a017c6c-hs-recap_alumnicandid.jpg",
+    "drupal_filename": "alumni-2d523a017c6c-hs-recap_alumnicandid.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_paawebsite/news/hs-recap_alumnicandid.jpg",
+    "alt": "candid photo of smiling alumni group"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Doshi_Thumbnail_638730526898822539.png",
+    "alt": "This Husband and Wife Team are Caring for the Whole Person—Patients and Students"
+  },
+  {
+    "role": "banner",
+    "file": "giving-041-banner.png",
+    "drupal_filename": "giving-041-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/dec2024/doshi_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-1c4b1bc2a043-inset_1.png",
+    "drupal_filename": "giving-1c4b1bc2a043-inset_1.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/dec2024/inset_1.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-2fc9df749afa-gonzaga_doshi_inset_large.jpg",
+    "drupal_filename": "giving-2fc9df749afa-gonzaga_doshi_inset_large.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/dec2024/gonzaga_doshi_inset_large.jpeg",
+    "alt": ""
+  }
+]

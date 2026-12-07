@@ -1,0 +1,10 @@
+key: pitt-4319
+headline: Pitt Pell Match a Success After One Year
+summary: This innovative program increased diversity on campus and helped thousands of students afford a Pitt education.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=4319&cid=10250&ecid=10250&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 187 - Pitt-Pell-Match-a-Success-After-One-Year
+status: review
+date: 
+byline: 
+issues: Publication date not provided

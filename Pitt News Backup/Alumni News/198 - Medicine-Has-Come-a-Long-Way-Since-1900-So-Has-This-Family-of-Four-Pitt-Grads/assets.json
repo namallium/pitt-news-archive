@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Miller_CC_Story_637369731346703330.jpg",
+    "alt": "Medicine Has Come a Long Way Since 1900; So Has This Family of Four Pitt Grads"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-198-banner.jpg",
+    "drupal_filename": "alumni-198-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2020/cedricmiller_hero.jpg",
+    "alt": "The Miller Family at a banquet together"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-19c5637905db-cedricmiller_vertical.jpg",
+    "drupal_filename": "alumni-19c5637905db-cedricmiller_vertical.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2020/cedricmiller_vertical.jpg",
+    "alt": "Cedric Miller"
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/New_construction_638015983185420890.png",
+    "alt": "Returning Students and Alumni Greeted with New Construction"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-117-banner.jpg",
+    "drupal_filename": "alumni-117-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/hero_construction.jpg",
+    "alt": "An Artist’s rendering of the George B. Duke building being erected on the University of Pittsburgh as Bradford campus."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-299a5211e52f-inset_construction1.jpg",
+    "drupal_filename": "alumni-299a5211e52f-inset_construction1.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/inset_construction1.jpg",
+    "alt": "The new Life Science Building rises on the University of Pittsburgh at Greensburg campus."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-aa94edff457d-inset_construction2.jpg",
+    "drupal_filename": "alumni-aa94edff457d-inset_construction2.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/inset_construction2.jpg",
+    "alt": "A worker adds siding to the George B. Duke Building at UPB."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-3f1068a1c272-inset_construction3.jpg",
+    "drupal_filename": "alumni-3f1068a1c272-inset_construction3.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/inset_construction3.jpg",
+    "alt": "The Learning, Research & Development Center on O’Hara Street was razed to make way for the new student recreation center."
+  }
+]

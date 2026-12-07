@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Russell_resized_637411219035221456.jpg",
+    "alt": "Pitt Degrees Helped Alumnus Circumnavigate the Globe… Twice"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-186-banner.jpg",
+    "drupal_filename": "alumni-186-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2020/russell_hero.jpg",
+    "alt": "Charles Russell (ENGR ’59, ’70G, GSPIA ’70) and his wife Jo Ann at the 2020 Winter Academy in Naples, Florida."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-ffeb1f1fa0e8-russell_yearbook.jpg",
+    "drupal_filename": "alumni-ffeb1f1fa0e8-russell_yearbook.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2020/russell_yearbook.jpg",
+    "alt": "Charles Russell (ENGR ’59, ’70G, GSPIA ’70) from the 1959 Owl yearbook."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-d288ec30c6ec-russell_crew2.jpg",
+    "drupal_filename": "alumni-d288ec30c6ec-russell_crew2.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2020/russell_crew2.jpg",
+    "alt": "Joseph Ferrero (ENGR ’59), Charles Russell (ENGR ’59, ’70G, GSPIA ’70), Paul Bridges (A&S’58, ENGR ’59) gather at the 2020 Winter Academy in Naples, Florida."
+  }
+]

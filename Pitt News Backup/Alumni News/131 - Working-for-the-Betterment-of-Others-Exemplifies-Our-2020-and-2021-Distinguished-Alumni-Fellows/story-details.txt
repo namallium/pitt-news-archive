@@ -1,0 +1,10 @@
+key: pitt-5566
+headline: Working for the Betterment of Others Exemplifies Our 2020 and 2021 Distinguished Alumni Fellows
+summary: This most prestigious alumni award recognizes those who have achieved personally and professionally while also exhibiting outstanding service to the University.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=5566&cid=15561&ecid=15561&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 131 - Working-for-the-Betterment-of-Others-Exemplifies-Our-2020-and-2021-Distinguished-Alumni-Fellows
+status: review
+date: 
+byline: 
+issues: Publication date not provided

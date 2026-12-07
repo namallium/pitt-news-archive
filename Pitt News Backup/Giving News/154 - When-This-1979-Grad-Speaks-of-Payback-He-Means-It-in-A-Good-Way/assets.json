@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/catherine_and_gerald_smith_637858940786007309.jpg",
+    "alt": "When This 1979 Grad Speaks of Payback, He Means It in A Good Way"
+  },
+  {
+    "role": "banner",
+    "file": "giving-154-banner.jpg",
+    "drupal_filename": "giving-154-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/april2022/hero_smith.jpg",
+    "alt": "Catherine and Gerald (A&S ’79G) Smith"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "drupal_filename": "giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-c3b81b82437a-smith_students.jpg",
+    "drupal_filename": "giving-c3b81b82437a-smith_students.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/april2022/smith_students.jpg",
+    "alt": "a group of students studying together while wearing Pitt-branded clothing"
+  }
+]

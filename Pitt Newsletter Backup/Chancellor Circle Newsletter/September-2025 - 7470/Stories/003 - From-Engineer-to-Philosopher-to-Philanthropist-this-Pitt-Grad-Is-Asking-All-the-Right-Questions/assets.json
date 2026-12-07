@@ -1,0 +1,26 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-7470-23a562ce5b-thumbnail.png",
+    "drupal_filename": "cc-7470-23a562ce5b-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2025/anil_thumbnail_480x327.jpeg",
+    "alt": "Anil and Mukta",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-7470-23a562ce5b-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-7470-23a562ce5b-banner.png",
+    "drupal_filename": "cc-7470-23a562ce5b-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2025/anil_hero_945x371.png",
+    "alt": "Anil and Mukta Gupta"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-7470-23a562ce5b-inline-002.jpg",
+    "drupal_filename": "cc-7470-23a562ce5b-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2025/gupta_inset_large.jpeg",
+    "alt": "Anil Gupta"
+  }
+]

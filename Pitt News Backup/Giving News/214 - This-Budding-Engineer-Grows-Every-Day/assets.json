@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Walter_Crouch_Thumbnail_637424340213616682.jpg",
+    "alt": "This Budding Engineer Grows Every Day"
+  },
+  {
+    "role": "banner",
+    "file": "giving-214-banner.jpg",
+    "drupal_filename": "giving-214-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/hero_waltercrouch.jpg",
+    "alt": "Walter Crouch"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "drupal_filename": "giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-05365dbb39b1-crouch_nsbegroup2.jpg",
+    "drupal_filename": "giving-05365dbb39b1-crouch_nsbegroup2.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/crouch_nsbegroup2.jpg",
+    "alt": "National Society of Black Engineers group picture"
+  }
+]

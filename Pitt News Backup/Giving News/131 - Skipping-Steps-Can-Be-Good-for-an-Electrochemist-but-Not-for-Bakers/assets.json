@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/Maxwell_Vance_638034250561340635.jpg",
+    "alt": "Skipping Steps Can Be Good for an Electrochemist, but Not for Bakers"
+  },
+  {
+    "role": "banner",
+    "file": "giving-131-banner.jpg",
+    "drupal_filename": "giving-131-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/hero_max.jpg",
+    "alt": "Maxwell Vance (ENGR ’22)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-9481e6bf503a-inset_max.jpg",
+    "drupal_filename": "giving-9481e6bf503a-inset_max.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/inset_max.jpg",
+    "alt": "Max Vance in the digital music lab in Benedum Hall."
+  }
+]

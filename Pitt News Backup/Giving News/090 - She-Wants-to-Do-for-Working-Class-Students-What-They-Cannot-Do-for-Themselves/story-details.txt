@@ -1,0 +1,10 @@
+key: pitt-6619
+headline: She Wants to Do for Working Class Students What They Cannot Do for Themselves
+summary: This unlikely German professor changed students' outlooks and is now changing their lives.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=6619&cid=18885&ecid=18885&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 090 - She-Wants-to-Do-for-Working-Class-Students-What-They-Cannot-Do-for-Themselves
+status: review
+date: 
+byline: 
+issues: Publication date not provided

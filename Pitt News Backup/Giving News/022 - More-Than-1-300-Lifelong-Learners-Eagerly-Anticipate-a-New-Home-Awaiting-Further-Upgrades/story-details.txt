@@ -1,0 +1,10 @@
+key: pitt-7456
+headline: More Than 1,300 Lifelong Learners Eagerly Anticipate a New Home, Awaiting Further Upgrades
+summary: The OLLI program at Pitt renovates and improves its space following flood.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=7456&cid=21383&ecid=21383&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 022 - More-Than-1-300-Lifelong-Learners-Eagerly-Anticipate-a-New-Home-Awaiting-Further-Upgrades
+status: review
+date: 
+byline: 
+issues: Publication date not provided

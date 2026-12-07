@@ -1,0 +1,36 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/content_images/natalie_638174221489324836.jpg",
+    "alt": "STEM and Humanities Live in Harmony in This Fourth Year Pitt Student"
+  },
+  {
+    "role": "banner",
+    "file": "giving-115-banner.jpg",
+    "drupal_filename": "giving-115-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2023/hero_nataliec.jpg",
+    "alt": "Natalie Convertino (A&S ’23)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-021feed194ae-natalie_inset1.jpg",
+    "drupal_filename": "giving-021feed194ae-natalie_inset1.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2023/natalie_inset1.jpg",
+    "alt": "Natalie Convertino while on a study abroad trip in Nice, France."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "drupal_filename": "giving-a5f4ce0e33cf-extra-fancy-swash.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/giving-916ea5586a9f-natalie_inset2.jpg",
+    "drupal_filename": "giving-916ea5586a9f-natalie_inset2.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2023/natalie_inset2.jpg",
+    "alt": "Natalie Convertino at Kronborg Castle in Denmark"
+  }
+]

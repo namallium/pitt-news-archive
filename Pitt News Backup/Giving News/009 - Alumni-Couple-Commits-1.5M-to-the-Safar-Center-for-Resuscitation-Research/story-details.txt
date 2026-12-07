@@ -1,0 +1,10 @@
+key: https://www.pittwire.pitt.edu/features-articles/2026/03/12/chabal-gift-safar-center-resuscitation-research
+headline: Alumni Couple Commits $1.5M to the Safar Center for Resuscitation Research
+summary: The Chabals’ gift will advance treatments that improve survival and reduce disabilities after traumatic brain injury and cardiac arrest.
+url: https://www.pittwire.pitt.edu/features-articles/2026/03/12/chabal-gift-safar-center-resuscitation-research
+kind: external
+folder: 009 - Alumni-Couple-Commits-1.5M-to-the-Safar-Center-for-Resuscitation-Research
+status: complete
+date: 
+byline: 
+issues: 

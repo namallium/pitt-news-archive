@@ -1,0 +1,10 @@
+key: pitt-5312
+headline: Every Nurse Wants to Help the Community, This Pitt Grad Better Defined the ‘How’
+summary: Robert Weir (NURS ’88) made patients a priority and now makes Pitt his philanthropic focus.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=5312&cid=14617&ecid=14617&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 146 - Every-Nurse-Wants-to-Help-the-Community-This-Pitt-Grad-Better-Defined-the-How
+status: review
+date: 
+byline: 
+issues: Publication date not provided

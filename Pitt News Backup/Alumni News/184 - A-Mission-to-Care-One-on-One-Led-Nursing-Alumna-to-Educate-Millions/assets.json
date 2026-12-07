@@ -1,0 +1,29 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Marthadushaw_thumbnail_637429497976735732.jpg",
+    "alt": "A Mission to Care One-on-One Led Nursing Alumna to Educate Millions"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-184-banner.jpg",
+    "drupal_filename": "alumni-184-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/hero_marthadushaw.jpg",
+    "alt": "Martha DuShaw and husband Robert"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-30a7d6bd83f9-dushawnurses.jpg",
+    "drupal_filename": "alumni-30a7d6bd83f9-dushawnurses.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/dushawnurses.jpg",
+    "alt": "Nursing students in 1951"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-254fc4086dd1-extra-fancy-swash.png",
+    "drupal_filename": "alumni-254fc4086dd1-extra-fancy-swash.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  }
+]

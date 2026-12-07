@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-7403-78db2f940b-thumbnail.png",
+    "drupal_filename": "cc-7403-78db2f940b-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2025/kaylynne_thumbnail_480x327.jpeg",
+    "alt": "Kaylynne Keyrouze",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-7403-78db2f940b-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-7403-78db2f940b-banner.png",
+    "drupal_filename": "cc-7403-78db2f940b-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2025/kaylynne_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-7403-78db2f940b-inline-002.jpg",
+    "drupal_filename": "cc-7403-78db2f940b-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2025/keyrouze_inset_1_large.jpeg",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-7403-78db2f940b-inline-003.jpg",
+    "drupal_filename": "cc-7403-78db2f940b-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2025/keyrouze_inset_2_large.jpeg",
+    "alt": ""
+  }
+]

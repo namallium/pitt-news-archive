@@ -1,0 +1,10 @@
+key: pitt-4439
+headline: Scholarship Donors Make It Possible for This International Soccer Standout to Attend Pitt
+summary: Alexander Dexter’s (CGS ’21) left foot drew Pitt’s attention, his academic prowess earned him admission.
+url: https://www.giveto.pitt.edu?sid=1729&gid=2&pgid=4439&cid=10797&ecid=10797&crid=0&calpgid=2190&calcid=4834
+kind: internal
+folder: 209 - Scholarship-Donors-Make-It-Possible-for-This-International-Soccer-Standout-to-Attend-Pitt
+status: review
+date: 
+byline: 
+issues: Publication date not provided

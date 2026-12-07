@@ -1,0 +1,10 @@
+key: pitt-7237
+headline: Pitt Alumni Association Honors Six Leaders with Annual Awards
+summary: Winners hold degrees from five decades.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=7237&cid=20697&ecid=20697&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 051 - Pitt-Alumni-Association-Honors-Six-Leaders-with-Annual-Awards
+status: review
+date: 
+byline: 
+issues: Publication date not provided

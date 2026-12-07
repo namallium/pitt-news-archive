@@ -1,0 +1,43 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/thumb_daf2022_637937331217016537.jpg",
+    "alt": "Working for the Betterment of Others Exemplifies Our 2020 and 2021 Distinguished Alumni Fellows "
+  },
+  {
+    "role": "banner",
+    "file": "alumni-131-banner.jpg",
+    "drupal_filename": "alumni-131-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_paawebsite/news/hero_daf2022.jpg",
+    "alt": "group of DAF winners"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-7d65edaf8171-daf_jones.jpg",
+    "drupal_filename": "alumni-7d65edaf8171-daf_jones.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_paawebsite/news/daf_jones.jpg",
+    "alt": "Sundaa Bridgett-Jones"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-745213b3290c-daf_frederick.jpg",
+    "drupal_filename": "alumni-745213b3290c-daf_frederick.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_paawebsite/news/daf_frederick.jpg",
+    "alt": "David and Sophie Frederick"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-291e3f9c637d-daf_bryson.jpg",
+    "drupal_filename": "alumni-291e3f9c637d-daf_bryson.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_paawebsite/news/daf_bryson.jpg",
+    "alt": "Michael Bryson"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-eff28a5db593-daf_smiths.jpg",
+    "drupal_filename": "alumni-eff28a5db593-daf_smiths.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_paawebsite/news/daf_smiths.jpg",
+    "alt": "Dr. Jack and Georgia Smith"
+  }
+]

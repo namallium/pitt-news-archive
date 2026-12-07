@@ -1,0 +1,10 @@
+key: pitt-6623
+headline: The Little Girl from the Village
+summary: Learn how Pitt Business Board of Visitors Chair and Distinguished Daughters of Pennsylvania President Bibie Boerio (KGSB '76) shapes business strategies and makes a lasting impact.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=6623&cid=18892&ecid=18892&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 084 - The-Little-Girl-from-the-Village
+status: review
+date: 
+byline: 
+issues: Publication date not provided

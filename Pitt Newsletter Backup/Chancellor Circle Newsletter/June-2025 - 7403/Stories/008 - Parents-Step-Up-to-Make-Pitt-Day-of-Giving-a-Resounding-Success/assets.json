@@ -1,0 +1,40 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-7403-14d93ee3ec-thumbnail.png",
+    "drupal_filename": "cc-7403-14d93ee3ec-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2025/pdog_thumbnail_480x327.jpeg",
+    "alt": "Pitt Day of Giving",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-7403-14d93ee3ec-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-7403-14d93ee3ec-banner.jpg",
+    "drupal_filename": "cc-7403-14d93ee3ec-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2025/pdog_hero.jpg",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-7403-14d93ee3ec-inline-002.jpg",
+    "drupal_filename": "cc-7403-14d93ee3ec-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2025/joe_long_inset.jpg",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-7403-14d93ee3ec-inline-003.jpg",
+    "drupal_filename": "cc-7403-14d93ee3ec-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2025/desouza_trevi_inset_large.jpeg",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-7403-14d93ee3ec-inline-004.jpg",
+    "drupal_filename": "cc-7403-14d93ee3ec-inline-004.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2025/donnelly_inset_large.jpeg",
+    "alt": ""
+  }
+]

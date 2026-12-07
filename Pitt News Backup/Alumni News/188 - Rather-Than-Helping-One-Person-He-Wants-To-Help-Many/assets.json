@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Alten_thumbnail_637399897011901491.jpg",
+    "alt": "Rather Than Helping One Person, He Wants To Help Many"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-188-banner.jpg",
+    "drupal_filename": "alumni-188-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2020/alten_hero.jpg",
+    "alt": "Samuel Alten (A&S ’21) returned to campus for his senior year with the goal of preparing himself for grad school."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-4b7f263aa677-alten_australia.jpg",
+    "drupal_filename": "alumni-4b7f263aa677-alten_australia.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2020/alten_australia.jpg",
+    "alt": "Samuel Alten in Australia with kangaroo"
+  }
+]

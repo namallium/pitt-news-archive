@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/jenhirsch_temp_638060940428341210.jpg",
+    "alt": "A Fortunate Journey"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-58a2128a43bb-jenhirsch_skyline.jpg",
+    "drupal_filename": "alumni-58a2128a43bb-jenhirsch_skyline.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_paawebsite/news/jenhirsch_skyline.jpg",
+    "alt": "Jennifer Hirsch in front of the Shanghai skyline"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-b35922a2d2a5-jenhirsch_group.jpg",
+    "drupal_filename": "alumni-b35922a2d2a5-jenhirsch_group.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_paawebsite/news/jenhirsch_group.jpg",
+    "alt": "Jennifer Hirsch with a group of Pitt students and Chinese professor"
+  }
+]

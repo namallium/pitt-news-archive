@@ -1,0 +1,10 @@
+key: pitt-5827
+headline: Returning Students and Alumni Greeted with New Construction
+summary: UPB and UPG near completion on big projects; extensive work in Pittsburgh is underway.
+url: https://www.alumni.pitt.edu?sid=1729&gid=2&pgid=5827&cid=16379&ecid=16379&crid=0&calpgid=3183&calcid=5980
+kind: internal
+folder: 117 - Returning-Students-and-Alumni-Greeted-with-New-Construction
+status: review
+date: 
+byline: 
+issues: Publication date not provided

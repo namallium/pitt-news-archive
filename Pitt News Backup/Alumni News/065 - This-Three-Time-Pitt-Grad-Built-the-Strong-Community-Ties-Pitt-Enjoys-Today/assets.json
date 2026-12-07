@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/wilds_Thumbnail_480x327_638487748262611935.png",
+    "alt": "This Three-Time Pitt Grad Built the Strong Community Ties Pitt Enjoys Today"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-065-banner.jpg",
+    "drupal_filename": "alumni-065-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/february2024/hero_wilds.jpg",
+    "alt": "John Wilds"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-63e59af43e45-inset_wilds.jpg",
+    "drupal_filename": "alumni-63e59af43e45-inset_wilds.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/february2024/inset_wilds.jpg",
+    "alt": "John Wilds"
+  }
+]

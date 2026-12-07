@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Ben_Thumbnail_480x327_639116761814372470.png",
+    "alt": "Real World Experience Broadened This Pitt Alumnus’ Engineering Focus"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-016-banner.png",
+    "drupal_filename": "alumni-016-banner.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2025/ben_hero_945x371.png",
+    "alt": "Ben Fryrear with his wife, Judy"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-fa4ffb73ad8e-fryrear_inset_large.jpg",
+    "drupal_filename": "alumni-fa4ffb73ad8e-fryrear_inset_large.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2025/fryrear_inset_large.jpeg",
+    "alt": "Ben Fryrear"
+  }
+]

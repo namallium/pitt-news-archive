@@ -1,0 +1,11 @@
+key: pitt-7731
+headline: Welcome from Lisa Golden (A&S ’93, BUS ’22G) Chair, Chancellor's Circle Vice Chairperson of the Board of Trustees
+summary: Learn more about our students, donors, and campus news in this edition of the Chancellor’s Circle Update.
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=7731
+kind: internal
+section: Chancellor’s Circle Update
+folder: 002 - Welcome-from-Lisa-Golden-A-S-93-BUS-22G-Chair-Chancellor-s-Circle-Vice-Chairperson-of-the-Board-of-Truste
+status: error
+date: 
+byline: 
+issues: Thumbnail: Missing or unsupported image URL; Article body missing or empty

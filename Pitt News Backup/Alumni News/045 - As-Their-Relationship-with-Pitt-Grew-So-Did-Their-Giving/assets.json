@@ -1,0 +1,22 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "thumbnail.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/content_images/Reinecke_Thumbnail_638717565159906772.jpeg",
+    "alt": "As Their Relationship with Pitt Grew, So Did Their Giving"
+  },
+  {
+    "role": "banner",
+    "file": "alumni-045-banner.png",
+    "drupal_filename": "alumni-045-banner.png",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/dec2024/reinecke_web_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/alumni-ef0f8d110f86-reinecke_inset_2.jpg",
+    "drupal_filename": "alumni-ef0f8d110f86-reinecke_inset_2.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/dec2024/reinecke_inset_2.jpg",
+    "alt": ""
+  }
+]
