@@ -1,0 +1,40 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-6506-0da8b3b290-thumbnail.png",
+    "drupal_filename": "legacy-6506-0da8b3b290-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/sept2023/thumb_williams.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-6506-0da8b3b290-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-6506-0da8b3b290-banner.jpg",
+    "drupal_filename": "legacy-6506-0da8b3b290-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/sept2023/hero_williams.jpg",
+    "alt": "Shamiah Williams (ENGR ’26) "
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-6506-0da8b3b290-inline-002.jpg",
+    "drupal_filename": "legacy-6506-0da8b3b290-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/sept2023/inset_williams.jpg",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-6506-0da8b3b290-inline-003.png",
+    "drupal_filename": "legacy-6506-0da8b3b290-inline-003.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-6506-0da8b3b290-inline-004.jpg",
+    "drupal_filename": "legacy-6506-0da8b3b290-inline-004.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/sept2023/inset_williams2.jpg",
+    "alt": ""
+  }
+]

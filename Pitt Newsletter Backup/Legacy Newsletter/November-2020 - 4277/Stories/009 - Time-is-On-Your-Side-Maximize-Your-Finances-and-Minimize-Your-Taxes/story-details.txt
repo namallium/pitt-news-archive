@@ -1,0 +1,12 @@
+key: pitt-4303
+headline: Time is On Your Side: Maximize Your Finances and Minimize Your Taxes
+summary: Watch last month’s webinar examining important steps to strengthen your finances.
+Watch Webinar
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=4303
+kind: internal
+section: News & Noteworthy
+folder: 009 - Time-is-On-Your-Side-Maximize-Your-Finances-and-Minimize-Your-Taxes
+status: error
+date: 
+byline: 
+issues: Article body missing or empty

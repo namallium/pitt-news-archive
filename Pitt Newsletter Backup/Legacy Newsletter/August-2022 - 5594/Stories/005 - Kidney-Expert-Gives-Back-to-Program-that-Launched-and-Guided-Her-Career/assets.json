@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-5594-ca40592a28-thumbnail.png",
+    "drupal_filename": "legacy-5594-ca40592a28-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/august2022/thumb_piraino.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-5594-ca40592a28-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-5594-ca40592a28-banner.jpg",
+    "drupal_filename": "legacy-5594-ca40592a28-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/august2022/hero_piraino.jpg",
+    "alt": "Beth Piraino (A&S ’70, MED ’77) in her Scaife Hall office."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-5594-ca40592a28-inline-002.jpg",
+    "drupal_filename": "legacy-5594-ca40592a28-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/august2022/inset_piraino.jpg",
+    "alt": "Beth Piraino"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-5594-ca40592a28-inline-003.png",
+    "drupal_filename": "legacy-5594-ca40592a28-inline-003.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  }
+]

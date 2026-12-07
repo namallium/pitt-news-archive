@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-6242-c6f20d9cfd-thumbnail.png",
+    "drupal_filename": "legacy-6242-c6f20d9cfd-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/may2023/thumb_gwenyth.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-6242-c6f20d9cfd-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-6242-c6f20d9cfd-banner.jpg",
+    "drupal_filename": "legacy-6242-c6f20d9cfd-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/may2023/hero_gwenyth.jpg",
+    "alt": "Gwenyth Ortman (LAW ’24)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-6242-c6f20d9cfd-inline-002.png",
+    "drupal_filename": "legacy-6242-c6f20d9cfd-inline-002.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-6242-c6f20d9cfd-inline-003.jpg",
+    "drupal_filename": "legacy-6242-c6f20d9cfd-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/may2023/inset_gwenyth.jpg",
+    "alt": "Gwenyth Ortman with mentors Josh Kobrin and James Rosenberg at her Marcus & Shapira internship."
+  }
+]

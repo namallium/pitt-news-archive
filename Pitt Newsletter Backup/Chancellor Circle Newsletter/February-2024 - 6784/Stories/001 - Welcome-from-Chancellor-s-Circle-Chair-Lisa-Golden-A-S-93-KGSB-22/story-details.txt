@@ -1,0 +1,11 @@
+key: pitt-6785
+headline: Welcome from Chancellor’s Circle Chair Lisa Golden (A&S ’93, KGSB ’22)
+summary: Learn more about our students, donors, and campus news in this edition of the Chancellor’s Circle Update.
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=6785
+kind: internal
+section: Chancellor’s Circle Update
+folder: 001 - Welcome-from-Chancellor-s-Circle-Chair-Lisa-Golden-A-S-93-KGSB-22
+status: review
+date: 
+byline: 
+issues: Publication date not provided

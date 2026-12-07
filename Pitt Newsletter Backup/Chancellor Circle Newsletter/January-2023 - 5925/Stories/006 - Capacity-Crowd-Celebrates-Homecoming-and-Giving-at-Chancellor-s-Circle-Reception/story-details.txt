@@ -1,0 +1,11 @@
+key: pitt-5931
+headline: Capacity Crowd Celebrates Homecoming and Giving at Chancellor’s Circle Reception
+summary: More than 400 donors gathered for conversation, fun, and an update on all things Pitt at a “backyard tent party.” Read more
+url: https://www.giveto.pitt.edu/s/1729/18/interior-giving.aspx?sid=1729&gid=2&pgid=5931
+kind: internal
+section: Chancellor’s Circle Update
+folder: 006 - Capacity-Crowd-Celebrates-Homecoming-and-Giving-at-Chancellor-s-Circle-Reception
+status: review
+date: 
+byline: 
+issues: Publication date not provided

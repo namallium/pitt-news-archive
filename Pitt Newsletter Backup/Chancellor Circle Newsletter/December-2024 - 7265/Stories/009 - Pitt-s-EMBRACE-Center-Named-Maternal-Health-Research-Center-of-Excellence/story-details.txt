@@ -1,0 +1,11 @@
+key: https://www.publichealth.pitt.edu/news/pitt-named-maternal-health-research-center-excellence
+headline: Pitt’s EMBRACE Center Named Maternal Health Research Center of Excellence
+summary: Faculty are working to promote maternal health equity and reduce pregnancy complications. Read more
+url: https://www.publichealth.pitt.edu/news/pitt-named-maternal-health-research-center-excellence
+kind: external
+section: — More News from Campus —
+folder: 009 - Pitt-s-EMBRACE-Center-Named-Maternal-Health-Research-Center-of-Excellence
+status: complete
+date: 
+byline: 
+issues: 

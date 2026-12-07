@@ -1,0 +1,26 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-6750-146d87874f-thumbnail.png",
+    "drupal_filename": "legacy-6750-146d87874f-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2024/thumb_king.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-6750-146d87874f-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-6750-146d87874f-banner.jpg",
+    "drupal_filename": "legacy-6750-146d87874f-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2024/hero_king.jpg",
+    "alt": "Debra King (SOC WK ’83, SCI ’85G) during a recent trip to the Himalayas."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-6750-146d87874f-inline-002.jpg",
+    "drupal_filename": "legacy-6750-146d87874f-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2024/inset_king.jpg",
+    "alt": "Debra King"
+  }
+]

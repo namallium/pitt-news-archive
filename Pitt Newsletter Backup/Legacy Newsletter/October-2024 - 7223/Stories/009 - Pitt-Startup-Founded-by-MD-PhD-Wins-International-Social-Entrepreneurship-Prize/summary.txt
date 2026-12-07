@@ -1,0 +1,1 @@
+Korion Health’s electronic stethoscope for in-home sends data to remote doctors.

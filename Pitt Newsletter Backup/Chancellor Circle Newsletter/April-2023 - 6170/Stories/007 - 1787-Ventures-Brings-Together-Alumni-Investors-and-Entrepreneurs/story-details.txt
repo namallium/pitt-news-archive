@@ -1,0 +1,11 @@
+key: pitt-6178
+headline: 1787 Ventures Brings Together Alumni Investors and Entrepreneurs
+summary: The new syndicate expects to make its first investment this spring. Read more
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=6178
+kind: internal
+section: Chancellor’s Circle Update
+folder: 007 - 1787-Ventures-Brings-Together-Alumni-Investors-and-Entrepreneurs
+status: review
+date: 
+byline: 
+issues: Publication date not provided

@@ -1,0 +1,11 @@
+key: pitt-4821
+headline: Gift Annuities Offer Certainty When Markets Experience Turmoil
+summary: Save on taxes and build guaranteed retirement income.
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=4821
+kind: internal
+section: News & Noteworthy
+folder: 006 - Gift-Annuities-Offer-Certainty-When-Markets-Experience-Turmoil
+status: review
+date: 
+byline: 
+issues: Thumbnail: Missing or unsupported image URL; Publication date not provided

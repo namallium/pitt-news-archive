@@ -1,0 +1,40 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-6784-2ec28bde2e-thumbnail.png",
+    "drupal_filename": "cc-6784-2ec28bde2e-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/february2024/thumb_heinz.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-6784-2ec28bde2e-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-6784-2ec28bde2e-banner.jpg",
+    "drupal_filename": "cc-6784-2ec28bde2e-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/february2024/hero_heinz.jpg",
+    "alt": "John Manion (SCI ’89) and Alisa Dellana (A&S ’88) wed in Heinz Chapel in May of 1989 "
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-6784-2ec28bde2e-inline-002.jpg",
+    "drupal_filename": "cc-6784-2ec28bde2e-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/february2024/inset_heinz1.jpg",
+    "alt": "Dana Nowlin-Russell and James Russell"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-6784-2ec28bde2e-inline-003.jpg",
+    "drupal_filename": "cc-6784-2ec28bde2e-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/february2024/inset_heinz2.jpg",
+    "alt": "Varvara Federoff and Richard Golias"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-6784-2ec28bde2e-inline-004.jpg",
+    "drupal_filename": "cc-6784-2ec28bde2e-inline-004.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/february2024/inset_heinz3.jpg",
+    "alt": "Amanda (Mizgorski) and Frank Purpura"
+  }
+]

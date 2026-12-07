@@ -1,0 +1,11 @@
+key: pitt-4857
+headline: Air Force ROTC Class of ’71 Marks 50 Years, Chancellor’s Circle Donor Leads Charge
+summary: Sharing updates, reminiscing, and telling slightly embellished stories excites Tom Cedel (A&S ’71, PhD ’79). Read more
+url: https://www.giveto.pitt.edu/?sid=1729&gid=2&pgid=4857
+kind: internal
+section: Chancellor’s Circle Update
+folder: 008 - Air-Force-ROTC-Class-of-71-Marks-50-Years-Chancellor-s-Circle-Donor-Leads-Charge
+status: review
+date: 
+byline: 
+issues: Publication date not provided

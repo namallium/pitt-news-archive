@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-7047-dc51438947-thumbnail.png",
+    "drupal_filename": "legacy-7047-dc51438947-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2024/thumb_gutierrez_450.jpg",
+    "alt": "Alfredo Gutierrez (A&S ’69) and his wife, Luz on a biking excursion.",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-7047-dc51438947-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-7047-dc51438947-banner.jpg",
+    "drupal_filename": "legacy-7047-dc51438947-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2024/hero_Gutierrez.jpg",
+    "alt": "Alfredo Gutierrez (A&S ’69) and his wife, Luz on a biking excursion."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-7047-dc51438947-inline-002.jpg",
+    "drupal_filename": "legacy-7047-dc51438947-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2024/inset_Gutierrez2.jpg",
+    "alt": "Alfredo Gutierrez from the 1969 University of Pittsburgh Owl yearbook."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-7047-dc51438947-inline-003.jpg",
+    "drupal_filename": "legacy-7047-dc51438947-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2024/inset_Gutierrez.jpg",
+    "alt": "Alfredo Gutierrez and his wife, Luz."
+  }
+]

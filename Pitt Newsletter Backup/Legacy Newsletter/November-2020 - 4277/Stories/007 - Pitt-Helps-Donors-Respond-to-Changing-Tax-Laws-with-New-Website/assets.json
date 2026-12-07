@@ -1,0 +1,23 @@
+[
+  {
+    "role": "banner",
+    "file": "legacy-4277-68de7882dc-banner.jpg",
+    "drupal_filename": "legacy-4277-68de7882dc-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/hero_newwebsiteshort.jpg",
+    "alt": "new website banner screenshot"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-4277-68de7882dc-inline-002.jpg",
+    "drupal_filename": "legacy-4277-68de7882dc-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/newwebsite_screenshot.jpg",
+    "alt": "screenshot of new website"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-4277-68de7882dc-inline-003.png",
+    "drupal_filename": "legacy-4277-68de7882dc-inline-003.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  }
+]

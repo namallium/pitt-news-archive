@@ -1,0 +1,11 @@
+key: pitt-6982
+headline: This “26-Year-Old” says She Is Only as Old as Her Stem Cells
+summary: Mary Crawford (ENGR ’12G) gives to advance leading-edge research so others don’t have to battle cancer.
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=6982
+kind: internal
+section: Chancellor’s Circle Update
+folder: 005 - This-26-Year-Old-says-She-Is-Only-as-Old-as-Her-Stem-Cells
+status: review
+date: 
+byline: 
+issues: Publication date not provided

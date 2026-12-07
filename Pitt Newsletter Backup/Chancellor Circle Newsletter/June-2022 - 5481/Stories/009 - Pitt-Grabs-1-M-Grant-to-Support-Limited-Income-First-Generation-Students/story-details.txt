@@ -1,0 +1,11 @@
+key: https://www.pitt.edu/pittwire/accolades-honors/kessler-scholars-collaborative-first-generation-students
+headline: Pitt Grabs $1 M Grant to Support Limited-Income, First-Generation Students
+summary: The five-year grant comes from the Kessler Scholars Collaborative. Read more
+url: https://www.pitt.edu/pittwire/accolades-honors/kessler-scholars-collaborative-first-generation-students
+kind: external
+section: — More News from Campus —
+folder: 009 - Pitt-Grabs-1-M-Grant-to-Support-Limited-Income-First-Generation-Students
+status: complete
+date: 
+byline: 
+issues: 

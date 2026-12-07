@@ -1,0 +1,26 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-5685-2b74864eb3-thumbnail.png",
+    "drupal_filename": "cc-5685-2b74864eb3-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/thumb_max.jpg",
+    "alt": "Kevin Randolph",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-5685-2b74864eb3-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-5685-2b74864eb3-banner.jpg",
+    "drupal_filename": "cc-5685-2b74864eb3-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/hero_max.jpg",
+    "alt": "Maxwell Vance (ENGR ’22)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5685-2b74864eb3-inline-002.jpg",
+    "drupal_filename": "cc-5685-2b74864eb3-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/inset_max.jpg",
+    "alt": "Max Vance in the digital music lab in Benedum Hall."
+  }
+]

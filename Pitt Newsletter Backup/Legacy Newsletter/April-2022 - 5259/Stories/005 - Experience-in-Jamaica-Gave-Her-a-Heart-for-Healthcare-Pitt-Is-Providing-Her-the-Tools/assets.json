@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-5259-9bd8024d45-thumbnail.png",
+    "drupal_filename": "legacy-5259-9bd8024d45-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/april2022/thumb_reid.jpg",
+    "alt": "Rena Reid",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-5259-9bd8024d45-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-5259-9bd8024d45-banner.jpg",
+    "drupal_filename": "legacy-5259-9bd8024d45-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/april2022/hero_reid.jpg",
+    "alt": "Rena Reid (PHARM ’24) sits in the Cathedral of Learning"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-5259-9bd8024d45-inline-002.png",
+    "drupal_filename": "legacy-5259-9bd8024d45-inline-002.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-5259-9bd8024d45-inline-003.jpg",
+    "drupal_filename": "legacy-5259-9bd8024d45-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/april2022/reid_group.jpg",
+    "alt": "Rena Reid with her Hearts Ablaze dance team"
+  }
+]

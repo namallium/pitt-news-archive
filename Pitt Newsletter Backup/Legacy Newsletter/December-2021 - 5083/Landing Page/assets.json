@@ -1,0 +1,68 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-5083-c19ff5ce24-thumbnail.png",
+    "drupal_filename": "legacy-5083-c19ff5ce24-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/letter_newherowhite.jpg",
+    "alt": "placeholder",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "landing",
+    "file": "images/legacy-5083-landing-002.png",
+    "drupal_filename": "legacy-5083-landing-002.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/section-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-5083-029544a5dc-thumbnail.png",
+    "drupal_filename": "legacy-5083-029544a5dc-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/december2021/browning_thumb.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-5083-db9186f746-thumbnail.png",
+    "drupal_filename": "legacy-5083-db9186f746-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/december2021/devore_thumb.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-5083-cc3bdbd79d-thumbnail.png",
+    "drupal_filename": "legacy-5083-cc3bdbd79d-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/december2021/george_thumb.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-5083-5e84e95607-thumbnail.png",
+    "drupal_filename": "legacy-5083-5e84e95607-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/december2021/korenman_thumb.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "landing",
+    "file": "images/legacy-5083-landing-007.jpg",
+    "drupal_filename": "legacy-5083-landing-007.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/december2021/anniversary_thumb.jpg",
+    "alt": ""
+  },
+  {
+    "role": "landing",
+    "file": "images/legacy-5083-landing-008.jpg",
+    "drupal_filename": "legacy-5083-landing-008.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/december2021/taxtips_thumb.jpg",
+    "alt": ""
+  }
+]

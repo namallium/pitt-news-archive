@@ -1,0 +1,99 @@
+[
+  {
+    "role": "landing",
+    "file": "images/legacy-7223-landing-001.png",
+    "drupal_filename": "legacy-7223-landing-001.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/pglegacy_weblogo.png",
+    "alt": "Planned Giving"
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-7223-32ff54185e-thumbnail.png",
+    "drupal_filename": "legacy-7223-32ff54185e-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/letter_newherowhite.jpg",
+    "alt": "placeholder",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-7223-08df67597d-thumbnail.png",
+    "drupal_filename": "legacy-7223-08df67597d-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/oct2024/kylie_thumbnail_480x327.png",
+    "alt": "",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-7223-df98ed6164-thumbnail.png",
+    "drupal_filename": "legacy-7223-df98ed6164-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/oct2024/greg_thumbnail.png",
+    "alt": "",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-7223-6d69302d6a-thumbnail.png",
+    "drupal_filename": "legacy-7223-6d69302d6a-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/oct2024/juwan_thumbnail.png",
+    "alt": "",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-7223-c011d0a4bb-thumbnail.png",
+    "drupal_filename": "legacy-7223-c011d0a4bb-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/oct2024/dan_thumbnail.png",
+    "alt": "",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-7223-edd8686a76-thumbnail.png",
+    "drupal_filename": "legacy-7223-edd8686a76-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/oct2024/tax_hero.png",
+    "alt": "",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-7223-069d765f65-thumbnail.png",
+    "drupal_filename": "legacy-7223-069d765f65-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/oct2024/estate_hero.png",
+    "alt": "",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-7223-d85c07037f-thumbnail.png",
+    "drupal_filename": "legacy-7223-d85c07037f-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/oct2024/bethel_thumbnail.png",
+    "alt": "Bethel Family",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-7223-1a8fbab99e-thumbnail.png",
+    "drupal_filename": "legacy-7223-1a8fbab99e-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/oct2024/startup_thumbnail.png",
+    "alt": "Pitt Startup Founded by MD/PhD Wins International Social Entrepreneurship Prize",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-7223-6023813b98-thumbnail.png",
+    "drupal_filename": "legacy-7223-6023813b98-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/oct2024/racism_thumbnail.png",
+    "alt": "Pitt Students Share Database Project Designed to Combat Systemic Racism",
+    "width": 600,
+    "height": 600
+  }
+]

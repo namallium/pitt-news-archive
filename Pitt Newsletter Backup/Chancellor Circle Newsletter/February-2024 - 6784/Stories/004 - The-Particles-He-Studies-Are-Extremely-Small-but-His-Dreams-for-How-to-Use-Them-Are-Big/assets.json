@@ -1,0 +1,26 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-6784-d23a54f402-thumbnail.png",
+    "drupal_filename": "cc-6784-d23a54f402-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/february2024/thumb_gordon.jpg",
+    "alt": "Tyler Gordon",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-6784-d23a54f402-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-6784-d23a54f402-banner.jpg",
+    "drupal_filename": "cc-6784-d23a54f402-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/february2024/hero_gordon.jpg",
+    "alt": "Tyler Gordon (A&S ’25) in Dr. Jill Millstone’s nanoparticles lab."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-6784-d23a54f402-inline-002.jpg",
+    "drupal_filename": "cc-6784-d23a54f402-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/february2024/inset_gordon.jpg",
+    "alt": "Tyler Gordon (A&S ’25)"
+  }
+]

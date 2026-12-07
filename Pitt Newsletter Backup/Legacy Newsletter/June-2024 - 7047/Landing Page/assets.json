@@ -1,0 +1,61 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-7047-dba1c13d25-thumbnail.png",
+    "drupal_filename": "legacy-7047-dba1c13d25-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/letter_newherowhite.jpg",
+    "alt": "placeholder",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-7047-dc51438947-thumbnail.png",
+    "drupal_filename": "legacy-7047-dc51438947-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2024/thumb_gutierrez_450.jpg",
+    "alt": "Alfredo Gutierrez (A&S ’69) and his wife, Luz on a biking excursion.",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-7047-f6658927df-thumbnail.png",
+    "drupal_filename": "legacy-7047-f6658927df-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2024/thumb_aidan_450.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-7047-6ebead4238-thumbnail.png",
+    "drupal_filename": "legacy-7047-6ebead4238-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2024/thumb_peart_450.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-7047-ed522a41c0-thumbnail.png",
+    "drupal_filename": "legacy-7047-ed522a41c0-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2024/thumb_vrabec_450.jpg",
+    "alt": "Donald P. Vrabec, MD at the opening of the Donald P Vrabec House of Care.",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "landing",
+    "file": "images/legacy-7047-landing-006.jpg",
+    "drupal_filename": "legacy-7047-landing-006.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2024/thumb_tax.jpg",
+    "alt": ""
+  },
+  {
+    "role": "landing",
+    "file": "images/legacy-7047-landing-007.jpg",
+    "drupal_filename": "legacy-7047-landing-007.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/june2024/hero_1787.jpg",
+    "alt": ""
+  }
+]

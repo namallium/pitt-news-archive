@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-5925-06006d8e5d-thumbnail.png",
+    "drupal_filename": "cc-5925-06006d8e5d-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/thumb_epstein.jpg",
+    "alt": "Barry Epstein",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-5925-06006d8e5d-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-5925-06006d8e5d-banner.jpg",
+    "drupal_filename": "cc-5925-06006d8e5d-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/hero_epstein.jpg",
+    "alt": "Barry Epstein (KGSB ’79PhD) in his Chicago office."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5925-06006d8e5d-inline-002.jpg",
+    "drupal_filename": "cc-5925-06006d8e5d-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/epstein_cathedral.jpg",
+    "alt": "The Cathedral of Learning called a young Barry Epstein to the University of Pittsburgh."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5925-06006d8e5d-inline-003.jpg",
+    "drupal_filename": "cc-5925-06006d8e5d-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/epstein_portrait.jpg",
+    "alt": "Barry Epstein."
+  }
+]

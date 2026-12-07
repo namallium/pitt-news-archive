@@ -1,0 +1,11 @@
+key: https://www.pitt.edu/pittwire/features-articles/virtual-reality-psychology-bradford-capstone
+headline: Ukrainian Undergrad Uses Virtual Reality to Comfort Those With PTSD
+summary: Pitt-Bradford student draws on personal experiences in building experiments. Read more
+url: https://www.pitt.edu/pittwire/features-articles/virtual-reality-psychology-bradford-capstone
+kind: external
+section: — More News from Campus —
+folder: 011 - Ukrainian-Undergrad-Uses-Virtual-Reality-to-Comfort-Those-With-PTSD
+status: complete
+date: 
+byline: 
+issues: 

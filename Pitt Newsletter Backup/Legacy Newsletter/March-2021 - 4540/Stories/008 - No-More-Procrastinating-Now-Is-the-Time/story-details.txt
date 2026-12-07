@@ -1,0 +1,11 @@
+key: pitt-4549
+headline: No More Procrastinating; Now Is the Time
+summary: Don’t get caught unprepared; use your time wisely to review your estate plan.
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=4549
+kind: internal
+section: News & Noteworthy
+folder: 008 - No-More-Procrastinating-Now-Is-the-Time
+status: review
+date: 
+byline: 
+issues: Thumbnail: Missing or unsupported image URL; Publication date not provided

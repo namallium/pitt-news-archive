@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-6506-56f2f61b41-thumbnail.png",
+    "drupal_filename": "legacy-6506-56f2f61b41-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/letter_newherowhite.jpg",
+    "alt": "placeholder",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-6506-56f2f61b41-original-thumbnail.jpg"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-6506-56f2f61b41-inline-001.png",
+    "drupal_filename": "legacy-6506-56f2f61b41-inline-001.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/section-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-6506-56f2f61b41-inline-002.jpg",
+    "drupal_filename": "legacy-6506-56f2f61b41-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/headshot_cynthiacaldwell.jpg",
+    "alt": "Cynthia Caldwell"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-6506-56f2f61b41-inline-003.jpg",
+    "drupal_filename": "legacy-6506-56f2f61b41-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/headshot_shannonchristof.jpg",
+    "alt": "Shannon Christof"
+  }
+]

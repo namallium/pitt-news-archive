@@ -1,0 +1,26 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-7223-08df67597d-thumbnail.png",
+    "drupal_filename": "legacy-7223-08df67597d-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/oct2024/kylie_thumbnail_480x327.png",
+    "alt": "",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-7223-08df67597d-original-thumbnail.png"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-7223-08df67597d-banner.png",
+    "drupal_filename": "legacy-7223-08df67597d-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/oct2024/kylie_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-7223-08df67597d-inline-002.png",
+    "drupal_filename": "legacy-7223-08df67597d-inline-002.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/oct2024/kylie_thumbnail.png",
+    "alt": "Kylie Wishneski"
+  }
+]

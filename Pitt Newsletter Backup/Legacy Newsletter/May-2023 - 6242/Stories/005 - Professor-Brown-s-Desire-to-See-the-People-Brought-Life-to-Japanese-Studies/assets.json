@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-6242-d470e8e157-thumbnail.png",
+    "drupal_filename": "legacy-6242-d470e8e157-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/may2023/thumb_brown.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-6242-d470e8e157-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-6242-d470e8e157-banner.jpg",
+    "drupal_filename": "legacy-6242-d470e8e157-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/may2023/hero_brown.jpg",
+    "alt": "Dr. Keith Brown on a research trip to Japan Circa 1965."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-6242-d470e8e157-inline-002.jpg",
+    "drupal_filename": "legacy-6242-d470e8e157-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/may2023/inset_brown1.jpg",
+    "alt": "Dennis and Regina Stover on the field after a Panther victory on November 20, 2021."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-6242-d470e8e157-inline-003.png",
+    "drupal_filename": "legacy-6242-d470e8e157-inline-003.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  }
+]

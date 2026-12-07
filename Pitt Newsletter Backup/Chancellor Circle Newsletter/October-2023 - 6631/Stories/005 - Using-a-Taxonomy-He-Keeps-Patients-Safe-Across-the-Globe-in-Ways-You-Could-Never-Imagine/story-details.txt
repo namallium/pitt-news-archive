@@ -1,0 +1,11 @@
+key: pitt-6636
+headline: Using a Taxonomy, He Keeps Patients Safe Across the Globe in Ways You Could Never Imagine
+summary: Brockton Hefflin (MED ’90) did not want to be cooped up in an office, so he found a different outlet for his degree.
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=6636
+kind: internal
+section: Chancellor’s Circle Update
+folder: 005 - Using-a-Taxonomy-He-Keeps-Patients-Safe-Across-the-Globe-in-Ways-You-Could-Never-Imagine
+status: review
+date: 
+byline: 
+issues: Publication date not provided

@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-5925-ce5e35e0bb-thumbnail.png",
+    "drupal_filename": "cc-5925-ce5e35e0bb-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/thumb_bythenumbers.jpg",
+    "alt": "Chancellor's Circle members gave more than $107.4 million last fiscal year",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-5925-ce5e35e0bb-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-5925-ce5e35e0bb-banner.jpg",
+    "drupal_filename": "cc-5925-ce5e35e0bb-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/hero_bythenumbers.jpg",
+    "alt": "Chancellor's Circle Members gave $107.4 million last fiscal year"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5925-ce5e35e0bb-inline-002.jpg",
+    "drupal_filename": "cc-5925-ce5e35e0bb-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/numbers_inset1.jpg",
+    "alt": "Chancellor's Circle members hail from 50 states, 11 countries, 4 continents."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5925-ce5e35e0bb-inline-003.jpg",
+    "drupal_filename": "cc-5925-ce5e35e0bb-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/numbers_inset2.jpg",
+    "alt": "Chancellor's Circle members gave $7.2 million directly to student aid and an additional $12.9 million to endowed scholarship funds."
+  }
+]

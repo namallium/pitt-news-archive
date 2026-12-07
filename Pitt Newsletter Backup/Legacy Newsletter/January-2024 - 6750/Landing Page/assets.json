@@ -1,0 +1,61 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-6750-ef5a702291-thumbnail.png",
+    "drupal_filename": "legacy-6750-ef5a702291-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/letter_newherowhite.jpg",
+    "alt": "placeholder",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-6750-146d87874f-thumbnail.png",
+    "drupal_filename": "legacy-6750-146d87874f-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2024/thumb_king.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-6750-b0640e26f9-thumbnail.png",
+    "drupal_filename": "legacy-6750-b0640e26f9-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2024/thumb_driban.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-6750-2bedf0fd3c-thumbnail.png",
+    "drupal_filename": "legacy-6750-2bedf0fd3c-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2024/thumb_ngo.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "thumbnail",
+    "file": "images/legacy-6750-f999639465-thumbnail.png",
+    "drupal_filename": "legacy-6750-f999639465-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2024/thumb_baxt.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600
+  },
+  {
+    "role": "landing",
+    "file": "images/legacy-6750-landing-006.jpg",
+    "drupal_filename": "legacy-6750-landing-006.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2024/thumb_taxtips.jpg",
+    "alt": ""
+  },
+  {
+    "role": "landing",
+    "file": "images/legacy-6750-landing-007.jpg",
+    "drupal_filename": "legacy-6750-landing-007.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2024/hero_scaife.jpg",
+    "alt": ""
+  }
+]

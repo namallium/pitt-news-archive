@@ -1,0 +1,11 @@
+key: https://www.health.pitt.edu/news/pitt-startup-korion-health-wins-hult-prize-anna-li
+headline: Pitt Startup Founded by MD/PhD Wins International Social Entrepreneurship Prize
+summary: Korion Health’s electronic stethoscope for in-home sends data to remote doctors.
+url: https://www.health.pitt.edu/news/pitt-startup-korion-health-wins-hult-prize-anna-li
+kind: external
+section: More Stories
+folder: 009 - Pitt-Startup-Founded-by-MD-PhD-Wins-International-Social-Entrepreneurship-Prize
+status: complete
+date: 
+byline: 
+issues: 

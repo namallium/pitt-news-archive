@@ -1,0 +1,11 @@
+key: pitt-5930
+headline: His Career Includes Providing Expert Testimony, Oftentimes in High-Profile Cases
+summary: Barry Epstein (KGSB ’79PhD) forensic accountant, philanthropist, and life-long advocate of higher education.
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=5930
+kind: internal
+section: Chancellor’s Circle Update
+folder: 005 - His-Career-Includes-Providing-Expert-Testimony-Oftentimes-in-High-Profile-Cases
+status: review
+date: 
+byline: 
+issues: Publication date not provided

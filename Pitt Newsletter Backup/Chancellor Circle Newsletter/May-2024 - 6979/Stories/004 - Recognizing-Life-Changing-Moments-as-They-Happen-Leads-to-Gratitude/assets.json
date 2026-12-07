@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-6979-0b653ca4c5-thumbnail.png",
+    "drupal_filename": "cc-6979-0b653ca4c5-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/may2024/thumb_ngozi.jpg",
+    "alt": "Ngozichukwu Ibe",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-6979-0b653ca4c5-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-6979-0b653ca4c5-banner.jpg",
+    "drupal_filename": "cc-6979-0b653ca4c5-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/may2024/hero_ngozi.jpg",
+    "alt": "Ngozichukwu Ibe (SPH ’24G, KGSB ’24)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-6979-0b653ca4c5-inline-002.jpg",
+    "drupal_filename": "cc-6979-0b653ca4c5-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/may2024/inset_ngozi.jpg",
+    "alt": "Ngozichukwu Ibe (SPH ’24G, KGSB ’24)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-6979-0b653ca4c5-inline-003.jpg",
+    "drupal_filename": "cc-6979-0b653ca4c5-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/may2024/inset_ngozi2.jpg",
+    "alt": "Ngozi with her team at the National Black MBA Case competition."
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-5481-78d9860526-thumbnail.png",
+    "drupal_filename": "cc-5481-78d9860526-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2022/thumb_studyaway.jpg",
+    "alt": "Pitt Day of Giving 2022: Give Today, Transform Tomorrow.",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-5481-78d9860526-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-5481-78d9860526-banner.jpg",
+    "drupal_filename": "cc-5481-78d9860526-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2022/hero_studyaway.jpg",
+    "alt": "Pitt students studying abroad in England."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5481-78d9860526-inline-002.jpg",
+    "drupal_filename": "cc-5481-78d9860526-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2022/studyaway_map.jpg",
+    "alt": "map of the world"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5481-78d9860526-inline-003.jpg",
+    "drupal_filename": "cc-5481-78d9860526-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2022/studyaway_heather.jpg",
+    "alt": "Allaina Wagner (A&S ’24)"
+  }
+]

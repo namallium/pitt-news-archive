@@ -1,0 +1,11 @@
+key: https://www.pitt.edu/pittwire/features-articles/joan-t-a-gabel-university-of-pittsburgh-chancellor-announcement
+headline: Joan T.A. Gabel named 19th University of Pittsburgh Chancellor
+summary: Gabel takes the helm in July from Patrick Gallagher with “optimism and humility.”
+url: https://www.pitt.edu/pittwire/features-articles/joan-t-a-gabel-university-of-pittsburgh-chancellor-announcement
+kind: external
+section: New Chancellor, Tax Updates, and Researchers on the Road
+folder: 006 - Joan-T.A.-Gabel-named-19th-University-of-Pittsburgh-Chancellor
+status: review
+date: 
+byline: 
+issues: Thumbnail: Missing or unsupported image URL

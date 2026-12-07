@@ -1,0 +1,26 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-4540-cd422f57e9-thumbnail.png",
+    "drupal_filename": "legacy-4540-cd422f57e9-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/march2021/thumb_floyd.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-4540-cd422f57e9-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-4540-cd422f57e9-banner.png",
+    "drupal_filename": "legacy-4540-cd422f57e9-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/march2021/hero_floyd.png",
+    "alt": "Darryl and Tracy Floyd"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-4540-cd422f57e9-inline-002.jpg",
+    "drupal_filename": "legacy-4540-cd422f57e9-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/march2021/floyd_racing.jpg",
+    "alt": "Darryl Floyd, James Gleaton, Tracy Floyd, and Christal Puckerin dressed in Pitt attire after running in the 2019 Baltimore marathon relay. "
+  }
+]

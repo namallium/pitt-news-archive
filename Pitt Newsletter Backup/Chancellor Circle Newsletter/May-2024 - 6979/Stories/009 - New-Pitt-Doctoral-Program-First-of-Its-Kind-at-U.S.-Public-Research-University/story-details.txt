@@ -1,0 +1,11 @@
+key: https://www.pitt.edu/pittwire/features-articles/pitt-chiropractic-program-lower-back-pain
+headline: New Pitt Doctoral Program First of Its Kind at U.S. Public Research University
+summary: New Doctor of Chiropractic program at Pitt begins in 2025. Read more
+url: https://www.pitt.edu/pittwire/features-articles/pitt-chiropractic-program-lower-back-pain
+kind: external
+section: — More News from Campus —
+folder: 009 - New-Pitt-Doctoral-Program-First-of-Its-Kind-at-U.S.-Public-Research-University
+status: complete
+date: 
+byline: 
+issues: 

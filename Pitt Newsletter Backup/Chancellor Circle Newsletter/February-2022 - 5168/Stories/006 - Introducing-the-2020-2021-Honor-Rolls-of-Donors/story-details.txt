@@ -1,0 +1,11 @@
+key: pitt-5179
+headline: Introducing the 2020-2021 Honor Rolls of Donors
+summary: Join us in acknowledging those who support our students, faculty, researchers, and facilities.
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=5179
+kind: internal
+section: Chancellor’s Circle Update
+folder: 006 - Introducing-the-2020-2021-Honor-Rolls-of-Donors
+status: review
+date: 
+byline: 
+issues: Publication date not provided

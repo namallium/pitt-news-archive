@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-5016-e7d0035415-thumbnail.png",
+    "drupal_filename": "cc-5016-e7d0035415-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/nov2021/aaryanna_thumb.jpg",
+    "alt": "Aaryanna Dawson-Sarabia",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-5016-e7d0035415-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-5016-e7d0035415-banner.jpg",
+    "drupal_filename": "cc-5016-e7d0035415-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/nov2021/aaryanna_hero.jpg",
+    "alt": "Aaryanna Dawson-Sarabia (CBA ’22)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5016-e7d0035415-inline-002.jpg",
+    "drupal_filename": "cc-5016-e7d0035415-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/nov2021/aaryanna_sketch2.jpg",
+    "alt": "a fashion design sketch from Aaryanna"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5016-e7d0035415-inline-003.jpg",
+    "drupal_filename": "cc-5016-e7d0035415-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/nov2021/aaryanna_event.jpg",
+    "alt": "Aaryanna Dawson-Sarabia (CBA ’22) at a fashion industry trade show while interning at Fa$hion for Profit."
+  }
+]

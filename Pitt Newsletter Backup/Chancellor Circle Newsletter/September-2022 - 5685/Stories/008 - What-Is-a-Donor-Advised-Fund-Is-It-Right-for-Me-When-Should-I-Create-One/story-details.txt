@@ -1,0 +1,11 @@
+key: pitt-5696
+headline: What Is a Donor Advised Fund? Is It Right for Me? When Should I Create One?
+summary: The popularity of donor advised funds is soaring, and that is good news for donors and Pitt. Read more
+url: https://www.giveto.pitt.edu/s/1729/18/interior-giving.aspx?sid=1729&gid=2&pgid=5696
+kind: internal
+section: Chancellor’s Circle Update
+folder: 008 - What-Is-a-Donor-Advised-Fund-Is-It-Right-for-Me-When-Should-I-Create-One
+status: review
+date: 
+byline: 
+issues: Publication date not provided

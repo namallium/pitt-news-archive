@@ -1,0 +1,11 @@
+key: pitt-5181
+headline: What We Do (and Do Not!) Know About Income and Other Taxes This Year
+summary: 2022 brings financial unknowns, and the best hedge against uncertainty is good planning. Read more
+url: https://www.giveto.pitt.edu/?sid=1729&gid=2&pgid=5181
+kind: internal
+section: Chancellor’s Circle Update
+folder: 008 - What-We-Do-and-Do-Not-Know-About-Income-and-Other-Taxes-This-Year
+status: review
+date: 
+byline: 
+issues: Publication date not provided

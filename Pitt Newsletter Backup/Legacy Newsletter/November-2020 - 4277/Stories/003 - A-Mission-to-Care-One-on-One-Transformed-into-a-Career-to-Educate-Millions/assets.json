@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-4277-8a0d7dc018-thumbnail.png",
+    "drupal_filename": "legacy-4277-8a0d7dc018-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/thumb_marthdushaw.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-4277-8a0d7dc018-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-4277-8a0d7dc018-banner.jpg",
+    "drupal_filename": "legacy-4277-8a0d7dc018-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/hero_marthadushaw.jpg",
+    "alt": "Martha DuShaw and husband Robert"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-4277-8a0d7dc018-inline-002.jpg",
+    "drupal_filename": "legacy-4277-8a0d7dc018-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/dushawnurses.jpg",
+    "alt": "Nursing students in 1951"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-4277-8a0d7dc018-inline-003.png",
+    "drupal_filename": "legacy-4277-8a0d7dc018-inline-003.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  }
+]

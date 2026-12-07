@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-4815-e9339f4442-thumbnail.png",
+    "drupal_filename": "legacy-4815-e9339f4442-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/july2021/legacythumb_hayes_adj2.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-4815-e9339f4442-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-4815-e9339f4442-banner.jpg",
+    "drupal_filename": "legacy-4815-e9339f4442-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/july2021/legacyhero_hayes_adj2.jpg",
+    "alt": "Craig Hayes"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-4815-e9339f4442-inline-002.png",
+    "drupal_filename": "legacy-4815-e9339f4442-inline-002.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-4815-e9339f4442-inline-003.jpg",
+    "drupal_filename": "legacy-4815-e9339f4442-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/july2021/legacy_hayes_finearts.jpg",
+    "alt": "Craig Hayes at the Frick Fine Arts Building on the University of Pittsburgh campus."
+  }
+]

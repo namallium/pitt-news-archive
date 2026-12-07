@@ -1,0 +1,11 @@
+key: pitt-7054
+headline: 1787 Society Luncheon Speaker Links Battlefield and Every-Day Injury Prevention
+summary: Dr. Bradley Nindl’s work with military readiness translates to broader human performance work underway at Pitt
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=7054
+kind: internal
+section: Tips, Trends, and Timely Updates
+folder: 007 - 1787-Society-Luncheon-Speaker-Links-Battlefield-and-Every-Day-Injury-Prevention
+status: review
+date: 
+byline: 
+issues: Thumbnail: Missing or unsupported image URL; Publication date not provided

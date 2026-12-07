@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-5925-90f259535a-thumbnail.png",
+    "drupal_filename": "cc-5925-90f259535a-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/thumb_barlow.jpg",
+    "alt": "Troy Barlow",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-5925-90f259535a-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-5925-90f259535a-banner.jpg",
+    "drupal_filename": "cc-5925-90f259535a-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/hero_barlow.jpg",
+    "alt": "Troy Barlow (A&S ’23)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5925-90f259535a-inline-002.jpg",
+    "drupal_filename": "cc-5925-90f259535a-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/barlow_inset1.jpg",
+    "alt": "Troy in Warsaw, Poland"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5925-90f259535a-inline-003.jpg",
+    "drupal_filename": "cc-5925-90f259535a-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/barlow_inset2.jpg",
+    "alt": "Troy in Prague, Czech Republic."
+  }
+]

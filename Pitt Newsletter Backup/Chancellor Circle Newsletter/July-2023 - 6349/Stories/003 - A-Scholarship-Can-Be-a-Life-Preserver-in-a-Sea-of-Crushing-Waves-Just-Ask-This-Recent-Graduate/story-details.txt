@@ -1,0 +1,11 @@
+key: pitt-6353
+headline: A Scholarship Can Be a Life Preserver in a Sea of Crushing Waves, Just Ask This Recent Graduate
+summary: Chloe Davis (CBA ’23) was giving up on her dream when a lifeline arrived.
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=6353
+kind: internal
+section: Chancellor’s Circle Update
+folder: 003 - A-Scholarship-Can-Be-a-Life-Preserver-in-a-Sea-of-Crushing-Waves-Just-Ask-This-Recent-Graduate
+status: review
+date: 
+byline: 
+issues: Publication date not provided

@@ -1,0 +1,11 @@
+key: pitt-7113
+headline: This Rising Senior is Always Looking to Step Through Doors of Opportunity
+summary: Maria Cortes Flores (CBA ’25) is ready to step out of her comfort zone to swing those doors open.
+url: https://www.giveto.pitt.edu/?sid=1729&gid=2&pgid=7113&cid=20398&ecid=20398&crid=0&calpgid=7101&calcid=20384
+kind: internal
+section: Chancellor’s Circle Update
+folder: 005 - This-Rising-Senior-is-Always-Looking-to-Step-Through-Doors-of-Opportunity
+status: review
+date: 
+byline: 
+issues: Publication date not provided

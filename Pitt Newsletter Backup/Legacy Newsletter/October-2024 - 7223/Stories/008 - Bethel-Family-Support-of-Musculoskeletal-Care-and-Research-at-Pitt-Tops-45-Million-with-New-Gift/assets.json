@@ -1,0 +1,26 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-7223-d85c07037f-thumbnail.png",
+    "drupal_filename": "legacy-7223-d85c07037f-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/oct2024/bethel_thumbnail.png",
+    "alt": "Bethel Family",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-7223-d85c07037f-original-thumbnail.png"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-7223-d85c07037f-banner.jpg",
+    "drupal_filename": "legacy-7223-d85c07037f-banner.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_paawebsite/news/hero_bethel.jpg",
+    "alt": "Orland Bethel"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-7223-d85c07037f-inline-002.jpg",
+    "drupal_filename": "legacy-7223-d85c07037f-inline-002.jpg",
+    "url": "https://www.alumni.pitt.edu/s/1729/images/gid2/editor/2019_paawebsite/news/inset_orland_bethel.jpg",
+    "alt": "Orland Bethel"
+  }
+]

@@ -1,0 +1,11 @@
+key: https://www.pitt.edu/pittwire/features-articles/pitt-dementia-cardiovascular-research-woodnext
+headline: Pitt Lands $14.3 Million for Research Linking Dementia and Cardiovascular Disease
+summary: WoodNext Foundation gift brings together three teams to research heart disease, dementia link. Read more
+url: https://www.pitt.edu/pittwire/features-articles/pitt-dementia-cardiovascular-research-woodnext
+kind: external
+section: — More News from Campus —
+folder: 009 - Pitt-Lands-14.3-Million-for-Research-Linking-Dementia-and-Cardiovascular-Disease
+status: complete
+date: 
+byline: 
+issues: 

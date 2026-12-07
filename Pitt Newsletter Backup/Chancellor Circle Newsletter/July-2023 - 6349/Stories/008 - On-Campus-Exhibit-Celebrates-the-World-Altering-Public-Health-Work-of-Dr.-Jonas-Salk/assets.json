@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-6349-211336aecd-thumbnail.png",
+    "drupal_filename": "cc-6349-211336aecd-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/july2023/thumb_salk.jpg",
+    "alt": "Jonas Salk's desk",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-6349-211336aecd-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-6349-211336aecd-banner.jpg",
+    "drupal_filename": "cc-6349-211336aecd-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/july2023/hero_salk.jpg",
+    "alt": "The desk used by Dr. Jonas Salk while working on his polio vaccine."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-6349-211336aecd-inline-002.jpg",
+    "drupal_filename": "cc-6349-211336aecd-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/july2023/inset_salk.jpg",
+    "alt": "Jonas Salk and key research assistant Ethel J. Bailey (seated) in the lab"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-6349-211336aecd-inline-003.jpg",
+    "drupal_filename": "cc-6349-211336aecd-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/july2023/inset_salk2.jpg",
+    "alt": "An iron lung used to treat polio patients is on display in Salk Hall on the University of Pittsburgh Oakland campus."
+  }
+]

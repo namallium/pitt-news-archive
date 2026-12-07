@@ -1,0 +1,11 @@
+key: https://www.pitt.edu/pittwire/features-articles/hill-district-cec-director-kelly-protho
+headline: Introducing the New Director of the Hill District Community Engagement Center
+summary: Kelly Protho looks to shape programming and build partnerships in the community. Read more
+url: https://www.pitt.edu/pittwire/features-articles/hill-district-cec-director-kelly-protho
+kind: external
+section: — More News from Campus —
+folder: 010 - Introducing-the-New-Director-of-the-Hill-District-Community-Engagement-Center
+status: complete
+date: 
+byline: 
+issues: 

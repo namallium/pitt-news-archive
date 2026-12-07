@@ -1,0 +1,11 @@
+key: pitt-4858
+headline: First Pitt Alumni Scavenger Hunt Brings Hundreds of Entries
+summary: From pictures on campus and around the world, to donations and volunteer work, virtual event a success. Read more
+url: https://www.giveto.pitt.edu/?sid=1729&gid=2&pgid=4858
+kind: internal
+section: Chancellor’s Circle Update
+folder: 009 - First-Pitt-Alumni-Scavenger-Hunt-Brings-Hundreds-of-Entries
+status: review
+date: 
+byline: 
+issues: Publication date not provided

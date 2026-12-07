@@ -1,0 +1,11 @@
+key: https://news.engineering.pitt.edu/switchin-gears/
+headline: Panther Racing Celebrates 35th Year with Announcement of First-Ever Electric Car
+summary: The team is retiring internal combustion engines to design and use electric motors going forward. Read more
+url: https://news.engineering.pitt.edu/switchin-gears/
+kind: external
+section: — More News from Campus —
+folder: 010 - Panther-Racing-Celebrates-35th-Year-with-Announcement-of-First-Ever-Electric-Car
+status: complete
+date: 
+byline: 
+issues: 

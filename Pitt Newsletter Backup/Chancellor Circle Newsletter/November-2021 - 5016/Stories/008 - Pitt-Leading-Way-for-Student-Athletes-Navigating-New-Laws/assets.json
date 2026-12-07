@@ -1,0 +1,40 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-5016-308bd468cd-thumbnail.png",
+    "drupal_filename": "cc-5016-308bd468cd-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/nov2021/forged_thumb.jpg",
+    "alt": "Forged Here",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-5016-308bd468cd-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-5016-308bd468cd-banner.jpg",
+    "drupal_filename": "cc-5016-308bd468cd-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/nov2021/forged_hero.jpg",
+    "alt": "University of Pittsburgh Forged Here"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5016-308bd468cd-inline-002.jpg",
+    "drupal_filename": "cc-5016-308bd468cd-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/nov2021/forged_harrigan.jpg",
+    "alt": "Emily Harrigan (CGS ’22)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5016-308bd468cd-inline-003.jpg",
+    "drupal_filename": "cc-5016-308bd468cd-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/nov2021/forged_fisch.jpg",
+    "alt": "Pitt Men’s Basketball forward Aidan Fisch"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5016-308bd468cd-inline-004.jpg",
+    "drupal_filename": "cc-5016-308bd468cd-inline-004.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/nov2021/forged_adomitis.jpg",
+    "alt": "Pitt Football long snapper Cal Adomitis"
+  }
+]

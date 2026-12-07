@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-6242-9c4fcc96b3-thumbnail.png",
+    "drupal_filename": "legacy-6242-9c4fcc96b3-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/may2023/thumb_jenner.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-6242-9c4fcc96b3-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-6242-9c4fcc96b3-banner.jpg",
+    "drupal_filename": "legacy-6242-9c4fcc96b3-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/may2023/hero_marthacenter.jpg",
+    "alt": "Martha Jenner (NURS ’68)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-6242-9c4fcc96b3-inline-002.jpg",
+    "drupal_filename": "legacy-6242-9c4fcc96b3-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/may2023/inset_jenner.jpg",
+    "alt": "Martha Jenner’s 1968 Pitt School of Nursing graduation portrait."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-6242-9c4fcc96b3-inline-003.png",
+    "drupal_filename": "legacy-6242-9c4fcc96b3-inline-003.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-5973-7b6d6bef63-thumbnail.png",
+    "drupal_filename": "legacy-5973-7b6d6bef63-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2023/thumb_petersen.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-5973-7b6d6bef63-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-5973-7b6d6bef63-banner.jpg",
+    "drupal_filename": "legacy-5973-7b6d6bef63-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2023/hero_petersen.jpg",
+    "alt": "Jim Albright and Tom Petersen (A&S ’78) with Karen and Chancellor Pat Gallagher at the 2022 Brackenridge Circle induction dinner."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-5973-7b6d6bef63-inline-002.jpg",
+    "drupal_filename": "legacy-5973-7b6d6bef63-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2023/petersen_inset2.jpg",
+    "alt": "Tom Petersen"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-5973-7b6d6bef63-inline-003.jpg",
+    "drupal_filename": "legacy-5973-7b6d6bef63-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2023/petersen_inset1.jpg",
+    "alt": "Jim Albright"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-5973-7b6d6bef63-inline-004.png",
+    "drupal_filename": "legacy-5973-7b6d6bef63-inline-004.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  }
+]

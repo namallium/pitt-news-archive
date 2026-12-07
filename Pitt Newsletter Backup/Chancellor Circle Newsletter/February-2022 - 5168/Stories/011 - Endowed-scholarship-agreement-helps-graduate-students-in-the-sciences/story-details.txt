@@ -1,0 +1,11 @@
+key: https://www.pitt.edu/pittwire/features-articles/new-scholarship-for-science-grad-students
+headline: Endowed scholarship agreement helps graduate students in the sciences
+summary: Pitt’s partnership with an all-women, all-volunteer philanthropic organization is planning for perpetuity. Read more
+url: https://www.pitt.edu/pittwire/features-articles/new-scholarship-for-science-grad-students
+kind: external
+section: More News from Campus
+folder: 011 - Endowed-scholarship-agreement-helps-graduate-students-in-the-sciences
+status: complete
+date: 
+byline: 
+issues: 

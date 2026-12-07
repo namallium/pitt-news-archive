@@ -1,0 +1,11 @@
+key: pitt-6751
+headline: Welcome to Legacy: Building Our Future Together
+summary: The Planned Giving team is pleased to offer tax law updates, donor profiles, student highlights, and other important giving news.
+url: https://www.giveto.pitt.edu/?sid=1729&gid=2&pgid=6751
+kind: internal
+section: 
+folder: 001 - Welcome-to-Legacy-Building-Our-Future-Together
+status: review
+date: 
+byline: 
+issues: Publication date not provided; No confirmed banner; review original

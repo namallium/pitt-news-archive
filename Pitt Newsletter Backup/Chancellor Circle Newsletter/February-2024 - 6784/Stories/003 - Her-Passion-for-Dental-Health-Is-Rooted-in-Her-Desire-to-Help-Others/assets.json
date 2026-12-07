@@ -1,0 +1,26 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-6784-ace2f5dd23-thumbnail.png",
+    "drupal_filename": "cc-6784-ace2f5dd23-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/february2024/thumb_shah.jpg",
+    "alt": "Dwija Shah",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-6784-ace2f5dd23-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-6784-ace2f5dd23-banner.jpg",
+    "drupal_filename": "cc-6784-ace2f5dd23-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/february2024/hero_shah.jpg",
+    "alt": "Dwija Shah (DENT ’26)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-6784-ace2f5dd23-inline-002.jpg",
+    "drupal_filename": "cc-6784-ace2f5dd23-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/february2024/inset_shah.jpg",
+    "alt": "TDwija Shah (DENT ’26)"
+  }
+]

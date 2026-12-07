@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-6170-2de81c7566-thumbnail.png",
+    "drupal_filename": "cc-6170-2de81c7566-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/april2023/thumb_holzinger.jpg",
+    "alt": "Elmer and Ethel Holzinger",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-6170-2de81c7566-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-6170-2de81c7566-banner.jpg",
+    "drupal_filename": "cc-6170-2de81c7566-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/april2023/hero_holzinger.jpg",
+    "alt": "Elmer and Ethel Holzinger"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-6170-2de81c7566-inline-002.jpg",
+    "drupal_filename": "cc-6170-2de81c7566-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/april2023/elmer_award.jpg",
+    "alt": "Elmer Holzinger receiving the 2004 University of Pittsburgh Chancellor’s Distinguished Teaching Award."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-6170-2de81c7566-inline-003.jpg",
+    "drupal_filename": "cc-6170-2de81c7566-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/april2023/elmer_desk.jpg",
+    "alt": "Elmer Holzinger in his home office."
+  }
+]

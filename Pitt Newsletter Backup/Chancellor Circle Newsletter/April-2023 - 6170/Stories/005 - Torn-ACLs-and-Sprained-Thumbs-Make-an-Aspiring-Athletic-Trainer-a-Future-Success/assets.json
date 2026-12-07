@@ -1,0 +1,26 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-6170-1f00effbd3-thumbnail.png",
+    "drupal_filename": "cc-6170-1f00effbd3-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/april2023/thumb_jessicamuney.jpg",
+    "alt": "Jessica Muney",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-6170-1f00effbd3-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-6170-1f00effbd3-banner.jpg",
+    "drupal_filename": "cc-6170-1f00effbd3-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/april2023/hero_jessicamuney.jpg",
+    "alt": "Jessica Muney (SHRS ’23) "
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-6170-1f00effbd3-inline-002.jpg",
+    "drupal_filename": "cc-6170-1f00effbd3-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/april2023/jessica_field.jpg",
+    "alt": "Jessica Muney on the practice field with the Pitt football team in 2022."
+  }
+]

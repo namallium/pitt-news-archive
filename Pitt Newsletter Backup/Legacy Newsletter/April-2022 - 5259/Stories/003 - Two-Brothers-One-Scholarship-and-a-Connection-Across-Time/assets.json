@@ -1,0 +1,40 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-5259-763b503f43-thumbnail.png",
+    "drupal_filename": "legacy-5259-763b503f43-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/april2022/thumb_wasimbros.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-5259-763b503f43-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-5259-763b503f43-banner.jpg",
+    "drupal_filename": "legacy-5259-763b503f43-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/april2022/hero_wasimbros.jpg",
+    "alt": "Rohaan (SCI ’25) and Zohaib (SCI ’22) Wasim"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-5259-763b503f43-inline-002.png",
+    "drupal_filename": "legacy-5259-763b503f43-inline-002.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-5259-763b503f43-inline-003.jpg",
+    "drupal_filename": "legacy-5259-763b503f43-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/april2022/wasimbros_study.jpg",
+    "alt": "Rohaan and Zohaib Wasim study in the commuter lounge of the William Pitt Union"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-5259-763b503f43-inline-004.png",
+    "drupal_filename": "legacy-5259-763b503f43-inline-004.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  }
+]

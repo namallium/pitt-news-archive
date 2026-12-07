@@ -1,0 +1,26 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-6784-73b7c98d3c-thumbnail.png",
+    "drupal_filename": "cc-6784-73b7c98d3c-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/february2024/thumb_wilds.jpg",
+    "alt": "John Wilds",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-6784-73b7c98d3c-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-6784-73b7c98d3c-banner.jpg",
+    "drupal_filename": "cc-6784-73b7c98d3c-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/february2024/hero_wilds.jpg",
+    "alt": "John Wilds"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-6784-73b7c98d3c-inline-002.jpg",
+    "drupal_filename": "cc-6784-73b7c98d3c-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/february2024/inset_wilds.jpg",
+    "alt": "John Wilds"
+  }
+]

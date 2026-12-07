@@ -1,0 +1,11 @@
+key: https://www.pitt.edu/pittwire/features-articles/melanoma-genetics-science
+headline: Pitt Finds Genetic Step in Melanoma’s Immortality
+summary: Tumors use genetic alterations for explosive growth and to prevent their demise. Read more
+url: https://www.pitt.edu/pittwire/features-articles/melanoma-genetics-science
+kind: external
+section: — More News from Campus —
+folder: 010 - Pitt-Finds-Genetic-Step-in-Melanoma-s-Immortality
+status: complete
+date: 
+byline: 
+issues: 

@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-5925-6d4f9cacfa-thumbnail.png",
+    "drupal_filename": "cc-5925-6d4f9cacfa-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/thumb_lukas.jpg",
+    "alt": "Kevin Randolph",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-5925-6d4f9cacfa-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-5925-6d4f9cacfa-banner.jpg",
+    "drupal_filename": "cc-5925-6d4f9cacfa-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/hero_lukas.jpg",
+    "alt": "Lukas Betancur (ENGR ’24) at his Fall 2022 co-op at American Airlines in Dallas, TX."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5925-6d4f9cacfa-inline-002.jpg",
+    "drupal_filename": "cc-5925-6d4f9cacfa-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/lukas_inset1.jpg",
+    "alt": "big rig machine on wheels that Lukas created"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5925-6d4f9cacfa-inline-003.jpg",
+    "drupal_filename": "cc-5925-6d4f9cacfa-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/lukas_inset2.jpg",
+    "alt": "Lukas with his mom and dad at a Pitt football game."
+  }
+]

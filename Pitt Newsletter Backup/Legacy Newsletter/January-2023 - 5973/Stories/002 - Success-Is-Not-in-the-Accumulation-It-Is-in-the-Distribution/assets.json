@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-5973-e295180797-thumbnail.png",
+    "drupal_filename": "legacy-5973-e295180797-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2023/thumb_stover.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-5973-e295180797-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-5973-e295180797-banner.jpg",
+    "drupal_filename": "legacy-5973-e295180797-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2023/hero_stover.jpg",
+    "alt": "Dennis (KGSB ’78) and Regina (KGSB ’81) Stover receive their Brackenridge Circle recognition from Chancellor Pat Gallagher in 2022."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-5973-e295180797-inline-002.png",
+    "drupal_filename": "legacy-5973-e295180797-inline-002.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-5973-e295180797-inline-003.jpg",
+    "drupal_filename": "legacy-5973-e295180797-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2023/stovers_inset2.jpg",
+    "alt": "Dennis and Regina Stover on the field after a Panther victory on November 20, 2021."
+  }
+]

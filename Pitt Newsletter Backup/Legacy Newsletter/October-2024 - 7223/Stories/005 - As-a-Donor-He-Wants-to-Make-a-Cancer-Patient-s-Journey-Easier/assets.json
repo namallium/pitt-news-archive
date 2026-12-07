@@ -1,0 +1,26 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-7223-c011d0a4bb-thumbnail.png",
+    "drupal_filename": "legacy-7223-c011d0a4bb-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/oct2024/dan_thumbnail.png",
+    "alt": "",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-7223-c011d0a4bb-original-thumbnail.png"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-7223-c011d0a4bb-banner.png",
+    "drupal_filename": "legacy-7223-c011d0a4bb-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/oct2024/dan_hero.png",
+    "alt": "Dan Edelstone "
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-7223-c011d0a4bb-inline-002.jpg",
+    "drupal_filename": "legacy-7223-c011d0a4bb-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/oct2024/dan_bike_3.jpg",
+    "alt": ""
+  }
+]

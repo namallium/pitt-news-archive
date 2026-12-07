@@ -1,0 +1,11 @@
+key: https://library.pitt.edu/ahmad-jamal-comes-home-pittsburgh
+headline: Archive of Late Jazz Pianist Ahmad Jamal Acquired by University Library System
+summary: The collection contains hundreds of manuscript scores in Jamal’s hand plus photographs and more. Read more
+url: https://library.pitt.edu/ahmad-jamal-comes-home-pittsburgh
+kind: external
+section: — More News from Campus —
+folder: 011 - Archive-of-Late-Jazz-Pianist-Ahmad-Jamal-Acquired-by-University-Library-System
+status: complete
+date: 
+byline: 
+issues: 

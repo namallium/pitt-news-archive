@@ -1,0 +1,11 @@
+key: https://www.community.pitt.edu/community-impact/community-impact-report
+headline: Breadth of Community Engagement at Pitt Is Vast and Continues to Grow
+summary: Pitt releases annual report on work with partners that impacts health, well-being, and quality of life. Read more
+url: https://www.community.pitt.edu/community-impact/community-impact-report
+kind: external
+section: — More News from Campus —
+folder: 011 - Breadth-of-Community-Engagement-at-Pitt-Is-Vast-and-Continues-to-Grow
+status: complete
+date: 
+byline: 
+issues: 

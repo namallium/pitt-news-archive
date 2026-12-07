@@ -1,0 +1,11 @@
+key: https://pittmag.pitt.edu/news/law-and-order
+headline: A Pitt Alumna Helms the Fight Against Human Trafficking in Nigeria
+summary: A Pitt Law Alumna Helms the Important Fight Against Human Trafficking in Nigeria. Read more
+url: https://pittmag.pitt.edu/news/law-and-order
+kind: external
+section: More News from Campus
+folder: 012 - A-Pitt-Alumna-Helms-the-Fight-Against-Human-Trafficking-in-Nigeria
+status: complete
+date: 
+byline: 
+issues: 

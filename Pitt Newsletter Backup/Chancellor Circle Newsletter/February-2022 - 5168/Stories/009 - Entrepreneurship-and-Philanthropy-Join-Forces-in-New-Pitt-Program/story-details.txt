@@ -1,0 +1,11 @@
+key: pitt-5182
+headline: Entrepreneurship and Philanthropy Join Forces in New Pitt Program
+summary: The Big Idea Advantage Fund offers mentorship, guidance, and financial support to new student-led companies. Read more
+url: https://www.giveto.pitt.edu/?sid=1729&gid=2&pgid=5182
+kind: internal
+section: Chancellor’s Circle Update
+folder: 009 - Entrepreneurship-and-Philanthropy-Join-Forces-in-New-Pitt-Program
+status: review
+date: 
+byline: 
+issues: Publication date not provided

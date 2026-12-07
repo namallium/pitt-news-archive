@@ -1,0 +1,11 @@
+key: pitt-7117
+headline: Nearly 4 Dozen Students Launch Projects with Brackenridge Funds
+summary: The Frederick Honors College program offers stipends to students for summer research and creative work. Read more
+url: https://www.giveto.pitt.edu/?sid=1729&gid=2&pgid=7117&cid=20413&ecid=20413&crid=0&calpgid=7101&calcid=20384
+kind: internal
+section: Chancellor’s Circle Update
+folder: 008 - Nearly-4-Dozen-Students-Launch-Projects-with-Brackenridge-Funds
+status: review
+date: 
+byline: 
+issues: Publication date not provided

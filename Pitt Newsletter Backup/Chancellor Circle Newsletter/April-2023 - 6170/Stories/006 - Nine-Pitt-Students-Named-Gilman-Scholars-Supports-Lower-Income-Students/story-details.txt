@@ -1,0 +1,11 @@
+key: pitt-6177
+headline: Nine Pitt Students Named Gilman Scholars; Supports Lower-Income Students
+summary: Students receiving Pell Grants can earn up to $5,000 in support to study abroad. Read more
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=6177
+kind: internal
+section: Chancellor’s Circle Update
+folder: 006 - Nine-Pitt-Students-Named-Gilman-Scholars-Supports-Lower-Income-Students
+status: review
+date: 
+byline: 
+issues: Publication date not provided

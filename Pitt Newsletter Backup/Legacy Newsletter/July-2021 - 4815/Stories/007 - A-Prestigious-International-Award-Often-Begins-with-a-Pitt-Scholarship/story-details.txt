@@ -1,0 +1,11 @@
+key: pitt-4822
+headline: A Prestigious International Award Often Begins with a Pitt Scholarship
+summary: Pitt has a long and successful history of creating Fulbright, Rhodes, Marshall, and other scholars.
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=4822
+kind: internal
+section: News & Noteworthy
+folder: 007 - A-Prestigious-International-Award-Often-Begins-with-a-Pitt-Scholarship
+status: review
+date: 
+byline: 
+issues: Thumbnail: Missing or unsupported image URL; Publication date not provided

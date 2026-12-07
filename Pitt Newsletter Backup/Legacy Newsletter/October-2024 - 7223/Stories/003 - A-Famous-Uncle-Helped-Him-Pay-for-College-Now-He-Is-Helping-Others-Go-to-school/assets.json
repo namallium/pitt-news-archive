@@ -1,0 +1,26 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-7223-df98ed6164-thumbnail.png",
+    "drupal_filename": "legacy-7223-df98ed6164-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/oct2024/greg_thumbnail.png",
+    "alt": "",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-7223-df98ed6164-original-thumbnail.png"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-7223-df98ed6164-banner.png",
+    "drupal_filename": "legacy-7223-df98ed6164-banner.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/oct2024/greg_hero.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-7223-df98ed6164-inline-002.jpg",
+    "drupal_filename": "legacy-7223-df98ed6164-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/oct2024/morris_inset.jpg",
+    "alt": ""
+  }
+]

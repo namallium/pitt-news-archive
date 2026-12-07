@@ -1,0 +1,26 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-6784-327d5160c1-thumbnail.png",
+    "drupal_filename": "cc-6784-327d5160c1-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/february2024/thumb_tick.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-6784-327d5160c1-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-6784-327d5160c1-banner.jpg",
+    "drupal_filename": "cc-6784-327d5160c1-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/february2024/hero_tick.jpg",
+    "alt": "Jill Henning"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-6784-327d5160c1-inline-002.jpg",
+    "drupal_filename": "cc-6784-327d5160c1-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/february2024/inset_tick.jpg",
+    "alt": "Jill Henning and her team believe their product will be more eco-friendly than current tick repellents."
+  }
+]

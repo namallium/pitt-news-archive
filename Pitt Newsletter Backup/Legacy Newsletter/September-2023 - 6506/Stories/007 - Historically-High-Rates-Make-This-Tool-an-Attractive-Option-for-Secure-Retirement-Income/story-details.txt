@@ -1,0 +1,11 @@
+key: pitt-6514
+headline: Historically High Rates Make This Tool an Attractive Option for Secure Retirement Income
+summary: Charitable gift annuities are paying rates 50 percent higher than other highly competitive fixed income options.
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=6514
+kind: internal
+section: Tips, Trends, and Timely Updates
+folder: 007 - Historically-High-Rates-Make-This-Tool-an-Attractive-Option-for-Secure-Retirement-Income
+status: review
+date: 
+byline: 
+issues: Thumbnail: Missing or unsupported image URL; Publication date not provided

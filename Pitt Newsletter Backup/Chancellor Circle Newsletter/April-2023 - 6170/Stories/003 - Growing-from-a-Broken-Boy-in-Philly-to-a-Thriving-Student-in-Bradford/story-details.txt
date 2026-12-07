@@ -1,0 +1,11 @@
+key: pitt-6174
+headline: Growing from a “Broken Boy” in Philly to a Thriving Student in Bradford
+summary: The foster system might have saved Kyron James (UPB ’24), his college experience righted his course.
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=6174
+kind: internal
+section: Chancellor’s Circle Update
+folder: 003 - Growing-from-a-Broken-Boy-in-Philly-to-a-Thriving-Student-in-Bradford
+status: review
+date: 
+byline: 
+issues: Publication date not provided

@@ -1,0 +1,11 @@
+key: pitt-4853
+headline: It Took Two Lessons for This Pitt Alumnus to Learn His Dollar Helps More Than He Imagined
+summary: Allan Scott (A&S ’63, MED ’67) thought it took much more to help students; his classmates set him straight.
+url: https://www.giveto.pitt.edu/?sid=1729&gid=2&pgid=4853
+kind: internal
+section: Chancellor’s Circle Update
+folder: 004 - It-Took-Two-Lessons-for-This-Pitt-Alumnus-to-Learn-His-Dollar-Helps-More-Than-He-Imagined
+status: review
+date: 
+byline: 
+issues: Publication date not provided

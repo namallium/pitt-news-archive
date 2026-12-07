@@ -1,0 +1,11 @@
+key: pitt-7218
+headline: Bethel Family Support of Musculoskeletal Care and Research at Pitt Tops $45 Million with New Gift
+summary: Most recent gift creates the Orland Bethel Musculoskeletal Research Center Biobank.
+url: https://www.alumni.pitt.edu/s/1729/alumni/interior.aspx?sid=1729&gid=2&pgid=7218
+kind: internal
+section: More Stories
+folder: 008 - Bethel-Family-Support-of-Musculoskeletal-Care-and-Research-at-Pitt-Tops-45-Million-with-New-Gift
+status: review
+date: 
+byline: 
+issues: Publication date not provided

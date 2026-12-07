@@ -1,0 +1,11 @@
+key: pitt-5487
+headline: Study Abroad Program Gets New Name and Philosophy
+summary: The University of Pittsburgh Global Experiences Office has launched a new era in experiential learning. Read more
+url: https://www.giveto.pitt.edu/s/1729/18/interior-giving.aspx?sid=1729&gid=2&pgid=5487
+kind: internal
+section: Chancellor’s Circle Update
+folder: 006 - Study-Abroad-Program-Gets-New-Name-and-Philosophy
+status: review
+date: 
+byline: 
+issues: Publication date not provided

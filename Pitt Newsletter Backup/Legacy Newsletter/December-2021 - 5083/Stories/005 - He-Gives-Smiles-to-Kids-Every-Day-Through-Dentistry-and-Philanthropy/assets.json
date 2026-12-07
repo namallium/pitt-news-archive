@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-5083-5e84e95607-thumbnail.png",
+    "drupal_filename": "legacy-5083-5e84e95607-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/december2021/korenman_thumb.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-5083-5e84e95607-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-5083-5e84e95607-banner.jpg",
+    "drupal_filename": "legacy-5083-5e84e95607-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/december2021/korenman_hero.jpg",
+    "alt": "Ed (A&S ’74, DEN ’78) and Jan (EDUC ’75, ’76G) Korenman"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-5083-5e84e95607-inline-002.jpg",
+    "drupal_filename": "legacy-5083-5e84e95607-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/december2021/korenman_party.jpg",
+    "alt": "Ed Korenman speaking at a graduation party for one of his students."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-5083-5e84e95607-inline-003.png",
+    "drupal_filename": "legacy-5083-5e84e95607-inline-003.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  }
+]

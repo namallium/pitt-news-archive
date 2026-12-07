@@ -1,0 +1,11 @@
+key: pitt-6509
+headline: When a Broken Leg Led to a Life-Changing Diagnosis, This Patient Took on a New Challenge
+summary: Elizabeth de Jong quickly learned that all you need to get lung cancer is lungs.
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=6509
+kind: internal
+section: Featured Stories
+folder: 002 - When-a-Broken-Leg-Led-to-a-Life-Changing-Diagnosis-This-Patient-Took-on-a-New-Challenge
+status: review
+date: 
+byline: 
+issues: Publication date not provided

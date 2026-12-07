@@ -1,0 +1,11 @@
+key: pitt-7052
+headline: Treating Patients' Symptoms Is Just the Start for this Family
+summary: From coal patch to med school, Donald Vrabec (Pharm ’54, MED ’59) built a legacy his children celebrate.
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=7052
+kind: internal
+section: Featured Stories
+folder: 005 - Treating-Patients-Symptoms-Is-Just-the-Start-for-this-Family
+status: review
+date: 
+byline: 
+issues: Publication date not provided

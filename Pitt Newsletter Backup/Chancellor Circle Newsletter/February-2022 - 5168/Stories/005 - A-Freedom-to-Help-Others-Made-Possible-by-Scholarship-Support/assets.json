@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-5168-1bfc647a00-thumbnail.png",
+    "drupal_filename": "cc-5168-1bfc647a00-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/feb2022/thumb_paquette.jpg",
+    "alt": "David Paquette",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-5168-1bfc647a00-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-5168-1bfc647a00-banner.jpg",
+    "drupal_filename": "cc-5168-1bfc647a00-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/feb2022/hero_paquette.jpg",
+    "alt": "David Paquette (ENGR ’22)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5168-1bfc647a00-inline-002.jpg",
+    "drupal_filename": "cc-5168-1bfc647a00-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/feb2022/paquette_bhall.jpg",
+    "alt": "Benedum Hall, home of the Swanson School of Engineering"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5168-1bfc647a00-inline-003.jpg",
+    "drupal_filename": "cc-5168-1bfc647a00-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/feb2022/paquette_couple.jpg",
+    "alt": "David Paquette and his wife Sarah"
+  }
+]

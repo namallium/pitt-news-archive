@@ -1,0 +1,11 @@
+key: pitt-4819
+headline: Band and Engineering Go Hand-in-Hand Like Caterpillar and Metallurgy
+summary: A Pitt scholarship created opportunities for this third-year engineering student to experience all the University has to offer.
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=4819
+kind: internal
+section: Featured Stories
+folder: 004 - Band-and-Engineering-Go-Hand-in-Hand-Like-Caterpillar-and-Metallurgy
+status: review
+date: 
+byline: 
+issues: Publication date not provided

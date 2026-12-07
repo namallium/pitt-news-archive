@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-5925-7334de940c-thumbnail.png",
+    "drupal_filename": "cc-5925-7334de940c-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/thumb_greener.jpg",
+    "alt": "bee house in a garden outside the Cathedral of Learning",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-5925-7334de940c-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-5925-7334de940c-banner.jpg",
+    "drupal_filename": "cc-5925-7334de940c-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/hero_greener.jpg",
+    "alt": "A pollinator nesting box is mounted at the edge of the rain garden between the Cathedral of Learning and Heinz Chapel. "
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5925-7334de940c-inline-002.jpg",
+    "drupal_filename": "cc-5925-7334de940c-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/greener_chapel.jpg",
+    "alt": "new trees planted along the ODK walkway by the Heinz Chapel"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5925-7334de940c-inline-003.jpg",
+    "drupal_filename": "cc-5925-7334de940c-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/january2023/greener_bioswale.jpg",
+    "alt": "A bioswale to hold rainwater separates Bigelow Blvd. and a bike lane."
+  }
+]

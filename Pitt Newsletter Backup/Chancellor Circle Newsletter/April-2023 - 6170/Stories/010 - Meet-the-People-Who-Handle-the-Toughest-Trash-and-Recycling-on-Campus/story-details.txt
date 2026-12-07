@@ -1,0 +1,11 @@
+key: https://www.pitt.edu/pittwire/features-articles/chemical-recycling
+headline: Meet the People Who Handle the Toughest Trash and Recycling on Campus
+summary: From oil-based paints used by art students to old fillings removed in the dental clinic, these materials need TLC. Read more
+url: https://www.pitt.edu/pittwire/features-articles/chemical-recycling
+kind: external
+section: — More News from Campus —
+folder: 010 - Meet-the-People-Who-Handle-the-Toughest-Trash-and-Recycling-on-Campus
+status: complete
+date: 
+byline: 
+issues: 

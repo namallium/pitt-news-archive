@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-5481-d07e26f13c-thumbnail.png",
+    "drupal_filename": "cc-5481-d07e26f13c-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2022/thumb_sci5.jpg",
+    "alt": "Pitt Day of Giving 2022: Give Today, Transform Tomorrow.",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-5481-d07e26f13c-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-5481-d07e26f13c-banner.jpg",
+    "drupal_filename": "cc-5481-d07e26f13c-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2022/hero_sci.jpg",
+    "alt": "Mac laptop keyboard with a Pitt branded sticker over the shift key"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5481-d07e26f13c-inline-002.jpg",
+    "drupal_filename": "cc-5481-d07e26f13c-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2022/sci5_bruce-sq.jpg",
+    "alt": "SCI Dean Bruce Childers"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5481-d07e26f13c-inline-003.jpg",
+    "drupal_filename": "cc-5481-d07e26f13c-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/june2022/sci5_onebigelow.jpg",
+    "alt": "The rendering of the One Bigelow project in the Campus Master Plan shows two buildings with a green space in between."
+  }
+]

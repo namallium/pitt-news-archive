@@ -1,0 +1,40 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-5685-3dcd04c1d5-thumbnail.png",
+    "drupal_filename": "cc-5685-3dcd04c1d5-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/thumb_construction.jpg",
+    "alt": "Pitt Day of Giving 2022: Give Today, Transform Tomorrow.",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-5685-3dcd04c1d5-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-5685-3dcd04c1d5-banner.jpg",
+    "drupal_filename": "cc-5685-3dcd04c1d5-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/hero_construction.jpg",
+    "alt": "An Artist’s rendering of the George B. Duke building being erected on the University of Pittsburgh as Bradford campus."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5685-3dcd04c1d5-inline-002.jpg",
+    "drupal_filename": "cc-5685-3dcd04c1d5-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/inset_construction1.jpg",
+    "alt": "The new Life Science Building rises on the University of Pittsburgh at Greensburg campus."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5685-3dcd04c1d5-inline-003.jpg",
+    "drupal_filename": "cc-5685-3dcd04c1d5-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/inset_construction2.jpg",
+    "alt": "A worker adds siding to the George B. Duke Building at UPB."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5685-3dcd04c1d5-inline-004.jpg",
+    "drupal_filename": "cc-5685-3dcd04c1d5-inline-004.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/inset_construction3.jpg",
+    "alt": "The Learning, Research & Development Center on O’Hara Street was razed to make way for the new student recreation center."
+  }
+]

@@ -1,0 +1,11 @@
+key: pitt-4818
+headline: A Surprise Scholarship Offer Set the Stage; He Made the Most of It From Day One
+summary: As a poet, performer, and artist, this new Pitt grad is ready to change the world.
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=4818
+kind: internal
+section: Featured Stories
+folder: 003 - A-Surprise-Scholarship-Offer-Set-the-Stage-He-Made-the-Most-of-It-From-Day-One
+status: review
+date: 
+byline: 
+issues: Publication date not provided

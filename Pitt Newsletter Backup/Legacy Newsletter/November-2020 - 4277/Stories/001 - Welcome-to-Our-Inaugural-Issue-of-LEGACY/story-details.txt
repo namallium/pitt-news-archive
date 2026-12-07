@@ -1,0 +1,12 @@
+key: pitt-4304
+headline: Welcome to Our Inaugural Issue of LEGACY
+summary: The planned giving team is pleased to offer this digital newsletter offering a slate of tips, tools, and updates.
+Read Our Intro Letter
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=4304
+kind: internal
+section: 
+folder: 001 - Welcome-to-Our-Inaugural-Issue-of-LEGACY
+status: review
+date: 
+byline: 
+issues: Publication date not provided; No confirmed banner; review original

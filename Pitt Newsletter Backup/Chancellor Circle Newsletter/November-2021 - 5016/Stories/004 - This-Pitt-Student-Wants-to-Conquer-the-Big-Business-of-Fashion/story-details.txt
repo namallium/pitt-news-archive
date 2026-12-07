@@ -1,0 +1,11 @@
+key: pitt-5020
+headline: This Pitt Student Wants to Conquer the Big Business of Fashion
+summary: Aaryanna Dawson-Sarabia (CBA ’22) knows had it not been for scholarship support she wouldn’t be pursuing her dreams.
+url: https://www.giveto.pitt.edu/?sid=1729&gid=2&pgid=5020
+kind: internal
+section: Chancellor’s Circle Update
+folder: 004 - This-Pitt-Student-Wants-to-Conquer-the-Big-Business-of-Fashion
+status: review
+date: 
+byline: 
+issues: Publication date not provided

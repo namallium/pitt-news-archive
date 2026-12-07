@@ -1,0 +1,11 @@
+key: https://www.pitt.edu/pittwire/features-articles/top-us-patent-university-2023
+headline: Pitt Continues to Climb in National Ranking for Patents Issued
+summary: Innovators at the University of Pittsburgh received 114 U.S. patents in 2023, ranking 14th in the nation. Read more
+url: https://www.pitt.edu/pittwire/features-articles/top-us-patent-university-2023
+kind: external
+section: — More News from Campus —
+folder: 009 - Pitt-Continues-to-Climb-in-National-Ranking-for-Patents-Issued
+status: complete
+date: 
+byline: 
+issues: 

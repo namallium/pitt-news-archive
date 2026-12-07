@@ -1,0 +1,11 @@
+key: pitt-6791
+headline: Budding Entrepreneurs at Pitt Are Eager for Your Time and Talent
+summary: As a volunteer, you can help advance ideas and nurture entrepreneurs, just as others did for you. Read more
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=6791
+kind: internal
+section: Chancellor’s Circle Update
+folder: 007 - Budding-Entrepreneurs-at-Pitt-Are-Eager-for-Your-Time-and-Talent
+status: review
+date: 
+byline: 
+issues: Publication date not provided

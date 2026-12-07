@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-4815-d816a2b16b-thumbnail.png",
+    "drupal_filename": "legacy-4815-d816a2b16b-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/july2021/legacythumb_grugan.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-4815-d816a2b16b-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-4815-d816a2b16b-banner.jpg",
+    "drupal_filename": "legacy-4815-d816a2b16b-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/july2021/legacyhero_grugan.jpg",
+    "alt": "Emily Grugan"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-4815-d816a2b16b-inline-002.jpg",
+    "drupal_filename": "legacy-4815-d816a2b16b-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/july2021/legacy_grugan_tuba.jpg",
+    "alt": "Emily Grugan playing a giant tuba"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-4815-d816a2b16b-inline-003.png",
+    "drupal_filename": "legacy-4815-d816a2b16b-inline-003.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-6506-979688cf77-thumbnail.png",
+    "drupal_filename": "legacy-6506-979688cf77-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/sept2023/thumb_cardoso.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-6506-979688cf77-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-6506-979688cf77-banner.jpg",
+    "drupal_filename": "legacy-6506-979688cf77-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/sept2023/hero_cardoso.jpg",
+    "alt": "Antonio Cardoso (DEN ’26) just after receiving his white coat."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-6506-979688cf77-inline-002.jpg",
+    "drupal_filename": "legacy-6506-979688cf77-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/sept2023/inset_cardoso.jpg",
+    "alt": "Antonio Cardoso working on a dental training dummy."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-6506-979688cf77-inline-003.jpg",
+    "drupal_filename": "legacy-6506-979688cf77-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/sept2023/inset_cardoso2.jpg",
+    "alt": "Antonio Cardoso (center) with fellow students helping to provide free care to Pittsburgh’s low-income population. Along with dental support, Antonio provided much needed translation skills."
+  }
+]

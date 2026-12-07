@@ -1,0 +1,11 @@
+key: https://www.youtube.com/watch?v=0W5OP7syeBA
+headline: The Pitt Alumni Association Presents: From Student to Startup
+summary: Learn how Pitt cultivates entrepreneurs and supports the creation of startups including two success stories. Watch video
+url: https://www.youtube.com/watch?v=0W5OP7syeBA
+kind: external
+section: Pitt Hits a Green Building Milestone ... Again!
+folder: 014 - The-Pitt-Alumni-Association-Presents-From-Student-to-Startup
+status: complete
+date: 
+byline: 
+issues: 

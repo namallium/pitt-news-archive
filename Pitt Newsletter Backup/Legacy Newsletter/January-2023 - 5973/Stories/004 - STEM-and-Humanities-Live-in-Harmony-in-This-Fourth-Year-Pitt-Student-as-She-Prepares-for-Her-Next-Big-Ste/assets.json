@@ -1,0 +1,40 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-5973-2729a7feb6-thumbnail.png",
+    "drupal_filename": "legacy-5973-2729a7feb6-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2023/thumb_nataliec.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-5973-2729a7feb6-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-5973-2729a7feb6-banner.jpg",
+    "drupal_filename": "legacy-5973-2729a7feb6-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2023/hero_nataliec.jpg",
+    "alt": "Natalie Convertino (A&S ’23)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-5973-2729a7feb6-inline-002.jpg",
+    "drupal_filename": "legacy-5973-2729a7feb6-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2023/natalie_inset1.jpg",
+    "alt": "Natalie Convertino while on a study abroad trip in Nice, France."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-5973-2729a7feb6-inline-003.png",
+    "drupal_filename": "legacy-5973-2729a7feb6-inline-003.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-5973-2729a7feb6-inline-004.jpg",
+    "drupal_filename": "legacy-5973-2729a7feb6-inline-004.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2023/natalie_inset2.jpg",
+    "alt": "Natalie Convertino at Kronborg Castle in Denmark"
+  }
+]

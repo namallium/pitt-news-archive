@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-4849-d368347a57-thumbnail.png",
+    "drupal_filename": "cc-4849-d368347a57-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/august2021/thumb_eppersons.jpg",
+    "alt": "Cecelia Epperson",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-4849-d368347a57-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-4849-d368347a57-banner.jpg",
+    "drupal_filename": "cc-4849-d368347a57-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/august2021/hero_epperson.jpg",
+    "alt": "Cecelia Epperson holds a photo of David Epperson in the home where the couple raised their family."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-4849-d368347a57-inline-002.jpg",
+    "drupal_filename": "cc-4849-d368347a57-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/august2021/eppersons_misspitt.jpg",
+    "alt": "Cecelia Epperson (nee Trower) was chosen as Miss Pitt in 1957."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-4849-d368347a57-inline-003.jpg",
+    "drupal_filename": "cc-4849-d368347a57-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/august2021/eppersons_couple.jpg",
+    "alt": "David and Cecelia Epperson in 2010"
+  }
+]

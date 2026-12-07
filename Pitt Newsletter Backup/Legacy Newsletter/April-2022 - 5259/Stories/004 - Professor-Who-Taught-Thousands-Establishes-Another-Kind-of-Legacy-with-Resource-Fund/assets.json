@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-5259-511193a4f2-thumbnail.png",
+    "drupal_filename": "legacy-5259-511193a4f2-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/april2022/thumb_gupta.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-5259-511193a4f2-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-5259-511193a4f2-banner.jpg",
+    "drupal_filename": "legacy-5259-511193a4f2-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/april2022/hero_gupta.jpg",
+    "alt": "Keshav Gupta (KGSB ’76, ’84 PhD)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-5259-511193a4f2-inline-002.jpg",
+    "drupal_filename": "legacy-5259-511193a4f2-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/april2022/gupta_students.jpg",
+    "alt": "Keshav Gupta poses with students, fellow faculty, and a guest speaker after a 2017 Financial Management Association meeting on the Kutztown University campus."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-5259-511193a4f2-inline-003.png",
+    "drupal_filename": "legacy-5259-511193a4f2-inline-003.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  }
+]

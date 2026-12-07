@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-5685-f1a7ef19f6-thumbnail.png",
+    "drupal_filename": "cc-5685-f1a7ef19f6-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/thumb_cchomecoming.jpg",
+    "alt": "Pitt Day of Giving 2022: Give Today, Transform Tomorrow.",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-5685-f1a7ef19f6-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-5685-f1a7ef19f6-banner.jpg",
+    "drupal_filename": "cc-5685-f1a7ef19f6-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/hero_cchomecoming.jpg",
+    "alt": "Dr. Peggy Liu, University of Pittsburgh associate professor of business administration and Ben L. Fryrear Chair in Marketing."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5685-f1a7ef19f6-inline-002.jpg",
+    "drupal_filename": "cc-5685-f1a7ef19f6-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/cchomecoming_inset1.jpg",
+    "alt": "Jack Keeler (Top left) while studying abroad in London"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-5685-f1a7ef19f6-inline-003.jpg",
+    "drupal_filename": "cc-5685-f1a7ef19f6-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/sept2022/cchomecoming_inset2.jpg",
+    "alt": "screenshot of Jack talking in a video about the scholarship support he received"
+  }
+]

@@ -1,0 +1,11 @@
+key: https://www.pitt.edu/pittwire/features-articles/national-sports-brain-bank-cte-study
+headline: Hall of Famer Jerome Bettis Pledges Donation to Pitt’s National Sports Brain Bank
+summary: Research center to study pro and recreational athletes who participated in contact sports. Read more
+url: https://www.pitt.edu/pittwire/features-articles/national-sports-brain-bank-cte-study
+kind: external
+section: — More News from Campus —
+folder: 011 - Hall-of-Famer-Jerome-Bettis-Pledges-Donation-to-Pitt-s-National-Sports-Brain-Bank
+status: complete
+date: 
+byline: 
+issues: 

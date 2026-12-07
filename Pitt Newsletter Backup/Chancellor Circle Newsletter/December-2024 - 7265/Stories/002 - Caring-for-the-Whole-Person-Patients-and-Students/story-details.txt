@@ -1,0 +1,11 @@
+key: pitt-7270
+headline: Caring for the Whole Person—Patients and Students
+summary: These doctors take the long view of patient care. Some of that comes from having been one.
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=7270
+kind: internal
+section: Vice Chairperson of the Board of Trustees
+folder: 002 - Caring-for-the-Whole-Person-Patients-and-Students
+status: review
+date: 
+byline: 
+issues: Publication date not provided

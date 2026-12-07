@@ -1,0 +1,26 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-6750-b0640e26f9-thumbnail.png",
+    "drupal_filename": "legacy-6750-b0640e26f9-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2024/thumb_driban.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-6750-b0640e26f9-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-6750-b0640e26f9-banner.jpg",
+    "drupal_filename": "legacy-6750-b0640e26f9-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2024/hero_driban.jpg",
+    "alt": "Matthew Driban (MED ’24) outside the Birmingham Free Clinic where volunteers."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-6750-b0640e26f9-inline-002.jpg",
+    "drupal_filename": "legacy-6750-b0640e26f9-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/january2024/inset_driban.jpg",
+    "alt": "Matthew Driban (MED ’24)"
+  }
+]

@@ -1,0 +1,11 @@
+key: pitt-4296
+headline: For Nearly Two Decades, He Helped Others Create Their Legacies at Pitt
+summary: Retiree Gordon Fraser’s focus was always on fulfilling donors’ goals.
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=4296
+kind: internal
+section: News & Noteworthy
+folder: 006 - For-Nearly-Two-Decades-He-Helped-Others-Create-Their-Legacies-at-Pitt
+status: review
+date: 
+byline: 
+issues: Thumbnail: Missing or unsupported image URL; Publication date not provided

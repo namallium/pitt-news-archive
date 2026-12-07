@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "cc-6631-136aa5a9e0-thumbnail.png",
+    "drupal_filename": "cc-6631-136aa5a9e0-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/october2023/thumb_babic.jpg",
+    "alt": "Danijel Babic",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/cc-6631-136aa5a9e0-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "cc-6631-136aa5a9e0-banner.jpg",
+    "drupal_filename": "cc-6631-136aa5a9e0-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/october2023/hero_babic.jpg",
+    "alt": "Danijel Babic (ENGR ’24)"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-6631-136aa5a9e0-inline-002.jpg",
+    "drupal_filename": "cc-6631-136aa5a9e0-inline-002.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/october2023/inset_babic.jpg",
+    "alt": "Danijel Babic while on temporary duty assignment in Florida."
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/cc-6631-136aa5a9e0-inline-003.jpg",
+    "drupal_filename": "cc-6631-136aa5a9e0-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/news/chancellors_circle/october2023/inset_babic2.jpg",
+    "alt": "Danijel Babic (circled) with his SpaceX internship cohort."
+  }
+]

@@ -1,0 +1,11 @@
+key: pitt-6246
+headline: Couch to Courtroom, This Law School Student’s Path Has Been Laser Focused
+summary: Gwenyth Ortman (LAW ’24) says a TV program piqued her interest in studying law and scholarships are paving the way.
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=6246
+kind: internal
+section: Featured Stories
+folder: 004 - Couch-to-Courtroom-This-Law-School-Student-s-Path-Has-Been-Laser-Focused
+status: review
+date: 
+byline: 
+issues: Publication date not provided

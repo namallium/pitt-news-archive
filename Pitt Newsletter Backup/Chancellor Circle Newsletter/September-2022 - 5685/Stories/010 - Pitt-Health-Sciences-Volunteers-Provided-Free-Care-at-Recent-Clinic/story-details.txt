@@ -1,0 +1,11 @@
+key: https://www.pitt.edu/pittwire/features-articles/pitt-health-sciences-volunteers-2022-mission-mercy
+headline: Pitt Health Sciences Volunteers Provided Free Care at Recent Clinic
+summary: More than 300 volunteers served in excess of 1,400 patients at the Mission of Mercy clinic. Read more
+url: https://www.pitt.edu/pittwire/features-articles/pitt-health-sciences-volunteers-2022-mission-mercy
+kind: external
+section: — More News from Campus —
+folder: 010 - Pitt-Health-Sciences-Volunteers-Provided-Free-Care-at-Recent-Clinic
+status: complete
+date: 
+byline: 
+issues: 

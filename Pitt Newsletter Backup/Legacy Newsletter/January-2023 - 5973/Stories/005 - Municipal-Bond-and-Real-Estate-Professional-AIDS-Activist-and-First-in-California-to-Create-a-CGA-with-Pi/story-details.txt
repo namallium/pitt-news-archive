@@ -1,0 +1,11 @@
+key: pitt-5979
+headline: Municipal Bond and Real Estate Professional, AIDS Activist, and First in California to Create a CGA with Pitt
+summary: Tom Peterson (A&S ’78) has always seized the moment to make a difference in others’ lives.
+url: https://www.giveto.pitt.edu/s/1729/2-pittsburgh/interior.aspx?sid=1729&gid=2&pgid=5979
+kind: internal
+section: Featured Stories
+folder: 005 - Municipal-Bond-and-Real-Estate-Professional-AIDS-Activist-and-First-in-California-to-Create-a-CGA-with-Pi
+status: review
+date: 
+byline: 
+issues: Publication date not provided

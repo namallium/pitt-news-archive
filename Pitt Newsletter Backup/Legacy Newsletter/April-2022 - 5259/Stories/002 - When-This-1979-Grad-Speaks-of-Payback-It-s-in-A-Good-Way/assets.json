@@ -1,0 +1,33 @@
+[
+  {
+    "role": "thumbnail",
+    "file": "legacy-5259-597c098ca6-thumbnail.png",
+    "drupal_filename": "legacy-5259-597c098ca6-thumbnail.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/april2022/thumb_smith.jpg",
+    "alt": "",
+    "width": 600,
+    "height": 600,
+    "original_file": "original-images/legacy-5259-597c098ca6-original-thumbnail.jpg"
+  },
+  {
+    "role": "banner",
+    "file": "legacy-5259-597c098ca6-banner.jpg",
+    "drupal_filename": "legacy-5259-597c098ca6-banner.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/april2022/hero_smith.jpg",
+    "alt": "Catherine and Gerald (A&S ’79G) Smith"
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-5259-597c098ca6-inline-002.png",
+    "drupal_filename": "legacy-5259-597c098ca6-inline-002.png",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/november2020/extra-fancy-swash.png",
+    "alt": ""
+  },
+  {
+    "role": "inline",
+    "file": "inline-images/legacy-5259-597c098ca6-inline-003.jpg",
+    "drupal_filename": "legacy-5259-597c098ca6-inline-003.jpg",
+    "url": "https://www.giveto.pitt.edu/s/1729/images/gid2/editor/2019_pittgiving/planned_giving/april2022/smith_students.jpg",
+    "alt": "a group of students studying together while wearing Pitt-branded clothing"
+  }
+]
