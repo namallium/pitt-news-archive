@@ -22,8 +22,8 @@
     "dest": "chancellor-circle/may-2026",
     "stats": {
       "count": 11,
-      "review": 8,
-      "missingBody": 8,
+      "review": 1,
+      "missingBody": 0,
       "missingThumb": 1
     }
   },
@@ -428,8 +428,8 @@
     "dest": "legacy/november-2020",
     "stats": {
       "count": 10,
-      "review": 3,
-      "missingBody": 1,
+      "review": 2,
+      "missingBody": 0,
       "missingThumb": 2
     }
   }
