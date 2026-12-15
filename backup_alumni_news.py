@@ -5,6 +5,7 @@ No GitHub publishing, cleanup, deletion, or modification of the protected news a
 """
 import argparse, csv, hashlib, json, mimetypes, re, time, shutil, sys, tempfile
 from pathlib import Path
+from datetime import datetime
 from urllib.parse import urljoin, urlsplit, parse_qs, quote, unquote
 from html import escape
 from bs4 import BeautifulSoup, Comment
@@ -23,7 +24,78 @@ def key(url, title):
     if u.hostname in HOSTS and q.get('pgid'): return 'pitt-'+q['pgid'][0]
     return url.split('#')[0] or title
 
-def inventory(html, base):
+
+# Publication timestamps on listing cards. Preserve the displayed value and do
+# not invent a timezone or a time of day. Only absent seconds default to 00.
+DATE_FIELDS = ['published_date','published_time','published_raw','published_source','published_seconds_assumed']
+DATE_SELECTORS = ('[itemprop="datePublished"]', 'time', '.published-date', '.publishedDate', '.publishDate', '.newsDate', '.news-date', '.publication-date', '.date')
+DATE_PATTERN = r'(?:\d{1,2}/\d{1,2}/\d{4}|\d{4}-\d{2}-\d{2}|[A-Za-z]+\.?\s+\d{1,2},?\s+\d{4})'
+TIME_PATTERN = r'\d{1,2}:\d{2}(?::\d{2})?\s*(?:[AP]M)?'
+
+def publication_parts(raw):
+    original=raw.strip()
+    value=re.sub(r'\s+', ' ', original).strip()
+    value=re.sub(r'^(?:Published(?:\s+(?:on|date))?|Publication date|Date published)\s*:?\s*', '', value, flags=re.I)
+    m=re.fullmatch(r'('+DATE_PATTERN+r')(?:\s*(?:at\s+|[T,|–—-]\s*)?('+TIME_PATTERN+r'))?', value, re.I)
+    if not m: return None
+    d,t=m.groups(); date=None
+    for fmt in ('%m/%d/%Y','%Y-%m-%d','%B %d, %Y','%B %d %Y','%b %d, %Y','%b %d %Y'):
+        try: date=datetime.strptime(d.replace('.',''),fmt); break
+        except ValueError: pass
+    if date is None: return None
+    formatted_time=''; assumed=''
+    if t:
+        t=re.sub(r'\s*([AP]M)$',r' \1',t.strip(),flags=re.I).upper()
+        for fmt in ('%I:%M:%S %p','%I:%M %p','%H:%M:%S','%H:%M'):
+            try:
+                parsed=datetime.strptime(t,fmt)
+                formatted_time=parsed.strftime('%I:%M:%S %p')
+                assumed='yes' if t.count(':')==1 else 'no'
+                break
+            except ValueError: pass
+        if not formatted_time: return None
+    return dict(published_date=date.strftime('%m/%d/%Y'),published_time=formatted_time,published_raw=original,published_source='',published_seconds_assumed=assumed)
+
+def card_publication(card,title,selector=None):
+    def values(nodes):
+        found=[]
+        for node in nodes:
+            visible=txt(node)
+            # Prefer a full displayed value over an attribute that may be UTC.
+            parsed=publication_parts(visible) if visible else None
+            if not parsed and not visible:
+                raw=node.get('datetime') or node.get('content') or node.get('value') or ''
+                parsed=publication_parts(raw) if raw else None
+            if parsed: found.append(parsed)
+        return found
+    if selector:
+        matches=values(card.select(selector))
+    else:
+        matches=values(card.select(', '.join(DATE_SELECTORS)))
+        # The new field is immediately after the title. Only accept a whole
+        # date/time value, not a date mentioned inside article summary text.
+        if title:
+            sibling=title.find_next_sibling()
+            if sibling: matches.extend(values([sibling]))
+    if not matches: return {}
+    dates={m['published_date'] for m in matches}
+    times={m['published_time'] for m in matches if m['published_time']}
+    if len(dates)!=1 or len(times)>1: return {}
+    result=next((m for m in matches if m['published_time']),matches[0])
+    result['published_source']='listing'
+    return result
+
+def write_publication(folder, data):
+    # Add a sidecar rather than changing existing protected article assets.
+    if not data.get('published_date'): return
+    payload={k:data.get(k,'') for k in DATE_FIELDS}
+    dump(folder/'publication.json',payload)
+    save_text(folder/'published-date.txt',payload['published_date']+'\n')
+    if payload['published_time']:
+        save_text(folder/'published-time.txt',payload['published_time']+'\n')
+
+
+def inventory(html, base, date_selector=None):
     soup=BeautifulSoup(html,'lxml'); rows=[]; seen=set()
     for card in soup.select('.news-tc-item, .newsItem'):
         featured='news-tc-item' in card.get('class',[])
@@ -38,7 +110,7 @@ def inventory(html, base):
         k=key(href,headline)
         if k in seen: continue
         seen.add(k)
-        rows.append(dict(headline=headline,summary=txt(summary),url=href,thumbnail_url=absolute(base,img.get('src')) if img else '',thumbnail_alt=img.get('alt','') if img else '',kind='internal' if urlsplit(href).hostname in HOSTS else 'external' if href else 'missing link',featured=featured,key=k))
+        rows.append(dict(headline=headline,summary=txt(summary),url=href,thumbnail_url=absolute(base,img.get('src')) if img else '',thumbnail_alt=img.get('alt','') if img else '',kind='internal' if urlsplit(href).hostname in HOSTS else 'external' if href else 'missing link',featured=featured,key=k,**card_publication(card,title,date_selector)))
     return rows
 
 def article(html, base):
@@ -201,8 +273,8 @@ def discover_chancellor(html,base,selector=None):
             target=all_rows[r['key']][1];target.update({k:v for k,v in r.items() if k!='featured'});target['include']='yes';target['confidence']='original news card'
     return rows,excluded,sel
 
-FIELDS_INV=['key','headline','summary','url','thumbnail_url','thumbnail_alt','kind','section','confidence','include']
-FIELDS_TRACK=['key','headline','summary','url','kind','folder','status','date','byline','issues','section']
+FIELDS_INV=['key','headline','summary','url','thumbnail_url','thumbnail_alt','kind','section','confidence','include']+DATE_FIELDS
+FIELDS_TRACK=['key','headline','summary','url','kind','folder','status','date','byline','issues','section']+DATE_FIELDS
 
 def discover_legacy(html, base, selector=None):
     doc = BeautifulSoup(html, 'lxml')
@@ -396,6 +468,7 @@ def reuse_article(old,folder,assets,prefix):
 def download_story(ctx,page,r,folder,prefix,cache,old,args):
     issues=[];assets=[];record={k:r.get(k,'') for k in ('key','headline','summary','url','kind','section')}
     record.update(folder=folder.name,status='in progress',date='',byline='',issues='')
+    record.update({k:r.get(k,'') for k in DATE_FIELDS})
     for k,n in [('headline','headline.txt'),('summary','summary.txt'),('url','source-url.txt'),('section','section.txt')]: save_text(folder/n,r.get(k,''))
     dump(folder/'listing-metadata.json',r)
     try:
@@ -431,7 +504,7 @@ def download_story(ctx,page,r,folder,prefix,cache,old,args):
                         except Exception as e: issues.append(f'Image {i}: {e}');im['src']=url
                     body_html=clean(body,actual);save_text(folder/'story-body.html',body_html);save_text(folder/'local-preview.html',preview(body_html,assets,folder))
             if record['kind']=='internal':
-                if not record['date']: issues.append('Publication date not provided')
+                if not record['date'] and not record.get('published_date'): issues.append('Publication date not provided')
                 if not any(a['role']=='banner' for a in assets): issues.append('No confirmed banner; review original')
         elif r['kind']=='external': save_text(folder/'external-url.txt',r['url'])
         else: issues.append('No story link in listing')
@@ -440,6 +513,12 @@ def download_story(ctx,page,r,folder,prefix,cache,old,args):
         record['status']='blocked';issues.append(str(e))
     except Exception as e:
         record['status']='error';issues.append(str(e))
+    if not record.get('published_date') and record.get('date'):
+        parts=publication_parts(record['date'])
+        if parts:
+            parts['published_source']='article';record.update(parts)
+    if record.get('published_date'):
+        write_publication(folder,record)
     record['issues']='; '.join(issues)
     dump(folder/'assets.json',assets);save_text(folder/'story-details.txt','\n'.join(f'{k}: {v}' for k,v in record.items()))
     if record['status'] in ('complete','review') and not any(i.startswith(('Thumbnail:','Image ','No story link')) for i in issues): dump(folder/'complete.json',record)
@@ -576,7 +655,7 @@ def prepare(ctx,page,root,entry,args,edition_keys):
         save_text(snapshot,raw)
     raw=snapshot.read_text(encoding='utf-8')
     if NEWS:
-        rows=inventory(raw,base);excluded=[];selector='';
+        rows=inventory(raw,base,args.date_selector);excluded=[];selector='';
         for r in rows: r.update(section='Featured Stories' if r['featured'] else 'News',confidence='original news card',include='yes')
     else:
         rows,excluded,selector=(discover_legacy if MODE=='legacy' else discover_chancellor)(raw,base,args.selector)
@@ -606,6 +685,55 @@ def prepare(ctx,page,root,entry,args,edition_keys):
     if pending: raise ValueError(f'{len(pending)} incomplete items: '+ '; '.join(pending)+'. Inspect tracker / landing issues; use --retry.')
 
 
+
+def dates_only(args, root):
+    """Fetch fresh listing only; match existing tracker IDs; no story downloads."""
+    tracker=root/'migration-tracker.csv'
+    records=read_csv(tracker)
+    if not records: raise ValueError('Existing migration-tracker.csv not found or empty: '+str(tracker))
+    base=SITES[MODE][1]
+    if args.listing:
+        raw=args.listing.read_text(encoding='utf-8-sig')
+    else:
+        from playwright.sync_api import sync_playwright
+        with sync_playwright() as pw:
+            browser=pw.chromium.launch(channel='chrome',headless=False)
+            try:
+                page=browser.new_page();raw=navigate(page,base)
+                if urlsplit(page.url).hostname not in HOSTS: raise ValueError('Unexpected listing redirect')
+            finally: browser.close()
+    rows=inventory(raw,base,args.date_selector)
+    if not rows: raise ValueError('No recognized news cards in fresh listing')
+    bykey={r['key']:r for r in rows if r['url']}
+    counts={k:sum(r['key']==k for r in records) for k in {r['key'] for r in records}}
+    report=[]; ready=[]
+    for r in records:
+        k=r['key']; match=bykey.get(k); data={}
+        folder=child(root,r['folder']) if r.get('folder') else None
+        if counts[k]!=1: status='duplicate archive key'
+        elif not folder or not folder.is_dir(): status='missing story folder'
+        elif not match: status='not on current listing'
+        elif not match.get('published_date'): status='date not found or ambiguous'
+        else:
+            data={k:match.get(k,'') for k in DATE_FIELDS}
+            if not data['published_time']: status='date only; time missing'
+            else: status='ready'
+            ready.append((folder,data))
+        report.append(dict(key=k,headline=r.get('headline',''),url=r.get('url',''),folder=r.get('folder',''),status=status,**data))
+        print(status.upper(), '|', data.get('published_date',''), data.get('published_time',''), '|', r.get('headline',''),flush=True)
+    print(f'\nListing: {len(rows)} cards; archive: {len(records)} stories; dates matched: {len(ready)}; date and time matched: {sum(bool(d.get("published_time")) for _,d in ready)}',flush=True)
+    if args.dry_run:
+        print('Preview only. No files written.');return
+    if not ready: raise ValueError('No dates matched. No files written. Check the field markup or use --date-selector.')
+    for folder,data in ready:
+        # Never replace a previously captured time with an incomplete date-only value.
+        existing=read_json(folder/'publication.json',{})
+        if existing.get('published_time') and not data.get('published_time'): continue
+        write_publication(folder,data)
+    csv_save(root/'publication-dates.csv',report,['key','headline','url','folder','status']+DATE_FIELDS)
+    print('Publication metadata saved. Existing article bodies, images, trackers and checksums unchanged. Nothing published.',flush=True)
+
+
 def main():
     p=argparse.ArgumentParser(description=f'Standardized backup: {GROUP}')
     p.add_argument('--output','--root',type=Path,default=DEFAULT_OUTPUT)
@@ -615,12 +743,19 @@ def main():
     p.add_argument('--edition',help='Only this newsletter page ID')
     p.add_argument('--selector',help='Override newsletter landing selector')
     p.add_argument('--article-selector',help='Explicit custom article selector for reviewed special layouts')
-    g=p.add_mutually_exclusive_group();g.add_argument('--inventory-only',action='store_true');g.add_argument('--landing-only',action='store_true');g.add_argument('--download','--all',action='store_true');g.add_argument('--limit',type=int);g.add_argument('--stories',type=int,nargs='+')
+    g=p.add_mutually_exclusive_group();g.add_argument('--dates-only',action='store_true',help='Backfill publication timestamps only, using fresh listing');g.add_argument('--inventory-only',action='store_true');g.add_argument('--landing-only',action='store_true');g.add_argument('--download','--all',action='store_true');g.add_argument('--limit',type=int);g.add_argument('--stories',type=int,nargs='+')
     p.add_argument('--retry',action='store_true',help='Retry incomplete items; preserve previous attempts in .previous-attempts');p.add_argument('--rediscover',action='store_true');p.add_argument('--delay',type=float,default=2)
+    p.add_argument('--date-selector',help='Explicit CSS selector inside each news card for publication date/time')
+    p.add_argument('--dry-run',action='store_true',help='Preview date matches without writing files (requires --dates-only)')
     args=p.parse_args();args.output=args.output.expanduser().resolve();args.source=args.source.expanduser().resolve()
     if args.delay<1 or (args.limit is not None and args.limit<1) or (args.stories and min(args.stories)<1): p.error('Use delay >= 1 and positive story numbers')
     if NEWS and args.landing_only: p.error('Landing-only applies to newsletters')
     root=args.output/GROUP
+    if args.dry_run and not args.dates_only: p.error('--dry-run requires --dates-only')
+    if args.dates_only:
+        if not NEWS: p.error('--dates-only applies to Giving and Alumni news')
+        if args.rediscover or args.retry: p.error('--dates-only does not use --retry or --rediscover')
+        dates_only(args,root);return
     # Existing cleaned news archives must stay byte-for-byte intact, including checksums and excluded stories.
     protected=HERE/'Pitt News Backup'
     if args.output.is_relative_to(protected.resolve()) and args.output!=protected.resolve(): p.error('Choose an output outside the existing news archive')
